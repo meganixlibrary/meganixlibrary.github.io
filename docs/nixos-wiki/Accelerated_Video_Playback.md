@@ -1,0 +1,145 @@
+---
+title: "Accelerated Video Playback"
+source: "nixos-wiki"
+url: "https://wiki.nixos.org/wiki/Accelerated_Video_Playback"
+license: "MIT"
+updated: "2026-08-21"
+revision: 34522
+categories: ["Video"]
+---
+
+# Accelerated Video Playback
+
+Accelerated video playback in NixOS is generally done by adding relevant packages to [`hardware.graphics.extraPackages`](https://search.nixos.org/options?show=hardware.graphics.extraPackages).
+
+## Installation
+
+### Intel
+
+```
+{
+  pkgs,
+  ...
+}:
+
+{
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      intel-media-driver # For Broadwell (2014) or newer processors. LIBVA_DRIVER_NAME=iHD
+      vpl-gpu-rt # For QSV/VPL API support on Tiger Lake (2020) or newer processors.
+      intel-vaapi-driver # For older processors. LIBVA_DRIVER_NAME=i965
+    ];
+  };
+  environment.sessionVariables = {
+    LIBVA_DRIVER_NAME = "iHD";
+  }; # Optionally, set the environment variable
+}
+```
+
+Note, `intel-vaapi-driver` still performs better for browsers (gecko/chromium based) on newer Skylake (2015) processors.[^1]
+
+For 32-bit support, use [`hardware.graphics.extraPackages32`](https://search.nixos.org/options?show=hardware.graphics.extraPackages32):
+
+`/etc/nixos/configuration.nix`
+```nix
+{
+  pkgs,
+  ...
+}:
+{
+  hardware.graphics.extraPackages32 = with pkgs.pkgsi686Linux; [ intel-vaapi-driver ];
+}
+```
+
+### AMD
+
+AMD configuration (at least for Ryzen 5 iGPUs) works out of the box:
+
+`/etc/nixos/configuration.nix`
+```nix
+{
+  hardware.graphics.enable = true;
+}
+```
+
+### NVIDIA
+
+NVIDIA do not officially support accelerated video playback on Linux. A third-party implementation exists, but does not support Chrome[^2], and has significant limitations compared to the other implementations[^3].
+
+NVIDIA users with a separate iGPU should generally prefer to use their iGPU for this, and therefore look to the above Intel and AMD sections instead.
+
+Users with only an NVIDIA GPU can attempt to use the third party implementation; the package is added to `hardware.graphics.extraPackages` by default, but it requires some additional setup to be useful[^4]:
+
+`/etc/nixos/configuration.nix`
+```nix
+{
+  config,
+  lib,
+  ...
+}:
+
+{
+  environment.variables.LIBVA_DRIVER_NAME = "nvidia";
+
+  # If used with Firefox
+  environment.variables.MOZ_DISABLE_RDD_SANDBOX = "1";
+
+  programs.firefox.preferences =
+    let
+      ffVersion = config.programs.firefox.package.version;
+    in
+    {
+      "media.ffmpeg.vaapi.enabled" = lib.versionOlder ffVersion "137.0.0";
+      "media.hardware-video-decoding.force-enabled" = lib.versionAtLeast ffVersion "137.0.0";
+      "media.rdd-ffmpeg.enabled" = lib.versionOlder ffVersion "97.0.0";
+
+      "gfx.x11-egl.force-enabled" = true;
+      "widget.dmabuf.force-enabled" = true;
+
+      # Set this to true if your GPU supports AV1.
+      #
+      # This can be determined by reading the output of the
+      # `vainfo` command, after the driver is enabled with
+      # the environment variable.
+      "media.av1.enabled" = false;
+    };
+}
+```
+
+## Testing your configuration
+
+You can test your configuration by running: `nix-shell -p libva-utils --run vainfo`
+
+See [Arch Linux wiki#Hardware video acceleration](https://wiki.archlinux.org/index.php/Hardware_video_acceleration#Verification) for more information.
+
+## Applications
+
+### Chromium
+
+See [Chromium#Accelerated_video_playback](Chromium.md#accelerated-video-playback).
+
+### Firefox
+
+See [Arch Linux wiki#Firefox](https://wiki.archlinux.org/index.php/Firefox#Hardware_video_acceleration).
+
+### MPV
+
+You can place the following configuration in `~/.config/mpv/mpv.conf`:
+
+```ini
+hwdec=auto
+```
+
+See [Arch Linux wiki#mpv](https://wiki.archlinux.org/title/mpv#Hardware_video_acceleration).
+
+## Also see
+
+- [Arch Linux wiki#Hardware video acceleration](https://wiki.archlinux.org/index.php/Hardware_video_acceleration).
+- [Gentoo Wiki#VAAPI.](https://wiki.gentoo.org/wiki/VAAPI)
+- [nixos-hardware](https://github.com/NixOS/nixos-hardware) has example configurations for various types of hardware.
+
+[^1]: <https://github.com/intel/media-driver/issues/1024>
+[^2]: <https://github.com/elFarto/nvidia-vaapi-driver#chrome>
+[^3]: <https://github.com/elFarto/nvidia-vaapi-driver#codec-support>
+[^4]: <https://github.com/elFarto/nvidia-vaapi-driver#configuration>

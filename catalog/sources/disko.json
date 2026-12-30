@@ -1,0 +1,16 @@
+{
+  "id": "disko",
+  "name": "disko",
+  "homepage": "https://github.com/nix-community/disko",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Declarative disk partitioning and formatting with Nix: quickstart, how-to guides, disko-install, disk images, reference and upgrade guide.",
+  "attribution": "Nix community projects (the disko contributors)",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/disko.git",
+  "revision": "2e99380b326b8007a24c3ab27551a9de8c652e1c",
+  "date": "2026-12-22",
+  "pages": 10,
+  "bytes": 52313
+}

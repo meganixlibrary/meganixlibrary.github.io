@@ -1,0 +1,16 @@
+{
+  "id": "lanzaboote",
+  "name": "Lanzaboote",
+  "homepage": "https://nix-community.github.io/lanzaboote/",
+  "license": "GPL-3.0-only",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Secure Boot for NixOS: preparing the system, creating and enrolling keys, measured boot with the TPM, dual boot with Windows and BitLocker, troubleshooting, changelog.",
+  "attribution": "The Lanzaboote contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/lanzaboote.git",
+  "revision": "c2b00e2b0e7f3d2610bafd780fe7adbb04b0b5ef",
+  "date": "2026-12-30",
+  "pages": 16,
+  "bytes": 43363
+}

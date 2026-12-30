@@ -1,0 +1,16 @@
+{
+  "id": "nixos-anywhere",
+  "name": "nixos-anywhere",
+  "homepage": "https://nix-community.github.io/nixos-anywhere/",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Installing NixOS on a remote machine over SSH, with disko for the disks: quickstart, how-to guides (no operating system, secrets, IPv6, limited memory), command reference, Terraform modules.",
+  "attribution": "Numtide and the nixos-anywhere contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/nixos-anywhere.git",
+  "revision": "1216c610c2fe8e301d41bf6867b63d6ed1f96e4d",
+  "date": "2026-12-30",
+  "pages": 20,
+  "bytes": 84591
+}

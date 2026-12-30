@@ -1,0 +1,61 @@
+# NixOS & Flakes Book: the pages
+
+An unofficial, opinionated book for beginners: NixOS with flakes, Home Manager, the module system, Nixpkgs overrides and overlays, the Nix store and binary caches, development environments, best practices.
+
+- Source: `nixos-and-flakes-book`, kind `ecosystem`, not written by the project it describes.
+- Pages: 44 in `docs/nixos-and-flakes-book/`, 276 kB.
+- Licence: CC-BY-SA-4.0, text in [LICENSES/nixos-and-flakes-book.txt](../../LICENSES/nixos-and-flakes-book.txt).
+- Upstream: <https://nixos-and-flakes.thiscute.world/>, revision `d15250a1fbe2` of 2026-11-01.
+
+A start page comes first. Then come the pages that the page above them lists, in its order, and then the rest in the order of their paths. What is in a folder is under the page of that folder.
+
+- [Preface](../../docs/nixos-and-flakes-book/preface.md)
+- [Introduction to Nix & NixOS](../../docs/nixos-and-flakes-book/introduction/index.md)
+  - [Advantages & Disadvantages of NixOS](../../docs/nixos-and-flakes-book/introduction/advantages-and-disadvantages.md)
+  - [Installation](../../docs/nixos-and-flakes-book/introduction/installation.md)
+- [Basics of the Nix Language](../../docs/nixos-and-flakes-book/the-nix-language/index.md)
+- [`nixos-with-flakes/`](../../docs/nixos-and-flakes-book/nixos-with-flakes/) (10 pages)
+  - [Downgrading or Upgrading Packages](../../docs/nixos-and-flakes-book/nixos-with-flakes/downgrade-or-upgrade-packages.md)
+  - [Get Started with NixOS](../../docs/nixos-and-flakes-book/nixos-with-flakes/get-started-with-nixos.md)
+  - [Introduction to Flakes](../../docs/nixos-and-flakes-book/nixos-with-flakes/introduction-to-flakes.md)
+  - [Modularize Your NixOS Configuration](../../docs/nixos-and-flakes-book/nixos-with-flakes/modularize-the-configuration.md)
+  - [The combination ability of Flakes and Nixpkgs module system](../../docs/nixos-and-flakes-book/nixos-with-flakes/nixos-flake-and-module-system.md)
+  - [flake.nix Configuration Explained](../../docs/nixos-and-flakes-book/nixos-with-flakes/nixos-flake-configuration-explained.md)
+  - [Enabling NixOS with Flakes](../../docs/nixos-and-flakes-book/nixos-with-flakes/nixos-with-flakes-enabled.md)
+  - [Other Useful Tips](../../docs/nixos-and-flakes-book/nixos-with-flakes/other-useful-tips.md)
+  - [Getting Started with Home Manager](../../docs/nixos-and-flakes-book/nixos-with-flakes/start-using-home-manager.md)
+  - [Updating the System](../../docs/nixos-and-flakes-book/nixos-with-flakes/update-the-system.md)
+- [`nixpkgs/`](../../docs/nixos-and-flakes-book/nixpkgs/) (5 pages)
+  - [pkgs.callPackage](../../docs/nixos-and-flakes-book/nixpkgs/callpackage.md)
+  - [Nixpkgs's Advanced Usage](../../docs/nixos-and-flakes-book/nixpkgs/intro.md)
+  - [The Ingenious Uses of Multiple nixpkgs Instances](../../docs/nixos-and-flakes-book/nixpkgs/multiple-nixpkgs.md)
+  - [Overlays](../../docs/nixos-and-flakes-book/nixpkgs/overlays.md)
+  - [Overriding](../../docs/nixos-and-flakes-book/nixpkgs/overriding.md)
+- [`nix-store/`](../../docs/nixos-and-flakes-book/nix-store/) (3 pages)
+  - [Adding Binary Cache Servers](../../docs/nixos-and-flakes-book/nix-store/add-binary-cache-servers.md)
+  - [Host Your Own Nix Binary Cache Server](../../docs/nixos-and-flakes-book/nix-store/host-your-own-binary-cache-server.md)
+  - [Nix Store and Binary Cache](../../docs/nixos-and-flakes-book/nix-store/intro.md)
+- [`best-practices/`](../../docs/nixos-and-flakes-book/best-practices/) (7 pages)
+  - [Accelerating Dotfiles Debugging](../../docs/nixos-and-flakes-book/best-practices/accelerating-dotfiles-debugging.md)
+  - [Debugging Derivations and Nix Expressions](../../docs/nixos-and-flakes-book/best-practices/debugging.md)
+  - [Best Practices](../../docs/nixos-and-flakes-book/best-practices/intro.md)
+  - [Custom NIX_PATH and Flake Registry](../../docs/nixos-and-flakes-book/best-practices/nix-path-and-flake-registry.md)
+  - [Remote Deployment](../../docs/nixos-and-flakes-book/best-practices/remote-deployment.md)
+  - [Running Downloaded Binaries on NixOS](../../docs/nixos-and-flakes-book/best-practices/run-downloaded-binaries-on-nixos.md)
+  - [Simplifying NixOS-Related Commands](../../docs/nixos-and-flakes-book/best-practices/simplify-nixos-related-commands.md)
+- [`other-usage-of-flakes/`](../../docs/nixos-and-flakes-book/other-usage-of-flakes/) (6 pages)
+  - [Flake Inputs](../../docs/nixos-and-flakes-book/other-usage-of-flakes/inputs.md)
+  - [Other Usage of Flakes](../../docs/nixos-and-flakes-book/other-usage-of-flakes/intro.md)
+  - [Module System and Custom Options](../../docs/nixos-and-flakes-book/other-usage-of-flakes/module-system.md)
+  - [Flake Outputs](../../docs/nixos-and-flakes-book/other-usage-of-flakes/outputs.md)
+  - [Testing](../../docs/nixos-and-flakes-book/other-usage-of-flakes/testing.md)
+  - [Usage of the New CLI](../../docs/nixos-and-flakes-book/other-usage-of-flakes/the-new-cli.md)
+- [`development/`](../../docs/nixos-and-flakes-book/development/) (6 pages)
+  - [Cross-platform Compilation](../../docs/nixos-and-flakes-book/development/cross-platform-compilation.md)
+  - [Dev Environments](../../docs/nixos-and-flakes-book/development/dev-environments.md)
+  - [Distributed Building](../../docs/nixos-and-flakes-book/development/distributed-building.md)
+  - [Development Environments on NixOS](../../docs/nixos-and-flakes-book/development/intro.md)
+  - [Kernel Development](../../docs/nixos-and-flakes-book/development/kernel-development.md)
+  - [Packaging 101](../../docs/nixos-and-flakes-book/development/packaging-101.md)
+- [Advanced Topics](../../docs/nixos-and-flakes-book/advanced-topics/index.md)
+- [Frequently Asked Questions](../../docs/nixos-and-flakes-book/faq/index.md)

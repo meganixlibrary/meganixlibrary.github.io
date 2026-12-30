@@ -1,0 +1,16 @@
+{
+  "id": "nixpkgs-manual",
+  "name": "Nixpkgs Manual",
+  "homepage": "https://nixos.org/manual/nixpkgs/stable/",
+  "license": "MIT",
+  "kind": "nixos",
+  "official": true,
+  "description": "The Nixpkgs manual of release 26.11: the standard environment, build helpers, fetchers, hooks, languages and frameworks, overrides, overlays, contributing, and the release notes of Nixpkgs.",
+  "attribution": "Eelco Dolstra and the Nixpkgs/NixOS contributors",
+  "changes": "Converted from the Nixpkgs dialect of Markdown to plain Markdown, one page per chapter or section: include blocks, anchors, notes, examples, roles, definition lists and links by id worked out, front matter added; a page that only introduces a part or chapter got a list of the pages under it (Contents); links to files of Nixpkgs point to the pinned commit, links to NixOS options to the pages of nixos-options in this library. The text itself is unchanged.",
+  "upstream": "https://github.com/NixOS/nixpkgs.git",
+  "revision": "2b3e32f383b898dd2d63f0133062d3f176925674",
+  "date": "2026-12-29",
+  "pages": 221,
+  "bytes": 1418404
+}

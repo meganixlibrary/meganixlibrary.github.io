@@ -1,0 +1,356 @@
+# Questions for "python3 tools/nixlib.py test": what people and coding agents ask a NixOS library.
+# One per line: the question, a tab, a regular expression, and for the questions that are kept apart a tab and the
+# name of their set: holdout or holdout2.
+# A question counts as answered when the expression matches one of the first five results. It is looked for in
+# "source/path#anchor | title | heading" of a result, and capitals don't matter.
+# The holdout questions were set apart before the search was tuned (every fifth one of the first list). The holdout2
+# questions were written before the second round of tuning: every other one of 60 new questions that ask what a thing
+# is, how two things differ, what a message made of common words means, something vague, or an exact name.
+# Don't tune with either set: they tell whether a change helps questions in general. "test" shows only their scores;
+# "test --holdout" lists the failed ones.
+services.openssh.enable	nixos-options/services/openssh\.md#servicesopensshenable \|
+black screen after login	nixos-wiki/(NVIDIA|SDDM|GDM|Wayland|Graphics)|arch-wiki/(NVIDIA|Xorg|GDM|SDDM|Kernel_mode_setting|LightDM|Display_manager)|nixos-manual/configuration/x-windows
+how do I roll back an update	nixos-manual/administration/rollback|nixos-wiki/(FAQ|Nixos-rebuild|Rollback)|nix-manual/introduction|home-manager-manual/usage/rollbacks|nix-pills/03
+TimeoutStartSec=	systemd-man/systemd\.service\.5/options/timeoutstartsec
+lib.strings.concatMapStrings	nixpkgs-lib/lib\.strings\.md#libstringsconcatmapstrings \|
+nixos-rebuild	nixos-wiki/Nixos-rebuild|nixos-manual/installation/changing-config|nixos-options/system.*nixos-rebuild
+hardware.nvidia.prime.offload.enable	#hardwarenvidiaprimeoffloadenable \|
+boot.loader.systemd-boot.enable	#bootloadersystemd-bootenable \|
+networking.firewall.allowedTCPPorts	#networkingfirewallallowedtcpports \|
+users.users.<name>.extraGroups	#usersusersnameextragroups \|	holdout
+home.stateVersion	home-manager-options/home.*#homestateversion \|
+system.stateVersion	nixos-options/system.*#systemstateversion \|
+environment.systemPackages	#environmentsystempackages \|
+services.xserver.videoDrivers	#servicesxservervideodrivers \|
+boot.kernelParams	#bootkernelparams \|	holdout
+nixpkgs.config.allowUnfree	nixpkgs-manual/using/configuration|nixos-wiki/Unfree_software|#nixpkgsconfig
+programs.git.enable	(nixos-options|home-manager-options)/programs/git.*#programsgitenable \|
+wayland.windowManager.hyprland.settings	home-manager-options/.*#waylandwindowmanagerhyprlandsettings \|
+security.sudo.wheelNeedsPassword	#securitysudowheelneedspassword \|
+time.timeZone	#timetimezone \|	holdout
+virtualisation.docker.enable	#virtualisationdockerenable \|
+services.pipewire.pulse.enable	#servicespipewirepulseenable \|
+boot.initrd.luks.devices	nixos-options/boot/initrd.*luks|nixos-manual/configuration/luks-file-systems
+networking.hostName	#networkinghostname \|
+nix.settings.experimental-features	nixos-options/nix.*#nixsettings|experimental-features|nixos-wiki/Flakes	holdout
+programs.firefox.profiles	home-manager-options/programs/firefox
+i18n.defaultLocale	#i18ndefaultlocale \|
+services.printing.enable	#servicesprintingenable \|
+fileSystems mount options noatime	nixos-options/fileSystems|nixos-manual/configuration/file-systems|arch-wiki/Fstab
+allowed tcp ports firewall	#networkingfirewallallowedtcpports|nixos-manual/configuration/firewall|nixos-wiki/Firewall	holdout
+openssh PermitRootLogin	nixos-options/services/openssh.*permitrootlogin|nixos-wiki/SSH
+option to set the default shell for a user	#usersusersnameshell|#usersdefaultusershell|nixos-wiki/(Command_Shell|Zsh|Fish)
+home manager option for git user name	home-manager-options/programs/git|nixos-wiki/Git
+xdg.portal.enable	#xdgportalenable \|
+services.tailscale.enable	#servicestailscaleenable \|	holdout
+zramSwap.enable	#zramswapenable \|
+Restart=on-failure	systemd-man/systemd\.service\.5
+OnCalendar=	systemd-man/systemd\.timer\.5
+journalctl show logs of a unit since boot	systemd-man/journalctl\.1|nixos-manual/administration/logging|arch-wiki/Systemd/Journal
+systemd-analyze blame	systemd-man/systemd-analyze\.1|arch-wiki/Improving_performance/Boot_process	holdout
+loginctl enable-linger	systemd-man/loginctl\.1|arch-wiki/Systemd/User
+HandleLidSwitch	systemd-man/logind\.conf\.5|nixos-options/services/logind|arch-wiki/Power_management
+tmpfiles.d	systemd-man/tmpfiles\.d\.5|arch-wiki/Systemd
+DNSOverTLS	systemd-man/resolved\.conf\.5|arch-wiki/Systemd-resolved|nixos-options/services/resolved
+systemd timer run a script every day	systemd-man/systemd\.timer\.5|nixos-wiki/Systemd/timers|arch-wiki/Systemd/Timers|nixos-wiki/Cron	holdout
+WantedBy=multi-user.target	systemd-man/systemd\.unit\.5|systemd-man/systemd\.special\.7|systemd-man/bootup\.7
+coredumpctl	systemd-man/coredumpctl\.1|arch-wiki/Core_dump
+loader.conf timeout	systemd-man/loader\.conf\.5|arch-wiki/Systemd-boot
+ExecStartPre=	systemd-man/systemd\.service\.5
+systemd service environment variables EnvironmentFile	systemd-man/systemd\.exec\.5	holdout
+bootctl install	systemd-man/bootctl\.1
+MemoryMax=	systemd-man/systemd\.resource-control\.5
+systemd-cryptenroll tpm2	systemd-man/systemd-cryptenroll\.1|arch-wiki/Systemd-cryptenroll|nixos-wiki/TPM
+resolvectl status	systemd-man/resolvectl\.1|arch-wiki/Systemd-resolved
+what does After= do in a unit file	systemd-man/systemd\.unit\.5	holdout
+PrivateTmp=	systemd-man/systemd\.exec\.5
+lib.attrsets.mapAttrs'	nixpkgs-lib/lib\.attrsets\.md#libattrsetsmapattrs
+lib.mkIf	nixos-manual/development/option-def|nixpkgs-lib/|nixos-wiki/NixOS_modules|nix-dev/tutorials/module-system
+lib.lists.foldl'	nixpkgs-lib/lib\.lists\.md#liblistsfoldl
+lib.options.mkOption	nixpkgs-lib/lib\.options\.md#liboptionsmkoption|nixos-manual/development/option-declarations	holdout
+lib.types.attrsOf	nixos-manual/development/option-types|nixpkgs-lib/lib\.types
+builtins.fetchTarball	nix-manual/language/builtins.*fetchtarball
+builtins.readFile	nix-manual/language/builtins.*readfile
+string interpolation nix	nix-manual/language/string-interpolation|nix-dev/tutorials/nix-language
+inherit keyword	nix-manual/language/syntax|nix-dev/tutorials/nix-language|nix-pills/04	holdout
+lib.optionals	nixpkgs-lib/lib\.lists\.md#liblistsoptionals
+lib.getExe	nixpkgs-lib/lib\.meta\.md#libmetagetexe
+lib.fileset.toSource	nixpkgs-lib/lib\.fileset\.md#libfilesettosource
+lib.generators.toINI	nixpkgs-lib/lib\.generators\.md#libgeneratorstoini|nixpkgs-manual/functions/generators
+concat map strings	nixpkgs-lib/lib\.strings\.md#libstringsconcatmapstrings	holdout
+import from derivation	nix-manual/language/import-from-derivation
+with expression nix language	nix-manual/language/syntax|nix-dev/tutorials/nix-language|nix-pills/04
+lib.trivial.pipe	nixpkgs-lib/lib\.trivial\.md#libtrivialpipe
+builtins.toJSON	nix-manual/language/builtins.*tojson
+how to merge two attribute sets	nix-manual/language/operators|nixpkgs-lib/lib\.attrsets|nix-dev/tutorials/nix-language	holdout
+lib.strings.hasPrefix	nixpkgs-lib/lib\.strings\.md#libstringshasprefix
+nix flake update	nix-manual/command-ref/new-cli/nix3-flake-update
+nix-collect-garbage -d	nix-manual/command-ref/nix-collect-garbage|nixos-manual/administration/cleaning-store|nixos-wiki/(Storage_optimization|Cleaning_the_nix_store)
+nix-store --gc	nix-manual/command-ref/nix-store/gc|nix-manual/package-management/garbage-collection
+nix develop	nix-manual/command-ref/new-cli/nix3-develop	holdout
+nix profile install	nix-manual/command-ref/new-cli/nix3-profile
+nix-shell -p	nix-manual/command-ref/nix-shell|nix-dev/tutorials/first-steps/ad-hoc-shell-environments|nixos-wiki/Development_environment_with_nix-shell
+nix repl	nix-manual/command-ref/new-cli/nix3-repl
+substituters	nix-manual/command-ref/conf-file/available-settings/substituters|nixos-wiki/Binary_Cache
+trusted-users	nix-manual/command-ref/conf-file/available-settings/trusted-users	holdout
+max-jobs	nix-manual/command-ref/conf-file/available-settings/max-jobs|nix-manual/advanced-topics/cores-vs-jobs
+enable flakes experimental features	nixos-wiki/Flakes|nix-manual/development/experimental-features|nixos-and-flakes-book/nixos-with-flakes/nixos-with-flakes-enabled|experimental-features
+--impure	nix-manual/command-ref/.*#--impure
+auto-optimise-store	nix-manual/command-ref/conf-file/available-settings/auto-optimise-store|nixos-wiki/Storage_optimization
+nix-env -iA	nix-manual/command-ref/nix-env	holdout
+nix-channel --update	nix-manual/command-ref/nix-channel|nixos-manual/installation/upgrading|nixos-wiki/Channel
+nix build keep failed build directory	keep-failed
+nix search	nix-manual/command-ref/new-cli/nix3-search
+nix run	nix-manual/command-ref/new-cli/nix3-run
+garbage collector roots	nix-manual/package-management/garbage-collector-roots|nix-pills/11	holdout
+how is a nix store path hash computed	nix-manual/protocols/store-path|nix-pills/18|nix-manual/store/store-path
+NIX_PATH	nix-manual/command-ref/env-common|nix-pills/15|nixos-and-flakes-book/best-practices/nix-path|nixos-anywhere/howtos/nix-path
+remote builders distributed builds	nix-manual/advanced-topics/distributed-builds|nixos-wiki/Distributed_build|nix-dev/tutorials/nixos/distributed-builds
+what is flake.lock	nix-manual/command-ref/new-cli/nix3-flake|nixos-wiki/Flakes|nix-dev/concepts/flakes|nixos-and-flakes-book/
+copy a store path to another machine over ssh	nix-manual/command-ref/new-cli/nix3-copy|nix-manual/command-ref/nix-copy-closure|nix-manual/package-management/(sharing|ssh)	holdout
+buildPythonPackage	nixpkgs-manual/languages-frameworks/python
+fetchFromGitHub	nixpkgs-manual/build-helpers/fetchers
+overrideAttrs	nixpkgs-manual/using/overrides
+buildGoModule vendorHash	nixpkgs-manual/languages-frameworks/go
+buildRustPackage cargoHash	nixpkgs-manual/languages-frameworks/rust	holdout
+dockerTools.buildImage	nixpkgs-manual/build-helpers/images/dockertools
+writeShellApplication	nixpkgs-manual/build-helpers/trivial-build-helpers
+wrapProgram	nixpkgs-manual/(stdenv/stdenv|build-helpers)|nixos-wiki/Nix_Cookbook
+autoPatchelfHook	nixpkgs-manual/hooks/autopatchelf
+nativeBuildInputs vs buildInputs	nixpkgs-manual/stdenv/stdenv/specifying-dependencies|nixpkgs-manual/stdenv/cross-compilation	holdout
+mkShell	nixpkgs-manual/build-helpers/special/mkshell
+buildFHSEnv	nixpkgs-manual/build-helpers/special/fhs-environments
+installPhase	nixpkgs-manual/stdenv/stdenv/phases
+how to write an overlay	nixpkgs-manual/using/overlays|nixos-wiki/Overlays|nixos-and-flakes-book/nixpkgs/overlays
+package a python application	nixpkgs-manual/languages-frameworks/python|nixos-wiki/Python|nixos-wiki/Packaging	holdout
+meta.license	nixpkgs-manual/stdenv/meta
+symlinkJoin	nixpkgs-manual/build-helpers/trivial-build-helpers
+cross compile for aarch64	nixpkgs-manual/stdenv/cross-compilation|nix-dev/tutorials/cross-compilation|nixos-wiki/Cross_compiling|nixos-and-flakes-book/development/cross-platform
+buildNpmPackage npmDepsHash	nixpkgs-manual/languages-frameworks/javascript
+multiple outputs dev out	nixpkgs-manual/stdenv/multiple-output	holdout
+nixos-generate-config	nixos-manual/installation/installing|nixos-wiki/Nixos-generate-config
+install NixOS UEFI partitioning	nixos-manual/installation/installing
+automatic upgrades	nixos-manual/installation/upgrading|nixos-wiki/Automatic_system_upgrades|#systemautoupgrade
+add a new user account	nixos-manual/configuration/user-mgmt|nixos-options/users
+connect to wifi from the command line during install	nixos-manual/installation/installing|nixos-manual/configuration/wireless|nixos-wiki/(Wpa_supplicant|NetworkManager|Iwd)	holdout
+open a port in the firewall	nixos-manual/configuration/firewall|nixos-wiki/Firewall|#networkingfirewallallowedtcpports
+LUKS encrypted root	nixos-manual/configuration/luks-file-systems|nixos-wiki/Full_Disk_Encryption|arch-wiki/Dm-crypt
+writing a NixOS module with options	nixos-manual/development/(writing-modules|option-declarations)|nixos-wiki/NixOS_modules|nix-dev/tutorials/module-system
+declarative containers	nixos-manual/administration/(declarative-containers|containers)|nixos-wiki/NixOS_Containers
+write a NixOS VM test	nixos-manual/development/(writing-nixos-tests|nixos-tests)|nix-dev/tutorials/nixos/integration-testing	holdout
+build an ISO image	nixos-manual/installation/building-nixos|nix-dev/tutorials/nixos/building-bootable-iso|nixos-wiki/Creating_a_NixOS_live_CD
+what happens during nixos-rebuild switch	nixos-manual/development/what-happens-during-a-system-switch|nixos-wiki/Nixos-rebuild|nixos-manual/installation/changing-config
+static IP address	nixos-manual/configuration/ipv4-config|nixos-wiki/Networking
+choose a different kernel version	nixos-manual/configuration/linux-kernel|nixos-wiki/Linux_kernel|#bootkernelpackages
+boot into an older generation	nixos-manual/administration/rollback|nixos-manual/administration/boot-problems|nixos-wiki/Bootloader	holdout
+free up disk space nix store	nixos-manual/administration/cleaning-store|nixos-wiki/(Storage_optimization|Cleaning_the_nix_store)|nix-manual/package-management/garbage-collection
+enable the GNOME desktop	nixos-manual/modules/services/desktop-managers/gnome|nixos-wiki/GNOME|nixos-options/services/desktopManager/gnome
+install from another Linux distribution	nixos-manual/installation/installing-from-other-distro
+ssh authorized keys for a user	nixos-manual/configuration/ssh|#usersusersnameopensshauthorizedkeyskeys|nixos-wiki/SSH
+nvidia prime offload	nixos-wiki/NVIDIA|#hardwarenvidiaprimeoffload|arch-wiki/PRIME	holdout
+what is a flake	nixos-wiki/Flakes|nix-dev/concepts/flakes|nixos-and-flakes-book/nixos-with-flakes/introduction-to-flakes|nix-manual/command-ref/new-cli/nix3-flake\.md
+bluetooth headphones not connecting	nixos-wiki/Bluetooth|arch-wiki/Bluetooth
+steam	nixos-wiki/Steam|nixpkgs-manual/packages/steam|nixos-options/programs/steam
+install fonts	nixos-wiki/Fonts|#fontspackages|arch-wiki/Fonts
+printer setup cups	nixos-wiki/Printing|arch-wiki/CUPS|nixos-options/services/printing	holdout
+run a downloaded binary that is dynamically linked	nixos-wiki/(Nix-ld|Packaging)|nix-ld/|nixos-and-flakes-book/best-practices/run-downloaded-binaries|nixos-wiki/FAQ
+erase root on every boot	nixos-wiki/Impermanence|impermanence/
+secure boot	nixos-wiki/Secure_Boot|lanzaboote/
+install home manager as a nixos module	home-manager-manual/(installation/nixos|nix-flakes/nixos)|nixos-wiki/Home_Manager|nixos-and-flakes-book/nixos-with-flakes/start-using-home-manager
+tailscale	nixos-wiki/Tailscale|nixos-options/services/tailscale	holdout
+wireguard client config	nixos-wiki/WireGuard|arch-wiki/WireGuard|nixos-options/networking/wireguard
+virt-manager	nixos-wiki/Virt-manager
+zfs on root	nixos-wiki/ZFS
+fingerprint reader login	nixos-wiki/Fingerprint_scanner|arch-wiki/Fprint
+laptop battery life	nixos-wiki/(Laptop|Power_Management)|arch-wiki/(Power_management|Laptop|TLP)	holdout
+dual boot windows clock wrong	nixos-wiki/Dual_Booting_NixOS_and_Windows|arch-wiki/System_time
+screen sharing on wayland not working	nixos-wiki/(Wayland|PipeWire|Hyprland|Sway)|arch-wiki/(Screen_capture|PipeWire|XDG_Desktop_Portal)|hyprland-wiki/|niri/Screencasting
+docker rootless	nixos-wiki/Docker|arch-wiki/Docker|nixos-options/virtualisation/docker
+use unstable packages on stable	nixos-wiki/FAQ|home-manager-manual/faq/unstable|nixos-and-flakes-book/nixos-with-flakes/downgrade-or-upgrade|nixos-and-flakes-book/nixpkgs/multiple-nixpkgs
+allow unfree packages	nixos-wiki/Unfree_software|nixpkgs-manual/using/configuration|nixos-wiki/FAQ	holdout
+set default applications mime	nixos-wiki/Default_applications|arch-wiki/XDG_MIME_Applications|nixos-options/xdg
+keyboard layout	nixos-wiki/Keyboard_Layout_Customization|#servicesxserverxkblayout|#consolekeymap|nixos-manual/configuration/x-windows|arch-wiki/Xorg/Keyboard_configuration
+nextcloud	nixos-wiki/Nextcloud|nixos-manual/modules/services/web-apps/nextcloud
+nginx reverse proxy with letsencrypt	nixos-wiki/(Nginx|ACME)|nixos-manual/modules/security/acme
+python virtualenv on nixos	nixos-wiki/Python|nixpkgs-manual/languages-frameworks/python|nix-dev/guides/recipes/python-environment	holdout
+vscode extensions	nixos-wiki/(Visual_Studio_Code|VSCodium)|home-manager-options/programs/vscode
+swap file	nixos-wiki/Swap|#swapdevices|arch-wiki/Swap
+hibernate	nixos-wiki/(Power_Management|Hibernation|Swap)|arch-wiki/Power_management/Suspend_and_hibernate
+remote unlock luks over ssh	nixos-wiki/Remote_disk_unlocking|arch-wiki/Dm-crypt/Specialties
+garbage collect old generations automatically	nixos-wiki/(Storage_optimization|Cleaning_the_nix_store)|#nixgcautomatic|nixos-manual/administration/cleaning-store	holdout
+direnv	nix-direnv/|nixos-wiki/Direnv|nix-dev/guides/recipes/direnv
+ThinkPad X1 Carbon Gen 9	arch-wiki/Lenovo_ThinkPad_X1_Carbon_\(Gen_9\)
+Dell XPS 13 9310	arch-wiki/Dell_XPS_13_\(9310\)
+Framework Laptop 13 AMD	arch-wiki/Framework_Laptop_13|nixos-hardware/framework
+hardware video acceleration vaapi	arch-wiki/Hardware_video_acceleration|nixos-wiki/Accelerated_Video_Playback	holdout
+xrandr second monitor	arch-wiki/(Xrandr|Multihead)
+fstab mount options	arch-wiki/Fstab
+grub rescue	arch-wiki/GRUB
+ssd trim	arch-wiki/Solid_state_drive|btrfs-docs/Trim|nixos-options/services/fstrim
+pipewire crackling audio	arch-wiki/PipeWire|nixos-wiki/PipeWire	holdout
+gpg agent ssh	arch-wiki/GnuPG|nixos-options/programs/gnupg|home-manager-options/services/gpg-agent
+udev rule for usb device	arch-wiki/Udev|#servicesudevextrarules|nixos-wiki/USB
+touchpad tap to click	arch-wiki/(Libinput|Touchpad_Synaptics)|nixos-wiki/Touchpad|nixos-options/services/libinput
+cpu frequency scaling governor	arch-wiki/CPU_frequency_scaling|#powermanagementcpufreqgovernor|linux-kernel-docs/admin-guide/pm/cpufreq
+hidpi scaling	arch-wiki/HiDPI	holdout
+zram	arch-wiki/Zram|nixos-options/zramSwap|linux-kernel-docs/admin-guide/blockdev/zram|nixos-wiki/Swap
+PCI passthrough GPU to virtual machine	arch-wiki/PCI_passthrough_via_OVMF
+fan speed control	arch-wiki/Fan_speed_control
+microcode updates	arch-wiki/Microcode|#hardwarecpu(intel|amd)updatemicrocode
+unified kernel image	arch-wiki/Unified_kernel_image|systemd-man/ukify|lanzaboote	holdout
+early KMS kernel mode setting	arch-wiki/Kernel_mode_setting
+laptop does not wake up from suspend	arch-wiki/Power_management|linux-kernel-docs/.*(sleep-states|suspend)|nixos-wiki/Power_Management
+acpi_backlight=	linux-kernel-docs/admin-guide/kernel-parameters/acpi_backlight|arch-wiki/Backlight
+mitigations=off	linux-kernel-docs/admin-guide/kernel-parameters/mitigations|linux-kernel-docs/admin-guide/hw-vuln
+mem_sleep_default	linux-kernel-docs/admin-guide/kernel-parameters/mem_sleep_default|linux-kernel-docs/admin-guide/pm/sleep-states	holdout
+transparent hugepages	linux-kernel-docs/admin-guide/mm/transhuge
+magic sysrq	linux-kernel-docs/admin-guide/sysrq
+cgroup v2 memory controller	linux-kernel-docs/admin-guide/cgroup-v2
+vm.swappiness	linux-kernel-docs/admin-guide/sysctl/vm|arch-wiki/Swap
+thinkpad_acpi fan control	linux-kernel-docs/admin-guide/laptops/thinkpad-acpi|arch-wiki/Fan_speed_control	holdout
+kernel tainted flags	linux-kernel-docs/admin-guide/tainted-kernels
+nomodeset	linux-kernel-docs/admin-guide/kernel-parameters/nomodeset|arch-wiki/Kernel_mode_setting
+binfmt_misc	linux-kernel-docs/admin-guide/binfmt-misc
+amd_pstate	linux-kernel-docs/admin-guide/(pm/amd-pstate|kernel-parameters/amd_pstate)|arch-wiki/CPU_frequency_scaling
+overlayfs	linux-kernel-docs/filesystems/overlayfs|nixos-manual/configuration/overlayfs|arch-wiki/Overlay_filesystem	holdout
+btrfs subvolume snapshot	btrfs-docs/(Subvolumes|btrfs-subvolume)|nixos-wiki/Btrfs|arch-wiki/Btrfs
+btrfs scrub	btrfs-docs/(Scrub|btrfs-scrub)|nixos-wiki/Btrfs|arch-wiki/Btrfs
+btrfs send receive	btrfs-docs/(Send-receive|btrfs-send|btrfs-receive)
+btrfs compression zstd level	btrfs-docs/(Compression|btrfs-man5/(compression|mount-options))|nixos-wiki/Btrfs|arch-wiki/Btrfs
+btrfs balance	btrfs-docs/(Balance|btrfs-balance)	holdout
+swapfile on btrfs	btrfs-docs/(Swapfile|btrfs-man5/swapfile)|nixos-wiki/(Btrfs|Swap)|arch-wiki/(Btrfs|Swap)
+mkfs.btrfs	btrfs-docs/mkfs\.btrfs
+predictable network interface names	systemd-docs/PREDICTABLE_INTERFACE_NAMES|nixos-manual/configuration/renaming-interfaces
+debug boot problems systemd	systemd-docs/DEBUGGING|nixos-manual/administration/boot-problems
+systemd credentials LoadCredential	systemd-docs/CREDENTIALS|systemd-man/systemd\.exec\.5|systemd-man/systemd-creds	holdout
+wait for network online before starting service	systemd-docs/NETWORK_ONLINE|systemd-man/systemd\.special\.7|systemd-man/systemd-networkd-wait-online
+TPM2 PCR measurements	systemd-docs/TPM2_PCR_MEASUREMENTS|lanzaboote/explanation/measured-boot
+portable services	systemd-docs/PORTABLE_SERVICES|systemd-man/portablectl
+disko luks btrfs example	disko/
+sops-nix age key	sops-nix/	holdout
+agenix rekey	agenix/
+lanzaboote sbctl create keys	lanzaboote/
+nixos-anywhere install over ssh	nixos-anywhere/
+deploy-rs magic rollback	deploy-rs/
+nixos-hardware framework 13	nixos-hardware/framework	holdout
+NixOS on WSL install	nixos-wsl/
+nixvim	nixvim/
+stylix base16 theme	stylix/
+nh os switch	nh/
+use flake direnv	nix-direnv/|nixos-wiki/Direnv|nix-dev/guides/recipes/direnv	holdout
+nix-locate which package provides a file	nix-index/
+flake-parts perSystem	flake-parts/|nixos-wiki/Flake_Parts
+hyprland keybinds	hyprland-wiki/configuring/core/binds
+hyprland monitor configuration scale	hyprland-wiki/configuring/core/monitors
+hyprland window rules	hyprland-wiki/configuring/core/rules/window-rules	holdout
+niri key bindings	niri/Configuration-Key-Bindings
+uwsm	uwsm/
+nix pills derivation	nix-pills/0(6|7)
+callPackage pattern	nix-pills/13|nix-dev/tutorials/callpackage|nixos-and-flakes-book/nixpkgs/callpackage
+pinning nixpkgs	nix-dev/(reference/pinning-nixpkgs|tutorials/first-steps/towards-reproducibility)	holdout
+nix-ld	nix-ld/|nixos-wiki/Nix-ld|nixos-options/programs/nix-ld
+home-manager switch rollback	home-manager-manual/usage/rollbacks
+home manager standalone install	home-manager-manual/installation/standalone|home-manager-manual/nix-flakes/standalone
+home manager collision error	home-manager-manual/faq/collision
+persist directories impermanence home	impermanence/|nixos-wiki/Impermanence	holdout
+awesome nix list of resources	awesome-nix/|nixos-wiki/Resources
+cryptsetup luksAddKey	cryptsetup/cryptsetup-luksAddKey
+backup luks header	cryptsetup/(cryptsetup-luksHeaderBackup|FAQ/6)|arch-wiki/Dm-crypt/Device_encryption
+flatpak sandbox permissions	flatpak-docs/sandbox-permissions
+NixOS 25.11 release notes	nixos-release-notes/rl-2511	holdout
+what is new in NixOS 26.11	nixos-release-notes/rl-2611
+breaking changes 24.05	nixos-release-notes/rl-2405
+nix 2.24 release notes	nix-manual/release-notes/rl-2\.24
+home manager release 25.05 changes	home-manager-manual/release-notes/rl-2505
+ripgrep	nixpkgs-packages/	holdout
+python313Packages.requests	nixpkgs-packages/sets/python313Packages
+package for jq	nixpkgs-packages/top-level
+obs-studio package	nixpkgs-packages/|nixos-wiki/OBS_Studio
+is there a package for milkytracker	nixpkgs-packages/top-level
+error: experimental Nix feature 'nix-command' is disabled	nixos-wiki/(Flakes|Nixtamal)|nix-manual/development/experimental-features|experimental-features|nixos-and-flakes-book/nixos-with-flakes/nixos-with-flakes-enabled|nix-manual/command-ref/new-cli/nix\.md	holdout
+error: infinite recursion encountered	nixos-manual/(development/(option-def|freeform)|configuration/customizing-packages)|nixos-and-flakes-book/.*module-system|nix-manual/language|nix-dev/guides/best-practices
+collision between two packages	home-manager-manual/faq/collision|nixos-and-flakes-book/faq|nixvim/user-guide/faq|nix-manual/command-ref/nix-env/set-flag
+hash mismatch in fixed-output derivation	nixpkgs-manual/build-helpers/fetchers|nix-dev/tutorials/packaging-existing-software|nixos-wiki/(Overlays|Linux_kernel|Visual_Studio_Code|Packaging)
+error: file 'nixpkgs' was not found in the Nix search path	nix-manual/command-ref/env-common|nixos-anywhere/howtos/nix-path|nix-pills/15|nix-manual/language/constructs/lookup-path|nixos-and-flakes-book/best-practices/nix-path
+cannot coerce a set to a string	nix-manual/language/string-interpolation|nix-dev/tutorials/nix-language|nix-pills/0(4|6)	holdout
+GLIBC_2.38 not found when running a binary	nixos-wiki/(Nix-ld|Packaging)|nix-ld/
+No space left on device	btrfs-docs/|lanzaboote/explanation/troubleshooting|arch-wiki/Btrfs|nixos-manual/administration/cleaning-store|nixos-wiki/(Storage|Bootloader)
+command not found suggest which package	nix-index/|programs/command-not-found|nixos-wiki/Command_Shell
+A definition for option is not of type	nix-dev/tutorials/module-system|home-manager-manual/usage|nixos-manual/development/option-types
+services.fwupd.enable	nixos-options/services/fwupd\.md#servicesfwupdenable \|
+programs.nix-ld.libraries	nixos-options/programs/nix-ld\.md#programsnix-ldlibraries \|
+xdg.portal.extraPortals	options/xdg.*#xdgportalextraportals \|
+fonts.packages	nixos-options/fonts.*#fontspackages \|
+A start job is running for Wait for Network to be Configured	wait-online|nixos-wiki/Systemd/networkd|arch-wiki/Systemd-networkd|systemd-docs/NETWORK_ONLINE
+how do I pin nixpkgs to a specific commit	pinning|towards-reproducibility
+how to override a package version with an overlay	nixos-wiki/Overlays|nixpkgs-manual/using/(overlays|overrides)|nixos-and-flakes-book/nixpkgs/(overlays|overriding)
+set up a swap file	nixos-wiki/Swap|#swapdevices|arch-wiki/Swap\.md#swap-file
+how do I run an AppImage	appimage
+run garbage collection automatically every week	#nixgc|Storage_optimization|cleaning-store
+laptop fan always running at full speed	arch-wiki/Fan_speed_control|nixos-wiki/Laptop|thinkfan|arch-wiki/Laptop\.md
+touchpad tap to click not working	arch-wiki/Libinput|nixos-wiki/Touchpad|arch-wiki/Touchpad_Synaptics|#serviceslibinputtouchpadtapping
+no sound after suspend	arch-wiki/(PulseAudio/Troubleshooting|Advanced_Linux_Sound_Architecture/Troubleshooting|PipeWire|Power_management/Suspend_and_hibernate)|nixos-wiki/(PipeWire|ALSA|PulseAudio)
+wifi keeps disconnecting rtw89	rtw89
+what is a derivation	glossary\.md#(store-)?derivation \||nix-manual/store/derivation/index|nix-manual/language/derivations|nix-pills/06|nixos-wiki/Derivations
+difference between nix-shell and nix develop	nix-manual/command-ref/(new-cli/nix3-develop|nix-shell)|nixos-wiki/Development_environment_with_nix-shell|nixos-and-flakes-book/development/(intro|shell)|nixos-wiki/Flakes
+what does stateVersion mean	stateversion
+what is a closure	glossary\.md#closure \|
+what is a channel	nix-manual/command-ref/files/channels|nixpkgs-manual/channels|nixos-wiki/Channel_branches|nix-manual/command-ref/nix-channel|nixos-manual/installation/upgrading
+what is a substituter	glossary\.md#substituter|available-settings/substituters|nixos-wiki/Binary_Cache|binary-cache-substituter
+what is a systemd unit	systemd-man/systemd\.unit\.5(\.md#(systemdunit5|description)|/description)|arch-wiki/Systemd\.md#(systemd|basic-systemctl-usage|using-units|writing-unit-files)|nixos-wiki/Systemd\.md
+what is a NixOS module	nixos-wiki/NixOS_modules|nixos-manual/development/writing-modules|nix-dev/tutorials/module-system|nixos-manual/configuration/modularity|glossary\.md#(nixos-)?module
+what is a fixed-output derivation	glossary\.md#fixed-output-derivation|content-address\.md#fixed-output|nix-pills/18-nix-store-paths\.md#fixed-output
+difference between nixos-rebuild switch and boot	nixos-manual/installation/changing-config|nixos-wiki/Nixos-rebuild
+difference between flakes and channels	nixos-wiki/(Flakes|Channel_branches|Updating_NixOS)|nix-dev/concepts/flakes|nixos-and-flakes-book/(nixos-with-flakes|introduction|best-practices/nix-path)
+difference between suspend and hibernate	arch-wiki/Power_management/Suspend_and_hibernate|systemd-sleep\.conf|nixos-wiki/Power_Management|linux-kernel-docs/admin-guide/pm/sleep-states
+X11 vs Wayland	(nixos|arch)-wiki/Wayland\.md|(nixos|arch)-wiki/Xorg\.md
+nix build vs nix-build	nix3-build\.md|command-ref/nix-build\.md|nixos-wiki/Nix_\(command\)
+difference between Requires and Wants	systemd\.unit\.5/unit-section-options\.md#(requires|wants)|arch-wiki/Systemd\.md#handling-dependencies|systemd-man/systemd\.unit\.5\.md
+You are in emergency mode	emergency|boot-problems|systemd-docs/DEBUGGING|General_troubleshooting
+Permission denied (publickey)	arch-wiki/(OpenSSH|SSH_keys)|nixos-wiki/(SSH|SSH_public_key_authentication)\.md|nixos-manual/configuration/ssh|authorizedkeys|distributed-builds-setup|sshfs-file-systems
+user is not in the sudoers file	arch-wiki/Sudo\.md|nixos-wiki/Sudo|#securitysudo|nixos-manual/configuration/user-mgmt|#usersusersnameextragroups
+Too many open files	arch-wiki/(Limits\.conf|Nix)\.md|limitnofile|loginlimits
+modprobe: FATAL: Module not found in directory /lib/modules	arch-wiki/General_troubleshooting|arch-wiki/Kernel_module|nixos-wiki/Linux_kernel
+cannot open display	arch-wiki/(Privilege_elevation_for_graphical_applications|Xhost|Xorg|Xauthority|Running_GUI_applications_as_root|Sway|Wayland)\.md|nixos-wiki/(Xorg|Wayland)
+computer boots slowly	Improving_performance/Boot_process|systemd-analyze
+no sound	arch-wiki/(Advanced_Linux_Sound_Architecture/Troubleshooting|PulseAudio/Troubleshooting|PipeWire|Sound_system|Advanced_Linux_Sound_Architecture)\.md|nixos-wiki/(PipeWire|ALSA|PulseAudio|Audio)
+mouse cursor is too small	arch-wiki/(Cursor_themes|HiDPI)|nixos-wiki/Cursor_Themes|hyprland-wiki/.*cursor|#homepointercursor|xcursor
+screen tearing	arch-wiki/(NVIDIA/Troubleshooting|Intel_graphics|AMDGPU|Xorg|Picom|Variable_refresh_rate)\.md|hyprland-wiki/configuring/extra/tearing|nixos-wiki/(NVIDIA|Intel_Graphics)
+blurry fonts	arch-wiki/(Font_configuration|HiDPI|Fonts)\.md|nixos-wiki/Fonts|#fontsfontconfig
+services.xserver.xkb.layout	nixos-options/services/xserver\.md#servicesxserverxkblayout \|
+hardware.bluetooth.enable	nixos-options/hardware/bluetooth\.md#hardwarebluetoothenable \|
+home.packages	home-manager-options/home\.md#homepackages \|
+RestartSec=	systemd\.service\.5/options/restartsec
+builtins.fetchGit	nix-manual/language/builtins/fetchgit
+keep-outputs	available-settings/keep-outputs
+intel_iommu=	kernel-parameters/intel_iommu
+what is an overlay	nixos-wiki/Overlays|nixpkgs-manual/using/overlays|nixos-and-flakes-book/nixpkgs/overlays	holdout2
+what is the nix store	nix-manual/store/index|glossary\.md#(nix-)?store \|	holdout2
+what is home manager	home-manager-manual/(index|introduction)|nixos-wiki/Home_Manager	holdout2
+what is a profile in nix	nix-manual/command-ref/files/profiles|nix-manual/package-management/profiles|glossary\.md#profile|nix3-profile\.md#(nix-profile|description)	holdout2
+what is nixpkgs	nix-dev/reference/glossary\.md#nixpkgs|nixpkgs-manual/(preface|index)|nixos-wiki/Nixpkgs\.md	holdout2
+what does IFD mean	glossary\.md#ifd|import-from-derivation\.md|nixos-wiki/Import_From_Derivation	holdout2
+difference between nix-env and nix profile	nix3-profile\.md|nixos-wiki/Nix_\(command\)|nix-manual/command-ref/nix-env\.md|nix-manual/package-management/profiles	holdout2
+override vs overrideAttrs	nixpkgs-manual/using/overrides|nixos-and-flakes-book/nixpkgs/overriding|nixos-wiki/Nixpkgs/Modifying_packages	holdout2
+mkDefault vs mkForce	nixos-manual/development/option-def|modularize-the-configuration\.md#libmkoverride|nixos-manual/configuration/modularity|#libmodulesmk(force|default|override)	holdout2
+systemd timer vs cron	arch-wiki/Systemd/Timers|nixos-wiki/Systemd/timers|nixos-wiki/Cron|arch-wiki/Cron	holdout2
+difference between environment.systemPackages and home.packages	#environmentsystempackages|#homepackages|nixos-manual/configuration/(declarative-packages|package-mgmt)|nixos-wiki/Home_Manager|home-manager-manual	holdout2
+systemd-boot vs grub	nixos-wiki/Bootloader|arch-wiki/Arch_boot_process|arch-wiki/(Systemd-boot|GRUB)\.md|nixos-wiki/Systemd/boot	holdout2
+Failed to start Load Kernel Modules	systemd-modules-load|modules-load\.d|arch-wiki/Kernel_module|#bootkernelmodules	holdout2
+A stop job is running for	timeoutstopsec|arch-wiki/Systemd/User|systemd-system\.conf|arch-wiki/Systemd\.md|General_troubleshooting	holdout2
+Temporary failure in name resolution	arch-wiki/(Domain_name_resolution|Network_configuration|Systemd-resolved|Resolv\.conf)|nixos-wiki/(Systemd/resolved|Networking|NetworkManager)|resolved\.conf|systemd-resolved|#networkingnameservers	holdout2
+warning: Git tree is dirty	available-settings/warn-dirty|working-with-local-files|nixos-wiki/Flakes|nix3-flake\.md	holdout2
+Dependency failed for Local File Systems	arch-wiki/Fstab|systemd\.mount|boot-problems|systemd-fstab-generator|General_troubleshooting|nixos-wiki/Filesystems	holdout2
+access to absolute path is forbidden in pure evaluation mode	available-settings/pure-eval|nix3-flake\.md|nixos-wiki/Flakes|impure	holdout2
+screen flickering	arch-wiki/(Intel_graphics|AMDGPU|NVIDIA/Troubleshooting|ATI|Xorg|Variable_refresh_rate)\.md|nixos-wiki/(Intel_Graphics|NVIDIA|AMD_GPU|Graphics)	holdout2
+external monitor not detected	arch-wiki/(Xrandr|Multihead|NVIDIA_Optimus|PRIME|Kernel_mode_setting|External_GPU)\.md|hyprland-wiki/configuring/core/monitors|nixos-wiki/(NVIDIA|Xorg|Wayland)	holdout2
+laptop gets hot	arch-wiki/(Laptop|Fan_speed_control|CPU_frequency_scaling|Thermald|Undervolting_CPU|Power_management)\.md|nixos-wiki/(Laptop|Power_Management)|thermald	holdout2
+computer freezes when out of memory	oomd|earlyoom|out-of-memory|[^a-z]oom[^a-z]|Improving_performance\.md	holdout2
+forgot root password	arch-wiki/Reset_lost_root_password|nixos-wiki/Change_root|nixos-manual/administration/boot-problems	holdout2
+networking.networkmanager.enable	nixos-options/networking/networkmanager\.md#networkingnetworkmanagerenable \|	holdout2
+programs.steam.enable	nixos-options/programs/steam\.md#programssteamenable \|	holdout2
+boot.kernelPackages	nixos-options/boot\.md#bootkernelpackages \|	holdout2
+AccuracySec=	systemd-man/systemd\.timer\.5\.md#accuracysec	holdout2
+lib.attrsets.filterAttrs	nixpkgs-lib/lib\.attrsets\.md#libattrsetsfilterattrs \|	holdout2
+nix flake check	nix3-flake-check	holdout2
+lib.strings.splitString	nixpkgs-lib/lib\.strings\.md#libstringssplitstring \|	holdout2

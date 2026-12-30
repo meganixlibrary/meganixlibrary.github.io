@@ -1,0 +1,16 @@
+{
+  "id": "home-manager-manual",
+  "name": "Home Manager manual",
+  "homepage": "https://nix-community.github.io/home-manager/",
+  "license": "MIT",
+  "kind": "home-manager",
+  "official": true,
+  "description": "The Home Manager manual: installing, using, Nix flakes, writing modules, contributing, FAQ, and the release notes of every release.",
+  "attribution": "Home Manager contributors",
+  "changes": "Converted from the Markdown of nixos-render-docs to plain Markdown, one page for each file as on upstream's site, front matter added, links adjusted; the text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/home-manager.git",
+  "revision": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
+  "date": "2026-12-29",
+  "pages": 59,
+  "bytes": 214693
+}

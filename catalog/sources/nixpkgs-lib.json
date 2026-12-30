@@ -1,0 +1,16 @@
+{
+  "id": "nixpkgs-lib",
+  "name": "Nixpkgs Library Functions",
+  "homepage": "https://nixos.org/manual/nixpkgs/stable/#sec-functions-library",
+  "license": "MIT",
+  "kind": "reference",
+  "official": true,
+  "description": "The reference of the Nixpkgs library (lib.strings, lib.attrsets, lib.lists and the others) of release 26.11, made from the doc comments in lib/: a page per set, a heading per function with its type, arguments and examples.",
+  "attribution": "Eelco Dolstra and the Nixpkgs/NixOS contributors",
+  "changes": "Converted from the Nixpkgs dialect of Markdown to plain Markdown, one page per chapter or section: include blocks, anchors, notes, examples, roles, definition lists and links by id worked out, front matter added; a page that only introduces a part or chapter got a list of the pages under it (Contents); links to files of Nixpkgs point to the pinned commit, links to NixOS options to the pages of nixos-options in this library. The title of a set is written as lib.<set>, where the official manual has the bare name. The text itself is unchanged.",
+  "upstream": "https://github.com/NixOS/nixpkgs.git",
+  "revision": "2b3e32f383b898dd2d63f0133062d3f176925674",
+  "date": "2026-12-29",
+  "pages": 21,
+  "bytes": 349499
+}

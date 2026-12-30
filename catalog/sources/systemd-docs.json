@@ -1,0 +1,16 @@
+{
+  "id": "systemd-docs",
+  "name": "systemd.io",
+  "homepage": "https://systemd.io",
+  "license": "LGPL-2.1-or-later",
+  "kind": "linux",
+  "official": true,
+  "description": "The documents of systemd.io for systemd 262.2: interfaces and specifications, concepts, guides for users, administrators and developers.",
+  "attribution": "The systemd project and its contributors",
+  "changes": "Front matter replaced, links between the documents adjusted, HTML and the template code of the site worked out, pictures replaced by links. Every page starts with its title as its only top heading: where a document has several top headings, the further ones are one level lower, or all of them are, under the title that the site lists the document with. The text itself is unchanged.",
+  "upstream": "https://github.com/systemd/systemd.git",
+  "revision": "63511d7283d7d0e2a2fc28075481afaf1a7be8f5",
+  "date": "2026-11-04",
+  "pages": 95,
+  "bytes": 949668
+}

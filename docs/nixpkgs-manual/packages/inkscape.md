@@ -1,0 +1,32 @@
+---
+title: "Inkscape"
+source: "nixpkgs-manual"
+url: "https://nixos.org/manual/nixpkgs/stable/#sec-inkscape"
+license: "MIT"
+---
+
+# Inkscape
+
+[Inkscape](https://inkscape.org) is a powerful vector graphics editor.
+
+## Plugins
+
+Inkscape plugins are collected in the [`inkscape-extensions`](https://search.nixos.org/packages?query=inkscape-extensions) package set. To enable them, use an override on `inkscape-with-extensions`:
+
+```nix
+inkscape-with-extensions.override {
+  inkscapeExtensions = with inkscape-extensions; [ inkstitch ];
+}
+```
+
+Similarly, this works in the shell:
+
+```bash
+$ nix-shell -p 'inkscape-with-extensions.override { inkscapeExtensions = with inkscape-extensions; [inkstitch]; }'
+[nix-shell:~]$ # Ink/Stitch is now available via the extension menu
+[nix-shell:~]$ inkscape
+```
+
+All available extensions can be enabled by passing `inkscapeExtensions = null;`.
+
+> **Note:** Loading the Inkscape extensions stand-alone (without using `override`) does not affect Inkscape at all.

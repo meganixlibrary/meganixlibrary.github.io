@@ -1,0 +1,16 @@
+{
+  "id": "impermanence",
+  "name": "impermanence",
+  "homepage": "https://github.com/nix-community/impermanence",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "NixOS and Home Manager modules for a root file system that is wiped at every boot: how to set it up (tmpfs, Btrfs) and how to say what stays.",
+  "attribution": "Nix community projects (the impermanence contributors)",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged. The README is written in Org: pandoc made Markdown of it first.",
+  "upstream": "https://github.com/nix-community/impermanence.git",
+  "revision": "2d2055b71d42671d37737ca52deb45851d4ed51b",
+  "date": "2026-12-18",
+  "pages": 1,
+  "bytes": 15035
+}

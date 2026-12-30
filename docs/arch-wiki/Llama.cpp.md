@@ -1,0 +1,155 @@
+---
+title: "Llama.cpp"
+source: "arch-wiki"
+url: "https://wiki.archlinux.org/title/Llama.cpp"
+license: "GFDL-1.3-or-later"
+categories: ["Development", "Graphics"]
+revision: 883933
+updated: "2026-08-27"
+---
+
+# Llama.cpp
+
+**Related articles**
+
+- [Vulkan](Vulkan.md)
+- [General-purpose computing on graphics processing units](General-purpose_computing_on_graphics_processing_units.md)
+- [Ollama](Ollama.md)
+
+[Large language model](https://en.wikipedia.org/wiki/Large_language_model) (LLM) inference in C/C++.
+
+## Installation
+
+> **This article or section needs expansion.** **Reason:** If the user should install multiple backends, how are they to determine which one to use? (Discuss in [Talk:Llama.cpp](https://wiki.archlinux.org/title/Talk:Llama.cpp))
+
+[Install](Help/Reading.md#installation-of-packages) [llama-cpp](https://archlinux.org/packages/?name=llama-cpp), plus one of the following backends:
+
+- [ggml-vulkan](https://archlinux.org/packages/?name=ggml-vulkan) for inference with [Vulkan](Vulkan.md).
+- [ggml-cuda](https://archlinux.org/packages/?name=ggml-cuda) for inference with [CUDA](General-purpose_computing_on_graphics_processing_units.md#cuda).
+- [ggml-hip](https://archlinux.org/packages/?name=ggml-hip) for inference with [ROCm](General-purpose_computing_on_graphics_processing_units.md#rocm).
+- [ggml-sycl](https://archlinux.org/packages/?name=ggml-sycl) for inference with [SYCL](General-purpose_computing_on_graphics_processing_units.md#sycl).
+- [ggml-blas](https://archlinux.org/packages/?name=ggml-blas) for inference with [OpenBLAS](https://en.wikipedia.org/wiki/OpenBLAS).
+- [ggml-openvino](https://archlinux.org/packages/?name=ggml-openvino) for inference with [OpenVINO](https://en.wikipedia.org/wiki/OpenVINO).
+
+> **Note:** For inference with [Vulkan](Vulkan.md), ensure you also have the appropriate Vulkan driver installed.
+
+## Usage
+
+Primary executables are `llama-cli` and `llama-server`.
+
+### llama-cli
+
+`llama-cli` returns an interactive prompt in command-line:
+
+```
+$ llama-cli -m model.gguf
+```
+
+### llama-server
+
+`llama-server` launches an API server with a built-in WebUI:
+
+```
+$ llama-server --host address --port port -m model.gguf
+```
+
+## Obtaining models
+
+llama.cpp uses models in the GGUF format.
+
+### Download from Hugging Face
+
+Download models from [Hugging Face](https://huggingface.co) using the `-hf` flag:
+
+```
+$ llama-cli -hf org/model
+```
+
+> **Warning:** This may overwrite an existing model file without prompting.
+
+### Manual download
+
+Models can be downloaded manually using a full URL and a downloader such as [wget](https://archlinux.org/packages/?name=wget) or [curl](https://archlinux.org/packages/?name=curl).
+
+## Tips and tricks
+
+### Model quantization
+
+Quantization lowers model precision to reduce memory usage.
+
+GGUF models use suffixes to indicate quantization level. Generally, lower numbers (e.g. **Q4**) use less memory but may reduce quality compared to higher numbers (e.g. **Q8**).
+
+### Knowledge distillation
+
+Knowledge distillation compresses a larger model into a smaller model by training the smaller model to follow the behaviors of the larger model.
+
+Typically, GGUF models indicate knowledge distillation using the `student-teacher-distill` denotation, where:
+
+- `student` represents the smaller model.
+- `teacher` represents the larger model.
+
+### Specifying context size
+
+llama.cpp loads the context size from the model by default, and it allocates memory for the whole context window.
+
+Specify a lower context size in case you run out of memory.
+
+```
+$ llama-cli -c 32000 -m model.gguf
+```
+
+### Key-value cache quantization
+
+For further memory efficiency, you can quantize the key-value cache.
+
+```
+$ llama-cli -ctk q8_0 -ctv q8_0 -m model.gguf
+```
+
+This, combined with a lower context size, can significantly reduce memory usage.
+
+> **Note:**
+> - Aggressive quantization on **keys** reduces quality noticeably.
+> - Aggressive quantization on **values** is usually better tolerated, but still risks degradation.
+
+### Agent system
+
+While the API server runs a WebUI, the same endpoint also operates as an OpenAI-compatible server. It can be paired with a coding agent like [opencode](https://archlinux.org/packages/?name=opencode).
+
+Alternatively, the WebUI has introduced built-in agent capabilities.
+
+#### Built-in tools
+
+To enable built-in tools for filesystem operations and shell access, start llama-server with:
+
+```
+$ llama-server --tools all -m model.gguf
+```
+
+This, combined with a reasonably strong reasoning model, can be considered as a minimal coding agent running in web browser.
+
+> **Warning:** Be very aware, that all interactions are submitted to the operating system on the behalf of whoever is running the API server. **At no time** should the API server be exposed to the network and/or running as root with built-in tools enabled!
+
+#### Model Context Protocol servers
+
+Other tools (e.g. web_search, fetch) can be integrated to the WebUI, given that the tools are served as MCP endpoints.
+
+### Monitoring GPU utilization
+
+See [Graphics processing unit#Monitoring](Graphics_processing_unit.md#monitoring).
+
+## Troubleshooting
+
+### MCP requests denied by CORS policy
+
+To use the WebUI with an MCP endpoint hosted online, enable MCP CORS proxy:
+
+```
+$ llama-server --ui-mcp-proxy -m model.gguf
+```
+
+## See also
+
+- [Upstream GitHub repository](https://github.com/ggml-org/llama.cpp)
+- [Upstream guide: using the new WebUI of llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/16938)
+- [Upstream guide: running gpt-oss with llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15396)

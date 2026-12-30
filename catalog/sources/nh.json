@@ -1,0 +1,16 @@
+{
+  "id": "nh",
+  "name": "nh",
+  "homepage": "https://github.com/nix-community/nh",
+  "license": "EUPL-1.2",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "nh, a command that wraps nixos-rebuild, home-manager and darwin-rebuild with build diffs and confirmation, plus search and garbage collection: usage, configuration, remote builds. Describes version 4.5.2, the one in NixOS 26.11.",
+  "attribution": "The nh contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged. The HTML header of the README is replaced by the name and its one line of text.",
+  "upstream": "https://github.com/nix-community/nh.git",
+  "revision": "69abbc2cd44609b649fbf00d6c387f4f7fc56c94",
+  "date": "2026-11-28",
+  "pages": 2,
+  "bytes": 31816
+}

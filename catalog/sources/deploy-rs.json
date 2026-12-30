@@ -1,0 +1,16 @@
+{
+  "id": "deploy-rs",
+  "name": "deploy-rs",
+  "homepage": "https://github.com/serokell/deploy-rs",
+  "license": "MPL-2.0",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "deploy-rs, a tool that deploys NixOS systems and other Nix profiles from a flake to remote machines over SSH, with automatic rollback (magic rollback): usage, the deploy output of a flake, options per node and profile.",
+  "attribution": "Serokell, Yannik Sander and the deploy-rs contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/serokell/deploy-rs.git",
+  "revision": "0ce0cab976b2b9fad4ebbe21d366300830f4a67a",
+  "date": "2026-12-23",
+  "pages": 1,
+  "bytes": 12644
+}

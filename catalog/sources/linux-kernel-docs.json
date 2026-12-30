@@ -1,0 +1,16 @@
+{
+  "id": "linux-kernel-docs",
+  "name": "Linux kernel documentation",
+  "homepage": "https://www.kernel.org/doc/html/v6.18/",
+  "license": "GPL-2.0-only",
+  "kind": "linux",
+  "official": true,
+  "description": "The documentation of Linux 6.18 for administrators: the kernel's command-line parameters, sysctl settings, hardware vulnerabilities, device mapper, memory management, power management and the file systems.",
+  "attribution": "The kernel development community",
+  "changes": "Converted from reStructuredText to Markdown: Sphinx directives worked out, references between the documents turned into links, tables with nested content flattened, pictures replaced by links. The list of kernel parameters got a heading per parameter and the list of device numbers a heading per number, with the text below each heading as upstream has it. Every page starts with its title as its only top heading: further top headings of a document are one level lower. Front matter added. The text itself is unchanged.",
+  "upstream": "https://github.com/torvalds/linux.git",
+  "revision": "7d0a66e4bb9081d75c82ec4957c50034cb0ea449",
+  "date": "2025-11-30",
+  "pages": 2119,
+  "bytes": 6756067
+}

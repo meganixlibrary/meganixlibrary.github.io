@@ -1,0 +1,65 @@
+---
+title: "DAViCal"
+source: "arch-wiki"
+url: "https://wiki.archlinux.org/title/DAViCal"
+license: "GFDL-1.3-or-later"
+categories: ["WebDAV"]
+revision: 857774
+updated: "2025-12-20"
+---
+
+# DAViCal
+
+**Related articles**
+
+- [Radicale](Radicale.md)
+
+[DAViCal](https://www.davical.org/) is a server implementing the CalDAV and CardDAV protocol. It is solely a server, with minimal direct user interaction, instead relying on using CalDav clients, such as Apple's iCal.app, iOS (iPhone, iPad, iPod), Thunderbird with Sunbird, or Evolution.
+
+## Installation
+
+### Installing pre-requisites
+
+DAViCal is written in [PHP](PHP.md) and uses the [PostgreSQL](PostgreSQL.md) database as its backend to store the calendar information. Currently it only supports PostgreSQL, but there is work to support other databases as well.
+
+[Install](Help/Reading.md#installation-of-packages) [davical](https://aur.archlinux.org/packages/davical/) (AUR), [postgresql](https://archlinux.org/packages/?name=postgresql), [php](https://archlinux.org/packages/?name=php), and [php-pgsql](https://archlinux.org/packages/?name=php-pgsql).
+
+The installation directories are defined by [Web application package guidelines](https://wiki.archlinux.org/title/Web_application_package_guidelines) and are slightly different than upstream documentation (`/usr/share/webapps/davical` and `/etc/webapps/davical`).
+
+DAViCal is a web application, and therefore you need a web server set up as well. Here [Nginx](Nginx.md) will be assumed, but DAViCal can run on nearly any web server (some may stop processing requests when they see the CalDAV HTTP headers, and therefore DAViCal will not be able to see them).
+
+### Preparing PostgreSQL
+
+First of all, you should set up PostgreSQL so it can start up by following [PostgreSQL#Installation](PostgreSQL.md#installation).
+
+DAViCal requires two independent accounts to be set up, one for accessing the database from the web application, which will be limited in power, and another that will be used for administrating the DAViCal related tables.
+
+In order to do so, you will need to edit `/var/lib/postgres/data/pg_hba.conf`:
+
+Add the following lines:
+
+```
+   local   davical         davical_app                             trust
+   local   davical         davical_dba                             trust
+```
+
+Make sure that you have a 'root' role in your database. If you do not, create it by becoming the postgres user as described on [PostgreSQL](PostgreSQL.md) page and execute the following:
+
+```
+$ createuser -s -U postgres --interactive
+$ Enter name of role to add: root
+```
+
+Prepare database by running create-database.sh script as root:
+
+```
+# /usr/share/webapps/davical/dba/create-database.sh
+```
+
+Then run createdb as root:
+
+```
+# createdb
+```
+
+If your PostgreSQL server is on a remote host, use [DAViCal PostgreSQL_Config](https://wiki.davical.org/index.php/PostgreSQL_Config) instead of the instructions above.

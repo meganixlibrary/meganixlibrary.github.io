@@ -1,0 +1,10 @@
+.work/
+.private/
+.cache/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+*.new/
+result
+result-*

@@ -1,0 +1,16 @@
+{
+  "id": "hyprland-wiki",
+  "name": "Hyprland Wiki",
+  "homepage": "https://wiki.hypr.land/0.57.0/",
+  "license": "BSD-3-Clause",
+  "kind": "desktop",
+  "official": true,
+  "description": "The Hyprland wiki as it was when Hyprland 0.57.0 came out (NixOS 26.11 has Hyprland 0.57.2): configuration, binds, dispatchers, window rules, monitors, layouts, the hypr* tools (hyprlock, hypridle, hyprpaper), plugins, Nix and NVIDIA.",
+  "attribution": "vaxerski and the contributors of the Hyprland wiki",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged. The lists of sub-pages that the site makes are written out as lists of links.",
+  "upstream": "https://github.com/hyprwm/hyprland-wiki.git",
+  "revision": "d8e780c65dbb7b903b104b7739f3970d27c98b62",
+  "date": "2026-10-28",
+  "pages": 120,
+  "bytes": 496825
+}

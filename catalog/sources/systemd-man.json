@@ -1,0 +1,16 @@
+{
+  "id": "systemd-man",
+  "name": "systemd manual pages",
+  "homepage": "https://www.freedesktop.org/software/systemd/man/262/",
+  "license": "LGPL-2.1-or-later AND MIT-0",
+  "kind": "linux",
+  "official": true,
+  "description": "Every manual page of systemd 262.2: the settings of unit files, the commands, the services and their configuration files, the library and the D-Bus interfaces.",
+  "attribution": "The systemd project and its contributors",
+  "changes": "Converted from DocBook to Markdown: the snippets and example files that a page includes are worked in, the values that the build fills in are upstream's defaults, references between manual pages are links, and the name of every option and directive is a heading. Front matter added. The text itself is unchanged.",
+  "upstream": "https://github.com/systemd/systemd.git",
+  "revision": "63511d7283d7d0e2a2fc28075481afaf1a7be8f5",
+  "date": "2026-11-04",
+  "pages": 784,
+  "bytes": 5276509
+}

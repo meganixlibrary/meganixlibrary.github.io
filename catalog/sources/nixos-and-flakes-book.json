@@ -1,0 +1,16 @@
+{
+  "id": "nixos-and-flakes-book",
+  "name": "NixOS & Flakes Book",
+  "homepage": "https://nixos-and-flakes.thiscute.world/",
+  "license": "CC-BY-SA-4.0",
+  "kind": "ecosystem",
+  "official": false,
+  "description": "An unofficial, opinionated book for beginners: NixOS with flakes, Home Manager, the module system, Nixpkgs overrides and overlays, the Nix store and binary caches, development environments, best practices.",
+  "attribution": "Ryan Yin and the contributors of the NixOS & Flakes Book",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/ryan4yin/nixos-and-flakes-book.git",
+  "revision": "d15250a1fbe298087fd73eb748afc28773201d04",
+  "date": "2026-11-01",
+  "pages": 44,
+  "bytes": 276319
+}

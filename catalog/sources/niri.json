@@ -1,0 +1,16 @@
+{
+  "id": "niri",
+  "name": "niri",
+  "homepage": "https://niri-wm.github.io/niri/",
+  "license": "GPL-3.0-or-later",
+  "kind": "desktop",
+  "official": true,
+  "description": "The scrollable-tiling Wayland compositor niri: getting started, every section of the configuration (input, outputs, key bindings, layout, window rules, animations), IPC, screencasting, Xwayland, NVIDIA, FAQ. Describes version 26.04, the one in NixOS 26.11.",
+  "attribution": "Ivan Molodetskikh and the niri contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged. Titles are made from the file names, as the site does. The small 'Since' and 'Until' marks are written as (Since: version).",
+  "upstream": "https://github.com/niri-wm/niri.git",
+  "revision": "8ed0da44d974c32c6877d2f4630c314da0717ecb",
+  "date": "2026-04-25",
+  "pages": 44,
+  "bytes": 298997
+}

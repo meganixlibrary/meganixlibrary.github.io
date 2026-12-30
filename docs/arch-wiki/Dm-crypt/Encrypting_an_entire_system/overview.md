@@ -1,0 +1,43 @@
+---
+title: "dm-crypt/Encrypting an entire system: Overview"
+source: "arch-wiki"
+url: "https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system#Overview"
+license: "GFDL-1.3-or-later"
+aliases: ["Full disk encryption"]
+categories: ["Data-at-rest encryption", "Installation process"]
+revision: 886861
+updated: "2026-10-04"
+part_of: "Dm-crypt/Encrypting_an_entire_system.md"
+---
+
+# dm-crypt/Encrypting an entire system: Overview
+
+Securing a root file system is where *dm-crypt* excels, feature and performance-wise. Unlike selectively encrypting non-root file systems, an encrypted root file system can conceal information such as which programs are installed, the usernames of all user accounts, and common data-leakage vectors such as [locate](../../Locate.md) and `/var/log/`. Furthermore, an encrypted root file system makes tampering with the system far more difficult, as everything except the [boot loader](../../Arch_boot_process.md#boot-loader) and (usually) the kernel is encrypted.
+
+All scenarios illustrated in the following share these advantages, other pros and cons differentiating them are summarized below:
+
+| Scenarios | Advantages | Disadvantages |
+|---|---|---|
+| [#LUKS on a partition](luks-on-a-partition.md)<br>shows a basic and straightforward set-up for a fully LUKS encrypted root. | - Simple partitioning and setup<br>- On a GPT partitioned disk, [systemd can auto-mount](../../Systemd.md#gpt-partition-automounting) the root partition. | - Inflexible; disk-space to be encrypted has to be pre-allocated |
+| [#LUKS on a partition with TPM2 and Secure Boot](luks-on-a-partition-with-tpm2-and-secure-boot.md)<br>Similar to the example above, with Secure Boot and TPM2 providing additional layers of security. | Same advantages as above, and<br>- Secure Boot allows protection against [Evil maid attacks](https://en.wikipedia.org/wiki/Evil_maid_attack)<br>- TPM2 prevents the system from being unlocked if Secure Boot is disabled or modified | - Same disadvantages as above. |
+| [#LVM on LUKS](lvm-on-luks.md)<br>achieves partitioning flexibility by using LVM inside a single LUKS encrypted partition. | - Simple partitioning with knowledge of LVM<br>- Only one key required to unlock all volumes (e.g. easy resume-from-disk setup)<br>- Volume layout not visible when locked<br>- Easiest method to allow [suspension to disk](../Swap_encryption.md#with-suspend-to-disk-support) | - LVM adds an additional mapping layer and hook<br>- Less useful, if a singular volume should receive a separate key<br>- If you have several LVM physical volumes (PVs) in a volume group that you want to use inside LUKS, then each physical volume must be encrypted separately using LUKS. In order to use them, all containers must be unlocked individually before the volume group is activated during system boot. |
+| [#LUKS on LVM](luks-on-lvm.md)<br>uses dm-crypt only after the LVM is setup. | - LVM can be used to have encrypted volumes span multiple disks<br>- Easy mix of un-/encrypted volume groups | - Complex; changing volumes requires changing encryption mappers too<br>- Volumes require individual keys<br>- LVM layout is visible when locked<br>- Slower boot time; each encrypted LV must be unlocked seperately |
+| [#LUKS on software RAID](luks-on-software-raid.md)<br>uses dm-crypt only after RAID is setup. | - Analogous to LUKS on LVM | - Analogous to LUKS on LVM and Encrypted boot partition (GRUB) |
+| [#Plain dm-crypt](plain-dm-crypt.md)<br>uses dm-crypt plain mode, i.e. without a LUKS header and its options for multiple keys.<br>This scenario also employs USB devices for `/boot` and key storage, which may be applied to the other scenarios. | - Data resilience for cases where a LUKS header may be damaged<br>- Allows [deniable encryption](https://en.wikipedia.org/wiki/Deniable_encryption)<br>- Helps addressing [problems](../Specialties.md#discardtrim-support-for-solid-state-drives-ssd) with SSDs | - High care to all encryption parameters is required<br>- Single encryption key and no option to change it<br>- Very complicated setup for a regular-use system |
+| [#Encrypted boot partition (GRUB)](encrypted-boot-partition-grub.md)<br>shows how to encrypt the boot partition using the GRUB boot loader.<br>This scenario also employs an EFI system partition, which may be applied to the other scenarios. | - Same advantages as the scenario the installation is based on (LVM on LUKS for this particular example)<br>- Less data is left unencrypted, i.e. the boot loader and the EFI system partition, if present | - Same disadvantages as the scenario the installation is based on (LVM on LUKS for this particular example)<br>- More complicated configuration<br>- Not supported by other boot loaders<br>- [GRUB takes a long time to unlock LUKS](../../GRUB/Tips_and_tricks.md#speeding-up-luks-decryption-in-grub), thus slowing down boot |
+| [#Root on ZFS](root-on-zfs.md) | - In the case of a encrypted `zpool` all datasets are contained inside the same cryptographic environment making it easy to dual-boot and share data across installs.<br>- Backups can be made to a destination with an unencrypted zfs setup. Snapshots will be [encrypted natively on the destination](https://freebsdfoundation.org/our-work/journal/browser-based-edition/storage-and-filesystems/protecting-data-with-zfs-native-encryption/#:~:text=As%20you%20have%20seen%2C%20ZFS,able%20to%20mount%20the%20dataset.). | - [ZFS will not encrypt](https://openzfs.github.io/openzfs-docs/man/v2.2/8/zfs-load-key.8.html) metadata related to the pool structure, including dataset and snapshot names, dataset hierarchy, properties, file size, file holes, and deduplication tables (though the deduplicated data itself is encrypted).<br>- Pool creation requires the user to have a more in-depth knowledge of disks geometry setting even block size (`ashift`) for best performance.<br>- ZFS has some caveats with its own implementation of `aes` and some encryption algorithms [may not perform well](https://github.com/openzfs/zfs/issues/15276).<br>- Swap on a `zvol` or file inside a dataset is a [old and well-known issue](https://github.com/openzfs/zfs/issues/7734) with no workaround other than having your swap in another partition or lv and suspend to disk disabled (see below). |
+
+While all above scenarios provide much greater protection from outside threats than encrypted secondary file systems, they also share a common disadvantage: any user in possession of the encryption key is able to decrypt the entire drive, and therefore can access other users' data. If that is of concern, it is possible to use a combination of block device and stacked file system encryption and reap the advantages of both. See [Data-at-rest encryption](../../Data-at-rest_encryption.md) to plan ahead.
+
+See [dm-crypt/Drive preparation#Partitioning](../Drive_preparation.md#partitioning) for a general overview of the partitioning strategies used in the scenarios.
+
+Another area to consider is whether to set up an encrypted swap partition and what kind. See [dm-crypt/Swap encryption](../Swap_encryption.md) for alternatives.
+
+If you anticipate to protect the system's data not only against physical theft, but also have a requirement of precautions against logical tampering, see [dm-crypt/Specialties#Securing the unencrypted boot partition](../Specialties.md#securing-the-unencrypted-boot-partition) for further possibilities after following one of the scenarios.
+
+For [solid state drives](../../Solid_state_drive.md) you might want to consider enabling TRIM support, but be warned, there are potential security implications. See [dm-crypt/Specialties#Discard/TRIM support for solid state drives (SSD)](../Specialties.md#discardtrim-support-for-solid-state-drives-ssd) for more information.
+
+> **Warning:**
+> - In any scenario, never use file system repair software such as [fsck](../../Fsck.md) directly on an encrypted volume, or it will destroy any means to recover the key used to decrypt your files. Such tools must be used on the decrypted (opened) device instead.
+> - The Argon2 key derivation function has a high RAM usage per design, defaulting to 1 GiB per encrypted mapper. Machines with low RAM and/or multiple LUKS2 partitions unlocked in parallel may error on boot. See the `--pbkdf-memory` option to control memory usage.[\[1\]](https://gitlab.com/cryptsetup/cryptsetup/issues/372)
+> - Waking-up from suspend to disk on a ZFS dataset can corrupt your pool so, be extra careful when setting up hibernation even if swap is placed outside the zvol. [Reference here](https://github.com/openzfs/zfs/issues/260#issuecomment-991912492).

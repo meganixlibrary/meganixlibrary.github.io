@@ -1,0 +1,5 @@
+{
+  "release": "26.11",
+  "nixpkgs": "2b3e32f383b898dd2d63f0133062d3f176925674",
+  "home-manager": "release-26.11"
+}

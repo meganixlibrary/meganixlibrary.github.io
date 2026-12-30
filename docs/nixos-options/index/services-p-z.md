@@ -1,0 +1,713 @@
+---
+title: "NixOS options: services: p to z"
+source: "nixos-options"
+url: "https://search.nixos.org/options?channel=26.11"
+license: "MIT"
+part_of: "index.md"
+---
+
+# NixOS options: services: p to z
+
+## Options under services: p
+
+- [services.p2pool](../services/p2pool.md): 14 options
+- [services.pacemaker](../services/pacemaker.md): 2 options
+- [services.packagekit](../services/packagekit.md): 3 options
+- [services.pairdrop](../services/pairdrop.md): 5 options
+- [services.paisa](../services/paisa.md): 10 options
+- [services.pangolin](../services/pangolin.md): 10 options
+- [services.pantalaimon-headless](../services/pantalaimon-headless.md): 8 options
+- [services.pantheon](../services/pantheon.md): 3 options
+- [services.paperless](../services/paperless.md): 25 options
+- [services.papra](../services/papra.md): 12 options
+- [services.paretosecurity](../services/paretosecurity.md): 5 options
+- [services.parsedmarc](../services/parsedmarc.md): 30 options
+- [services.part-db](../services/part-db.md): 10 options
+- [services.passSecretService](../services/passSecretService.md): 2 options
+- [services.patroni](../services/patroni.md): 16 options
+- [services.pcscd](../services/pcscd.md): 7 options
+- [services.pdfding](../services/pdfding.md): 21 options
+- [services.pdns-recursor](../services/pdns-recursor.md): 16 options
+- [services.pdnsd](../services/pdnsd.md): 5 options
+- [services.pdudaemon](../services/pdudaemon.md): 8 options
+- [services.peerflix](../services/peerflix.md): 3 options
+- [services.peering-manager](../services/peering-manager.md): 13 options
+- [services.peertube](../services/peertube.md): 28 options
+- [services.peertube-runner](../services/peertube-runner.md): 11 options
+- [services.pelican-panel](../services/pelican-panel.md): 15 options
+- [services.pelican-wings](../services/pelican-wings.md): 8 options
+- [services.perses](../services/perses.md): 6 options
+- [services.persistent-evdev](../services/persistent-evdev.md): 2 options
+- [services.pgadmin](../services/pgadmin.md): 16 options
+- [services.pgbackrest](../services/pgbackrest.md): 33 options
+- [services.pgbouncer](../services/pgbouncer.md): 19 options
+- [services.pgmanage](../services/pgmanage.md): 14 options
+- [services.pgpkeyserver-lite](../services/pgpkeyserver-lite.md): 5 options
+- [services.pgscv](../services/pgscv.md): 4 options
+- [services.photonvision](../services/photonvision.md): 3 options
+- [services.photoprism](../services/photoprism.md): 12 options
+- [services.photoview](../services/photoview.md): 20 options
+- [services.phpfpm](../services/phpfpm.md): 14 options
+- [services.phylactery](../services/phylactery.md): 5 options
+- [services.physlock](../services/physlock.md): 8 options
+- [services.picom](../services/picom.md): 18 options
+- [services.picosnitch](../services/picosnitch.md): 1 option
+- [services.pict-rs](../services/pict-rs.md): 7 options
+- [services.pid-fan-controller](../services/pid-fan-controller.md): 3 options
+- [services.pihole-ftl](../services/pihole-ftl.md): 22 options
+- [services.pihole-web](../services/pihole-web.md): 4 options
+- [services.pinchflat](../services/pinchflat.md): 11 options
+- [services.pinnwand](../services/pinnwand.md): 7 options
+- [services.pipewire](../services/pipewire.md): 24 options
+- [services.pixelfed](../services/pixelfed.md): 69 options
+- [services.pixiecore](../services/pixiecore.md): 14 options
+- [services.plantuml-server](../services/plantuml-server.md): 13 options
+- [services.plausible](../services/plausible.md): 22 options
+- [services.playerctld](../services/playerctld.md): 2 options
+- [services.pleroma](../services/pleroma.md): 7 options
+- [services.plex](../services/plex.md): 9 options
+- [services.plikd](../services/plikd.md): 3 options
+- [services.pocket-id](../services/pocket-id.md): 11 options
+- [services.polaris](../services/polaris.md): 8 options
+- [services.policyserv](../services/policyserv.md): 11 options
+- [services.policyserv-setup-bot](../services/policyserv-setup-bot.md): 9 options
+- [services.pomerium](../services/pomerium.md): 5 options
+- [services.porn-vault](../services/porn-vault.md): 7 options
+- [services.portmaster](../services/portmaster.md): 26 options
+- [services.portunus](../services/portunus.md): 21 options
+- [services.porxie](../services/porxie.md): 20 options
+- [services.postfix](../services/postfix.md): 54 options
+- [services.postfix-tlspol](../services/postfix-tlspol.md): 10 options
+- [services.postgres-websockets](../services/postgres-websockets.md): 6 options
+- [services.postgresql](../services/postgresql.md): 24 options
+- [services.postgresqlBackup](../services/postgresqlBackup.md): 9 options
+- [services.postgresqlWalReceiver](../services/postgresqlWalReceiver.md): 10 options
+- [services.postgrest](../services/postgrest.md): 10 options
+- [services.postgrey](../services/postgrey.md): 15 options
+- [services.postsrsd](../services/postsrsd.md): 15 options
+- [services.power-profiles-daemon](../services/power-profiles-daemon.md): 2 options
+- [services.powerdns](../services/powerdns.md): 3 options
+- [services.powerdns-admin](../services/powerdns-admin.md): 5 options
+- [services.powerstation](../services/powerstation.md): 2 options
+- [services.pppd](../services/pppd.md): 7 options
+- [services.pptpd](../services/pptpd.md): 6 options
+- [services.prefect](../services/prefect.md): 14 options
+- [services.pretalx](../services/pretalx.md): 26 options
+- [services.pretix](../services/pretix.md): 32 options
+- [services.printing](../services/printing.md): 31 options
+- [services.privatebin](../services/privatebin.md): 9 options
+- [services.privoxy](../services/privoxy.md): 11 options
+- [services.prometheus](../services/prometheus.md): 116 options
+  - [services.prometheus.exporters](../services/prometheus/exporters.md): 1 option
+    - [services.prometheus.exporters.apcupsd](../services/prometheus/exporters/apcupsd.md): 11 options
+    - [services.prometheus.exporters.artifactory](../services/prometheus/exporters/artifactory.md): 13 options
+    - [services.prometheus.exporters.bind](../services/prometheus/exporters/bind.md): 13 options
+    - [services.prometheus.exporters.bird](../services/prometheus/exporters/bird.md): 12 options
+    - [services.prometheus.exporters.bitcoin](../services/prometheus/exporters/bitcoin.md): 17 options
+    - [services.prometheus.exporters.blackbox](../services/prometheus/exporters/blackbox.md): 11 options
+    - [services.prometheus.exporters.borgmatic](../services/prometheus/exporters/borgmatic.md): 10 options
+    - [services.prometheus.exporters.buildkite-agent](../services/prometheus/exporters/buildkite-agent.md): 13 options
+    - [services.prometheus.exporters.chrony](../services/prometheus/exporters/chrony.md): 12 options
+    - [services.prometheus.exporters.collectd](../services/prometheus/exporters/collectd.md): 16 options
+    - [services.prometheus.exporters.deluge](../services/prometheus/exporters/deluge.md): 15 options
+    - [services.prometheus.exporters.dmarc](../services/prometheus/exporters/dmarc.md): 19 options
+    - [services.prometheus.exporters.dnsmasq](../services/prometheus/exporters/dnsmasq.md): 11 options
+    - [services.prometheus.exporters.dnssec](../services/prometheus/exporters/dnssec.md): 12 options
+    - [services.prometheus.exporters.domain](../services/prometheus/exporters/domain.md): 9 options
+    - [services.prometheus.exporters.dovecot](../services/prometheus/exporters/dovecot.md): 12 options
+    - [services.prometheus.exporters.ebpf](../services/prometheus/exporters/ebpf.md): 10 options
+    - [services.prometheus.exporters.ecoflow](../services/prometheus/exporters/ecoflow.md): 20 options
+    - [services.prometheus.exporters.elasticsearch](../services/prometheus/exporters/elasticsearch.md): 12 options
+    - [services.prometheus.exporters.exportarr-bazarr](../services/prometheus/exporters/exportarr-bazarr.md): 13 options
+    - [services.prometheus.exporters.exportarr-lidarr](../services/prometheus/exporters/exportarr-lidarr.md): 13 options
+    - [services.prometheus.exporters.exportarr-prowlarr](../services/prometheus/exporters/exportarr-prowlarr.md): 13 options
+    - [services.prometheus.exporters.exportarr-radarr](../services/prometheus/exporters/exportarr-radarr.md): 13 options
+    - [services.prometheus.exporters.exportarr-readarr](../services/prometheus/exporters/exportarr-readarr.md): 13 options
+    - [services.prometheus.exporters.exportarr-sonarr](../services/prometheus/exporters/exportarr-sonarr.md): 13 options
+    - [services.prometheus.exporters.fail2ban](../services/prometheus/exporters/fail2ban.md): 14 options
+    - [services.prometheus.exporters.fastly](../services/prometheus/exporters/fastly.md): 11 options
+    - [services.prometheus.exporters.flow](../services/prometheus/exporters/flow.md): 13 options
+    - [services.prometheus.exporters.fritz](../services/prometheus/exporters/fritz.md): 17 options
+    - [services.prometheus.exporters.fritzbox](../services/prometheus/exporters/fritzbox.md): 11 options
+    - [services.prometheus.exporters.frr](../services/prometheus/exporters/frr.md): 11 options
+    - [services.prometheus.exporters.graphite](../services/prometheus/exporters/graphite.md): 11 options
+    - [services.prometheus.exporters.idrac](../services/prometheus/exporters/idrac.md): 11 options
+    - [services.prometheus.exporters.imap-mailstat](../services/prometheus/exporters/imap-mailstat.md): 18 options
+    - [services.prometheus.exporters.influxdb](../services/prometheus/exporters/influxdb.md): 11 options
+    - [services.prometheus.exporters.ipmi](../services/prometheus/exporters/ipmi.md): 11 options
+    - [services.prometheus.exporters.jitsi](../services/prometheus/exporters/jitsi.md): 11 options
+    - [services.prometheus.exporters.json](../services/prometheus/exporters/json.md): 10 options
+    - [services.prometheus.exporters.junos-czerwonk](../services/prometheus/exporters/junos-czerwonk.md): 13 options
+    - [services.prometheus.exporters.kafka](../services/prometheus/exporters/kafka.md): 11 options
+    - [services.prometheus.exporters.kea](../services/prometheus/exporters/kea.md): 10 options
+    - [services.prometheus.exporters.keylight](../services/prometheus/exporters/keylight.md): 9 options
+    - [services.prometheus.exporters.klipper](../services/prometheus/exporters/klipper.md): 11 options
+    - [services.prometheus.exporters.knot](../services/prometheus/exporters/knot.md): 12 options
+    - [services.prometheus.exporters.kvrocks](../services/prometheus/exporters/kvrocks.md): 9 options
+    - [services.prometheus.exporters.libvirt](../services/prometheus/exporters/libvirt.md): 10 options
+    - [services.prometheus.exporters.lnd](../services/prometheus/exporters/lnd.md): 12 options
+    - [services.prometheus.exporters.mail](../services/prometheus/exporters/mail.md): 25 options
+    - [services.prometheus.exporters.mail-tlsa-check](../services/prometheus/exporters/mail-tlsa-check.md): 21 options
+    - [services.prometheus.exporters.mailman3](../services/prometheus/exporters/mailman3.md): 13 options
+    - [services.prometheus.exporters.mikrotik](../services/prometheus/exporters/mikrotik.md): 11 options
+    - [services.prometheus.exporters.modemmanager](../services/prometheus/exporters/modemmanager.md): 10 options
+    - [services.prometheus.exporters.mongodb](../services/prometheus/exporters/mongodb.md): 15 options
+    - [services.prometheus.exporters.mqtt](../services/prometheus/exporters/mqtt.md): 29 options
+    - [services.prometheus.exporters.mysqld](../services/prometheus/exporters/mysqld.md): 12 options
+    - [services.prometheus.exporters.nats](../services/prometheus/exporters/nats.md): 10 options
+    - [services.prometheus.exporters.nextcloud](../services/prometheus/exporters/nextcloud.md): 14 options
+    - [services.prometheus.exporters.nginx](../services/prometheus/exporters/nginx.md): 13 options
+    - [services.prometheus.exporters.nginxlog](../services/prometheus/exporters/nginxlog.md): 13 options
+    - [services.prometheus.exporters.node](../services/prometheus/exporters/node.md): 11 options
+    - [services.prometheus.exporters.node-cert](../services/prometheus/exporters/node-cert.md): 13 options
+    - [services.prometheus.exporters.nut](../services/prometheus/exporters/nut.md): 13 options
+    - [services.prometheus.exporters.nvidia-gpu](../services/prometheus/exporters/nvidia-gpu.md): 14 options
+    - [services.prometheus.exporters.opnsense](../services/prometheus/exporters/opnsense.md): 15 options
+    - [services.prometheus.exporters.oxidized](../services/prometheus/exporters/oxidized.md): 10 options
+    - [services.prometheus.exporters.pgbouncer](../services/prometheus/exporters/pgbouncer.md): 18 options
+    - [services.prometheus.exporters.php-fpm](../services/prometheus/exporters/php-fpm.md): 12 options
+    - [services.prometheus.exporters.pihole](../services/prometheus/exporters/pihole.md): 15 options
+    - [services.prometheus.exporters.ping](../services/prometheus/exporters/ping.md): 11 options
+    - [services.prometheus.exporters.podman](../services/prometheus/exporters/podman.md): 27 options
+    - [services.prometheus.exporters.postfix](../services/prometheus/exporters/postfix.md): 17 options
+    - [services.prometheus.exporters.postgres](../services/prometheus/exporters/postgres.md): 13 options
+    - [services.prometheus.exporters.process](../services/prometheus/exporters/process.md): 10 options
+    - [services.prometheus.exporters.pve](../services/prometheus/exporters/pve.md): 21 options
+    - [services.prometheus.exporters.py-air-control](../services/prometheus/exporters/py-air-control.md): 12 options
+    - [services.prometheus.exporters.rasdaemon](../services/prometheus/exporters/rasdaemon.md): 11 options
+    - [services.prometheus.exporters.redis](../services/prometheus/exporters/redis.md): 9 options
+    - [services.prometheus.exporters.restic](../services/prometheus/exporters/restic.md): 17 options
+    - [services.prometheus.exporters.rtl_433](../services/prometheus/exporters/rtl_433.md): 18 options
+    - [services.prometheus.exporters.sabnzbd](../services/prometheus/exporters/sabnzbd.md): 12 options
+    - [services.prometheus.exporters.script](../services/prometheus/exporters/script.md): 10 options
+    - [services.prometheus.exporters.shelly](../services/prometheus/exporters/shelly.md): 10 options
+    - [services.prometheus.exporters.smartctl](../services/prometheus/exporters/smartctl.md): 11 options
+    - [services.prometheus.exporters.smokeping](../services/prometheus/exporters/smokeping.md): 13 options
+    - [services.prometheus.exporters.snmp](../services/prometheus/exporters/snmp.md): 15 options
+    - [services.prometheus.exporters.snowflake](../services/prometheus/exporters/snowflake.md): 15 options
+    - [services.prometheus.exporters.speedtest](../services/prometheus/exporters/speedtest.md): 11 options
+    - [services.prometheus.exporters.sql](../services/prometheus/exporters/sql.md): 20 options
+    - [services.prometheus.exporters.statsd](../services/prometheus/exporters/statsd.md): 9 options
+    - [services.prometheus.exporters.storagebox](../services/prometheus/exporters/storagebox.md): 11 options
+    - [services.prometheus.exporters.surfboard](../services/prometheus/exporters/surfboard.md): 10 options
+    - [services.prometheus.exporters.systemd](../services/prometheus/exporters/systemd.md): 9 options
+    - [services.prometheus.exporters.tailscale](../services/prometheus/exporters/tailscale.md): 11 options
+    - [services.prometheus.exporters.tibber](../services/prometheus/exporters/tibber.md): 10 options
+    - [services.prometheus.exporters.unbound](../services/prometheus/exporters/unbound.md): 14 options
+    - [services.prometheus.exporters.unpoller](../services/prometheus/exporters/unpoller.md): 32 options
+    - [services.prometheus.exporters.v2ray](../services/prometheus/exporters/v2ray.md): 10 options
+    - [services.prometheus.exporters.varnish](../services/prometheus/exporters/varnish.md): 17 options
+    - [services.prometheus.exporters.wireguard](../services/prometheus/exporters/wireguard.md): 16 options
+    - [services.prometheus.exporters.xray](../services/prometheus/exporters/xray.md): 15 options
+    - [services.prometheus.exporters.yace](../services/prometheus/exporters/yace.md): 11 options
+    - [services.prometheus.exporters.zfs](../services/prometheus/exporters/zfs.md): 11 options
+    - [services.prometheus.exporters.zfs-siebenmann](../services/prometheus/exporters/zfs-siebenmann.md): 12 options
+  - [services.prometheus.remoteWrite](../services/prometheus/remoteWrite.md): 43 options
+  - [services.prometheus.scrapeConfigs](../services/prometheus/scrapeConfigs.md): 21 options
+    - [services.prometheus.scrapeConfigs.\*.azure_sd_configs](../services/prometheus/scrapeConfigs/azure_sd_configs.md): 17 options
+    - [services.prometheus.scrapeConfigs.\*.basic_auth](../services/prometheus/scrapeConfigs/basic_auth.md): 4 options
+    - [services.prometheus.scrapeConfigs.\*.consul_sd_configs](../services/prometheus/scrapeConfigs/consul_sd_configs.md): 36 options
+    - [services.prometheus.scrapeConfigs.\*.digitalocean_sd_configs](../services/prometheus/scrapeConfigs/digitalocean_sd_configs.md): 26 options
+    - [services.prometheus.scrapeConfigs.\*.dns_sd_configs](../services/prometheus/scrapeConfigs/dns_sd_configs.md): 5 options
+    - [services.prometheus.scrapeConfigs.\*.docker_sd_configs](../services/prometheus/scrapeConfigs/docker_sd_configs.md): 31 options
+    - [services.prometheus.scrapeConfigs.\*.dockerswarm_sd_configs](../services/prometheus/scrapeConfigs/dockerswarm_sd_configs.md): 31 options
+    - [services.prometheus.scrapeConfigs.\*.ec2_sd_configs](../services/prometheus/scrapeConfigs/ec2_sd_configs.md): 12 options
+    - [services.prometheus.scrapeConfigs.\*.eureka_sd_configs](../services/prometheus/scrapeConfigs/eureka_sd_configs.md): 25 options
+    - [services.prometheus.scrapeConfigs.\*.file_sd_configs](../services/prometheus/scrapeConfigs/file_sd_configs.md): 3 options
+    - [services.prometheus.scrapeConfigs.\*.gce_sd_configs](../services/prometheus/scrapeConfigs/gce_sd_configs.md): 7 options
+    - [services.prometheus.scrapeConfigs.\*.hetzner_sd_configs](../services/prometheus/scrapeConfigs/hetzner_sd_configs.md): 27 options
+    - [services.prometheus.scrapeConfigs.\*.http_sd_configs](../services/prometheus/scrapeConfigs/http_sd_configs.md): 15 options
+    - [services.prometheus.scrapeConfigs.\*.kubernetes_sd_configs](../services/prometheus/scrapeConfigs/kubernetes_sd_configs.md): 33 options
+    - [services.prometheus.scrapeConfigs.\*.kuma_sd_configs](../services/prometheus/scrapeConfigs/kuma_sd_configs.md): 27 options
+    - [services.prometheus.scrapeConfigs.\*.lightsail_sd_configs](../services/prometheus/scrapeConfigs/lightsail_sd_configs.md): 9 options
+    - [services.prometheus.scrapeConfigs.\*.linode_sd_configs](../services/prometheus/scrapeConfigs/linode_sd_configs.md): 27 options
+    - [services.prometheus.scrapeConfigs.\*.marathon_sd_configs](../services/prometheus/scrapeConfigs/marathon_sd_configs.md): 28 options
+    - [services.prometheus.scrapeConfigs.\*.metric_relabel_configs](../services/prometheus/scrapeConfigs/metric_relabel_configs.md): 8 options
+    - [services.prometheus.scrapeConfigs.\*.nerve_sd_configs](../services/prometheus/scrapeConfigs/nerve_sd_configs.md): 4 options
+    - [services.prometheus.scrapeConfigs.\*.openstack_sd_configs](../services/prometheus/scrapeConfigs/openstack_sd_configs.md): 24 options
+    - [services.prometheus.scrapeConfigs.\*.puppetdb_sd_configs](../services/prometheus/scrapeConfigs/puppetdb_sd_configs.md): 29 options
+    - [services.prometheus.scrapeConfigs.\*.relabel_configs](../services/prometheus/scrapeConfigs/relabel_configs.md): 8 options
+    - [services.prometheus.scrapeConfigs.\*.scaleway_sd_configs](../services/prometheus/scrapeConfigs/scaleway_sd_configs.md): 20 options
+    - [services.prometheus.scrapeConfigs.\*.serverset_sd_configs](../services/prometheus/scrapeConfigs/serverset_sd_configs.md): 4 options
+    - [services.prometheus.scrapeConfigs.\*.static_configs](../services/prometheus/scrapeConfigs/static_configs.md): 3 options
+    - [services.prometheus.scrapeConfigs.\*.tls_config](../services/prometheus/scrapeConfigs/tls_config.md): 6 options
+    - [services.prometheus.scrapeConfigs.\*.triton_sd_configs](../services/prometheus/scrapeConfigs/triton_sd_configs.md): 15 options
+    - [services.prometheus.scrapeConfigs.\*.uyuni_sd_configs](../services/prometheus/scrapeConfigs/uyuni_sd_configs.md): 30 options
+- [services.prosody](../services/prosody.md): 100 options
+- [services.protonmail-bridge](../services/protonmail-bridge.md): 4 options
+- [services.prowlarr](../services/prowlarr.md): 10 options
+- [services.psd](../services/psd.md): 2 options
+- [services.public-inbox](../services/public-inbox.md): 44 options
+- [services.pufferpanel](../services/pufferpanel.md): 6 options
+- [services.pulseaudio](../services/pulseaudio.md): 17 options
+- [services.pumpkin](../services/pumpkin.md): 110 options
+- [services.pykms](../services/pykms.md): 8 options
+- [services.pyroscope](../services/pyroscope.md): 8 options
+
+## Options under services: q
+
+- [services.qbit-manage](../services/qbit-manage.md): 39 options
+- [services.qbittorrent](../services/qbittorrent.md): 11 options
+- [services.qdrant](../services/qdrant.md): 4 options
+- [services.qemuGuest](../services/qemuGuest.md): 2 options
+- [services.quake3-server](../services/quake3-server.md): 7 options
+- [services.quassel](../services/quassel.md): 8 options
+- [services.qui](../services/qui.md): 9 options
+- [services.quicktun](../services/quicktun.md): 13 options
+- [services.quickwit](../services/quickwit.md): 13 options
+
+## Options under services: r
+
+- [services.r53-ddns](../services/r53-ddns.md): 7 options
+- [services.rabbitmq](../services/rabbitmq.md): 12 options
+- [services.radarr](../services/radarr.md): 12 options
+- [services.radicale](../services/radicale.md): 8 options
+- [services.radicle](../services/radicle.md): 93 options
+- [services.radvd](../services/radvd.md): 4 options
+- [services.ratbagd](../services/ratbagd.md): 2 options
+- [services.rathole](../services/rathole.md): 5 options
+- [services.rauc](../services/rauc.md): 14 options
+- [services.rdnssd](../services/rdnssd.md): 1 option
+- [services.reaction](../services/reaction.md): 14 options
+- [services.readarr](../services/readarr.md): 12 options
+- [services.readeck](../services/readeck.md): 4 options
+- [services.realm](../services/realm.md): 3 options
+- [services.realmd](../services/realmd.md): 2 options
+- [services.rebuilderd](../services/rebuilderd.md): 3 options
+- [services.recyclarr](../services/recyclarr.md): 7 options
+- [services.redis](../services/redis.md): 37 options
+- [services.redlib](../services/redlib.md): 6 options
+- [services.redmine](../services/redmine.md): 28 options
+- [services.redshift](../services/redshift.md): 8 options
+- [services.redsocks](../services/redsocks.md): 16 options
+- [services.reframe](../services/reframe.md): 3 options
+- [services.remark42](../services/remark42.md): 10 options
+- [services.renovate](../services/renovate.md): 8 options
+- [services.reposilite](../services/reposilite.md): 37 options
+- [services.resilio](../services/resilio.md): 18 options
+- [services.resolved](../services/resolved.md): 8 options
+- [services.restic](../services/restic.md): 36 options
+- [services.rethinkdb](../services/rethinkdb.md): 5 options
+- [services.riemann](../services/riemann.md): 6 options
+- [services.riemann-dash](../services/riemann-dash.md): 3 options
+- [services.riemann-tools](../services/riemann-tools.md): 3 options
+- [services.rimgo](../services/rimgo.md): 5 options
+- [services.ringboard](../services/ringboard.md): 4 options
+- [services.rke2](../services/rke2.md): 46 options
+- [services.rkvm](../services/rkvm.md): 14 options
+- [services.rmfakecloud](../services/rmfakecloud.md): 7 options
+- [services.rnsd](../services/rnsd.md): 12 options
+- [services.robustirc-bridge](../services/robustirc-bridge.md): 2 options
+- [services.romm](../services/romm.md): 20 options
+- [services.roon-bridge](../services/roon-bridge.md): 4 options
+- [services.roon-server](../services/roon-server.md): 5 options
+- [services.rosec](../services/rosec.md): 4 options
+- [services.rosenpass](../services/rosenpass.md): 13 options
+- [services.roundcube](../services/roundcube.md): 13 options
+- [services.routedns](../services/routedns.md): 4 options
+- [services.routinator](../services/routinator.md): 14 options
+- [services.rpcbind](../services/rpcbind.md): 1 option
+- [services.rqbit](../services/rqbit.md): 9 options
+- [services.rshim](../services/rshim.md): 7 options
+- [services.rsnapshot](../services/rsnapshot.md): 4 options
+- [services.rspamd](../services/rspamd.md): 26 options
+- [services.rspamd-trainer](../services/rspamd-trainer.md): 3 options
+- [services.rss-bridge](../services/rss-bridge.md): 11 options
+- [services.rss2email](../services/rss2email.md): 7 options
+- [services.rsshub](../services/rsshub.md): 12 options
+- [services.rstudio-server](../services/rstudio-server.md): 6 options
+- [services.rsync](../services/rsync.md): 10 options
+- [services.rsyncd](../services/rsyncd.md): 6 options
+- [services.rsyslogd](../services/rsyslogd.md): 4 options
+- [services.rtorrent](../services/rtorrent.md): 11 options
+- [services.rumno](../services/rumno.md): 3 options
+- [services.rundeck](../services/rundeck.md): 29 options
+- [services.rust-federation-tester](../services/rust-federation-tester.md): 6 options
+- [services.rustdesk-server](../services/rustdesk-server.md): 8 options
+- [services.rustfs](../services/rustfs.md): 7 options
+- [services.rustical](../services/rustical.md): 9 options
+- [services.rustus](../services/rustus.md): 23 options
+- [services.rutorrent](../services/rutorrent.md): 10 options
+
+## Options under services: s
+
+- [services.SystemdJournal2Gelf](../services/SystemdJournal2Gelf.md): 4 options
+- [services.sabnzbd](../services/sabnzbd.md): 43 options
+- [services.safeeyes](../services/safeeyes.md): 1 option
+- [services.salt](../services/salt.md): 4 options
+- [services.samba](../services/samba.md): 16 options
+- [services.samba-wsdd](../services/samba-wsdd.md): 10 options
+- [services.saned](../services/saned.md): 2 options
+- [services.sanoid](../services/sanoid.md): 36 options
+- [services.saslauthd](../services/saslauthd.md): 4 options
+- [services.saunafs](../services/saunafs.md): 16 options
+- [services.scanservjs](../services/scanservjs.md): 9 options
+- [services.schleuder](../services/schleuder.md): 7 options
+- [services.scion](../services/scion.md): 15 options
+- [services.scollector](../services/scollector.md): 8 options
+- [services.screego](../services/screego.md): 4 options
+- [services.scrutiny](../services/scrutiny.md): 23 options
+- [services.scx-loader](../services/scx-loader.md): 5 options
+- [services.sdrplayApi](../services/sdrplayApi.md): 1 option
+- [services.searx](../services/searx.md): 13 options
+- [services.seatd](../services/seatd.md): 4 options
+- [services.seerr](../services/seerr.md): 6 options
+- [services.self-deploy](../services/self-deploy.md): 9 options
+- [services.selfoss](../services/selfoss.md): 12 options
+- [services.send](../services/send.md): 14 options
+- [services.serviio](../services/serviio.md): 3 options
+- [services.sftpgo](../services/sftpgo.md): 30 options
+- [services.shadowsocks](../services/shadowsocks.md): 12 options
+- [services.shairport-sync](../services/shairport-sync.md): 7 options
+- [services.shelfmark](../services/shelfmark.md): 8 options
+- [services.shellhub-agent](../services/shellhub-agent.md): 7 options
+- [services.shibboleth-sp](../services/shibboleth-sp.md): 5 options
+- [services.shiori](../services/shiori.md): 7 options
+- [services.shoko](../services/shoko.md): 5 options
+- [services.shorewall](../services/shorewall.md): 3 options
+- [services.shorewall6](../services/shorewall6.md): 3 options
+- [services.sillytavern](../services/sillytavern.md): 10 options
+- [services.silverbullet](../services/silverbullet.md): 10 options
+- [services.sing-box](../services/sing-box.md): 3 options
+- [services.sitespeed-io](../services/sitespeed-io.md): 9 options
+- [services.sks](../services/sks.md): 7 options
+- [services.skydns](../services/skydns.md): 10 options
+- [services.slimserver](../services/slimserver.md): 3 options
+- [services.slskd](../services/slskd.md): 84 options
+- [services.slurm](../services/slurm.md): 31 options
+- [services.smartd](../services/smartd.md): 17 options
+- [services.smartdns](../services/smartdns.md): 3 options
+- [services.smokeping](../services/smokeping.md): 22 options
+- [services.snapper](../services/snapper.md): 18 options
+- [services.snapraid](../services/snapraid.md): 11 options
+- [services.snapserver](../services/snapserver.md): 15 options
+- [services.snipe-it](../services/snipe-it.md): 78 options
+- [services.sniproxy](../services/sniproxy.md): 4 options
+- [services.snips-sh](../services/snips-sh.md): 7 options
+- [services.snmpd](../services/snmpd.md): 7 options
+- [services.snowflake-proxy](../services/snowflake-proxy.md): 6 options
+- [services.soft-serve](../services/soft-serve.md): 3 options
+- [services.softether](../services/softether.md): 8 options
+- [services.sogo](../services/sogo.md): 7 options
+- [services.soju](../services/soju.md): 12 options
+- [services.solanum](../services/solanum.md): 4 options
+- [services.soloist](../services/soloist.md): 10 options
+- [services.sonarr](../services/sonarr.md): 12 options
+- [services.sonic-server](../services/sonic-server.md): 3 options
+- [services.spacecookie](../services/spacecookie.md): 12 options
+- [services.spamassassin](../services/spamassassin.md): 4 options
+- [services.spark](../services/spark.md): 12 options
+- [services.speechd](../services/speechd.md): 5 options
+- [services.speedify](../services/speedify.md): 2 options
+- [services.speedtest-tracker](../services/speedtest-tracker.md): 15 options
+- [services.spice-autorandr](../services/spice-autorandr.md): 2 options
+- [services.spice-vdagentd](../services/spice-vdagentd.md): 1 option
+- [services.spice-webdavd](../services/spice-webdavd.md): 2 options
+- [services.spiped](../services/spiped.md): 14 options
+- [services.spire](../services/spire.md): 38 options
+- [services.spoolman](../services/spoolman.md): 5 options
+- [services.spotifyd](../services/spotifyd.md): 4 options
+- [services.squeezelite](../services/squeezelite.md): 7 options
+- [services.squid](../services/squid.md): 7 options
+- [services.ssh-agent-switcher](../services/ssh-agent-switcher.md): 2 options
+- [services.sshd](../services/sshd.md): 1 option
+- [services.sshguard](../services/sshguard.md): 8 options
+- [services.sshwifty](../services/sshwifty.md): 5 options
+- [services.sslh](../services/sslh.md): 10 options
+- [services.sslmate-agent](../services/sslmate-agent.md): 1 option
+- [services.sssd](../services/sssd.md): 7 options
+- [services.sstorytime](../services/sstorytime.md): 11 options
+- [services.stalwart](../services/stalwart.md): 9 options
+- [services.stargazer](../services/stargazer.md): 18 options
+- [services.stash](../services/stash.md): 54 options
+- [services.stash-clipboard](../services/stash-clipboard.md): 6 options
+- [services.static-web-server](../services/static-web-server.md): 4 options
+- [services.step-ca](../services/step-ca.md): 8 options
+- [services.stirling-pdf](../services/stirling-pdf.md): 4 options
+- [services.stratis](../services/stratis.md): 1 option
+- [services.strfry](../services/strfry.md): 3 options
+- [services.strichliste](../services/strichliste.md): 86 options
+- [services.strongswan](../services/strongswan.md): 7 options
+- [services.strongswan-swanctl](../services/strongswan-swanctl.md): 4 options
+  - [services.strongswan-swanctl.swanctl](../services/strongswan-swanctl/swanctl.md): 55 options
+    - [services.strongswan-swanctl.swanctl.connections](../services/strongswan-swanctl/swanctl/connections.md): 69 options
+      - [services.strongswan-swanctl.swanctl.connections.\<name>.children](../services/strongswan-swanctl/swanctl/connections/children.md): 43 options
+- [services.stubby](../services/stubby.md): 3 options
+- [services.stump](../services/stump.md): 11 options
+- [services.stunnel](../services/stunnel.md): 8 options
+- [services.subsonic](../services/subsonic.md): 11 options
+- [services.sundtek](../services/sundtek.md): 1 option
+- [services.sunshine](../services/sunshine.md): 10 options
+- [services.supergfxd](../services/supergfxd.md): 2 options
+- [services.supybot](../services/supybot.md): 5 options
+- [services.suricata](../services/suricata.md): 77 options
+- [services.surrealdb](../services/surrealdb.md): 6 options
+- [services.suwayomi-server](../services/suwayomi-server.md): 16 options
+- [services.svnserve](../services/svnserve.md): 2 options
+- [services.swapspace](../services/swapspace.md): 14 options
+- [services.switcherooControl](../services/switcherooControl.md): 2 options
+- [services.sympa](../services/sympa.md): 25 options
+- [services.synapse-auto-compressor](../services/synapse-auto-compressor.md): 7 options
+- [services.syncoid](../services/syncoid.md): 22 options
+- [services.syncplay](../services/syncplay.md): 24 options
+- [services.syncthing](../services/syncthing.md): 53 options
+- [services.synergy](../services/synergy.md): 11 options
+- [services.syslog-ng](../services/syslog-ng.md): 5 options
+- [services.syslogd](../services/syslogd.md): 6 options
+- [services.sysprof](../services/sysprof.md): 1 option
+- [services.sysstat](../services/sysstat.md): 3 options
+- [services.system-config-printer](../services/system-config-printer.md): 1 option
+- [services.system76-scheduler](../services/system76-scheduler.md): 45 options
+- [services.systembus-notify](../services/systembus-notify.md): 1 option
+- [services.systemd-lock-handler](../services/systemd-lock-handler.md): 2 options
+- [services.szurubooru](../services/szurubooru.md): 28 options
+
+## Options under services: t
+
+- [services.tabby](../services/tabby.md): 7 options
+- [services.tabbyapi](../services/tabbyapi.md): 14 options
+- [services.tahoe](../services/tahoe.md): 25 options
+- [services.tailscale](../services/tailscale.md): 31 options
+- [services.tailscaleAuth](../services/tailscaleAuth.md): 5 options
+- [services.taler](../services/taler.md): 27 options
+- [services.tandoor-recipes](../services/tandoor-recipes.md): 8 options
+- [services.tang](../services/tang.md): 4 options
+- [services.tap](../services/tap.md): 6 options
+- [services.target](../services/target.md): 2 options
+- [services.tarsnap](../services/tarsnap.md): 22 options
+- [services.taskchampion-sync-server](../services/taskchampion-sync-server.md): 12 options
+- [services.taskserver](../services/taskserver.md): 31 options
+- [services.tautulli](../services/tautulli.md): 8 options
+- [services.tayga](../services/tayga.md): 19 options
+- [services.tcsd](../services/tcsd.md): 9 options
+- [services.tdarr](../services/tdarr.md): 40 options
+- [services.teamspeak3](../services/teamspeak3.md): 13 options
+- [services.teamviewer](../services/teamviewer.md): 2 options
+- [services.technitium-dns-server](../services/technitium-dns-server.md): 5 options
+- [services.tee-supplicant](../services/tee-supplicant.md): 5 options
+- [services.teeworlds](../services/teeworlds.md): 35 options
+- [services.telegraf](../services/telegraf.md): 4 options
+- [services.telepathy](../services/telepathy.md): 1 option
+- [services.teleport](../services/teleport.md): 7 options
+- [services.tempo](../services/tempo.md): 4 options
+- [services.temporal](../services/temporal.md): 7 options
+- [services.terraria](../services/terraria.md): 13 options
+- [services.tetrd](../services/tetrd.md): 2 options
+- [services.tftpd](../services/tftpd.md): 2 options
+- [services.thanos](../services/thanos.md): 97 options
+  - [services.thanos.query](../services/thanos/query.md): 33 options
+  - [services.thanos.rule](../services/thanos/rule.md): 30 options
+- [services.thelounge](../services/thelounge.md): 6 options
+- [services.thermald](../services/thermald.md): 5 options
+- [services.thinkfan](../services/thinkfan.md): 14 options
+- [services.throttled](../services/throttled.md): 2 options
+- [services.tiddlywiki](../services/tiddlywiki.md): 2 options
+- [services.tigerbeetle](../services/tigerbeetle.md): 7 options
+- [services.tika](../services/tika.md): 7 options
+- [services.timekpr](../services/timekpr.md): 3 options
+- [services.timesyncd](../services/timesyncd.md): 4 options
+- [services.tinc](../services/tinc.md): 23 options
+- [services.tinyauth](../services/tinyauth.md): 16 options
+- [services.tinydns](../services/tinydns.md): 3 options
+- [services.tinyproxy](../services/tinyproxy.md): 7 options
+- [services.tlp](../services/tlp.md): 6 options
+- [services.tlsrouter](../services/tlsrouter.md): 7 options
+- [services.tlsrpt](../services/tlsrpt.md): 22 options
+- [services.tmate-ssh-server](../services/tmate-ssh-server.md): 7 options
+- [services.todesk](../services/todesk.md): 2 options
+- [services.tomcat](../services/tomcat.md): 25 options
+- [services.toothspin](../services/toothspin.md): 8 options
+- [services.tor](../services/tor.md): 42 options
+  - [services.tor.settings](../services/tor/settings.md): 141 options
+    - [services.tor.settings.HidServAuth](../services/tor/settings/HidServAuth.md): 3 options
+- [services.torque](../services/torque.md): 3 options
+- [services.torrentstream](../services/torrentstream.md): 5 options
+- [services.touchegg](../services/touchegg.md): 2 options
+- [services.tox-node](../services/tox-node.md): 9 options
+- [services.toxBootstrapd](../services/toxBootstrapd.md): 4 options
+- [services.toxvpn](../services/toxvpn.md): 4 options
+- [services.tp-auto-kbbl](../services/tp-auto-kbbl.md): 4 options
+- [services.traccar](../services/traccar.md): 6 options
+- [services.traefik](../services/traefik.md): 9 options
+- [services.trafficserver](../services/trafficserver.md): 17 options
+- [services.tranquil-pds](../services/tranquil-pds.md): 16 options
+- [services.transfer-sh](../services/transfer-sh.md): 5 options
+- [services.transmission](../services/transmission.md): 31 options
+- [services.tremor-rs](../services/tremor-rs.md): 6 options
+- [services.trezord](../services/trezord.md): 3 options
+- [services.trickster](../services/trickster.md): 10 options
+- [services.triggerhappy](../services/triggerhappy.md): 7 options
+- [services.trilium-server](../services/trilium-server.md): 12 options
+- [services.tsidp](../services/tsidp.md): 12 options
+- [services.tsmBackup](../services/tsmBackup.md): 4 options
+- [services.tt-rss](../services/tt-rss.md): 43 options
+- [services.tts](../services/tts.md): 6 options
+- [services.ttyd](../services/ttyd.md): 21 options
+- [services.tuliprox](../services/tuliprox.md): 7 options
+- [services.tumbler](../services/tumbler.md): 1 option
+- [services.tuned](../services/tuned.md): 22 options
+- [services.tuptime](../services/tuptime.md): 3 options
+- [services.turborepo-remote-cache](../services/turborepo-remote-cache.md): 5 options
+- [services.turn-rs](../services/turn-rs.md): 4 options
+- [services.tusd](../services/tusd.md): 12 options
+- [services.twenty](../services/twenty.md): 12 options
+- [services.twingate](../services/twingate.md): 2 options
+- [services.typesense](../services/typesense.md): 7 options
+- [services.tzupdate](../services/tzupdate.md): 4 options
+
+## Options under services: u
+
+- [services.u9fs](../services/u9fs.md): 4 options
+- [services.udev](../services/udev.md): 5 options
+- [services.udisks2](../services/udisks2.md): 4 options
+- [services.udp-over-tcp](../services/udp-over-tcp.md): 19 options
+- [services.udp514-journal](../services/udp514-journal.md): 4 options
+- [services.uhub](../services/uhub.md): 7 options
+- [services.ulogd](../services/ulogd.md): 3 options
+- [services.umami](../services/umami.md): 15 options
+- [services.umurmur](../services/umurmur.md): 18 options
+- [services.unbound](../services/unbound.md): 10 options
+- [services.unclutter](../services/unclutter.md): 7 options
+- [services.unclutter-xfixes](../services/unclutter-xfixes.md): 5 options
+- [services.undervolt](../services/undervolt.md): 16 options
+- [services.unifi](../services/unifi.md): 8 options
+- [services.unpackerr](../services/unpackerr.md): 5 options
+- [services.unpoller](../services/unpoller.md): 47 options
+- [services.upki](../services/upki.md): 4 options
+- [services.upower](../services/upower.md): 14 options
+- [services.uptermd](../services/uptermd.md): 6 options
+- [services.uptime-kuma](../services/uptime-kuma.md): 4 options
+- [services.uptimed](../services/uptimed.md): 1 option
+- [services.urserver](../services/urserver.md): 1 option
+- [services.urxvtd](../services/urxvtd.md): 2 options
+- [services.usbguard](../services/usbguard.md): 13 options
+- [services.usbmuxd](../services/usbmuxd.md): 4 options
+- [services.usbrelayd](../services/usbrelayd.md): 3 options
+- [services.userborn](../services/userborn.md): 5 options
+- [services.userdbd](../services/userdbd.md): 2 options
+- [services.ustreamer](../services/ustreamer.md): 6 options
+- [services.uvcvideo](../services/uvcvideo.md): 2 options
+- [services.uwsgi](../services/uwsgi.md): 7 options
+
+## Options under services: v
+
+- [services.v2ray](../services/v2ray.md): 4 options
+- [services.v2raya](../services/v2raya.md): 3 options
+- [services.v4l2-relayd](../services/v4l2-relayd.md): 12 options
+- [services.vault](../services/vault.md): 14 options
+- [services.vault-agent](../services/vault-agent.md): 7 options
+- [services.vaultwarden](../services/vaultwarden.md): 10 options
+- [services.vdirsyncer](../services/vdirsyncer.md): 14 options
+- [services.vdr](../services/vdr.md): 7 options
+- [services.vector](../services/vector.md): 6 options
+- [services.veilid](../services/veilid.md): 22 options
+- [services.vellum](../services/vellum.md): 3 options
+- [services.victorialogs](../services/victorialogs.md): 7 options
+- [services.victoriametrics](../services/victoriametrics.md): 10 options
+- [services.victoriatraces](../services/victoriatraces.md): 8 options
+- [services.vikunja](../services/vikunja.md): 13 options
+- [services.vinyl-cache](../services/vinyl-cache.md): 15 options
+- [services.vlagent](../services/vlagent.md): 8 options
+- [services.vmagent](../services/vmagent.md): 9 options
+- [services.vmalert](../services/vmalert.md): 8 options
+- [services.vnstat](../services/vnstat.md): 3 options
+- [services.vouch-proxy](../services/vouch-proxy.md): 18 options
+- [services.vsftpd](../services/vsftpd.md): 28 options
+- [services.vsmartcard-vpcd](../services/vsmartcard-vpcd.md): 3 options
+- [services.vwifi](../services/vwifi.md): 17 options
+
+## Options under services: w
+
+- [services.waagent](../services/waagent.md): 18 options
+- [services.wakapi](../services/wakapi.md): 9 options
+- [services.wanderer](../services/wanderer.md): 21 options
+- [services.warpgate](../services/warpgate.md): 77 options
+- [services.wastebin](../services/wastebin.md): 13 options
+- [services.watchdogd](../services/watchdogd.md): 21 options
+- [services.watt](../services/watt.md): 4 options
+- [services.wealthfolio](../services/wealthfolio.md): 14 options
+- [services.webdav](../services/webdav.md): 7 options
+- [services.webdav-server-rs](../services/webdav-server-rs.md): 6 options
+- [services.webhook](../services/webhook.md): 16 options
+- [services.weblate](../services/weblate.md): 12 options
+- [services.websurfx](../services/websurfx.md): 6 options
+- [services.weechat](../services/weechat.md): 6 options
+- [services.wg-netmanager](../services/wg-netmanager.md): 1 option
+- [services.wgautomesh](../services/wgautomesh.md): 15 options
+- [services.whisparr](../services/whisparr.md): 12 options
+- [services.whitebophir](../services/whitebophir.md): 4 options
+- [services.whoami](../services/whoami.md): 4 options
+- [services.whoogle-search](../services/whoogle-search.md): 4 options
+- [services.wiki-js](../services/wiki-js.md): 11 options
+- [services.windmill](../services/windmill.md): 11 options
+- [services.wivrn](../services/wivrn.md): 12 options
+- [services.wlock](../services/wlock.md): 2 options
+- [services.woodpecker-agents](../services/woodpecker-agents.md): 7 options
+- [services.woodpecker-server](../services/woodpecker-server.md): 4 options
+- [services.wordpress](../services/wordpress.md): 54 options
+- [services.workout-tracker](../services/workout-tracker.md): 6 options
+- [services.writefreely](../services/writefreely.md): 24 options
+- [services.wstunnel](../services/wstunnel.md): 24 options
+- [services.wyoming](../services/wyoming.md): 50 options
+
+## Options under services: x
+
+- [services.x2goserver](../services/x2goserver.md): 5 options
+- [services.xandikos](../services/xandikos.md): 9 options
+- [services.xbanish](../services/xbanish.md): 2 options
+- [services.xe-guest-utilities](../services/xe-guest-utilities.md): 1 option
+- [services.xfs](../services/xfs.md): 1 option
+- [services.xinetd](../services/xinetd.md): 12 options
+- [services.xl2tpd](../services/xl2tpd.md): 5 options
+- [services.xmrig](../services/xmrig.md): 3 options
+- [services.xonotic](../services/xonotic.md): 14 options
+- [services.xray](../services/xray.md): 4 options
+- [services.xrdp](../services/xrdp.md): 10 options
+- [services.xscreensaver](../services/xscreensaver.md): 3 options
+- [services.xserver](../services/xserver.md): 85 options
+  - [services.xserver.desktopManager](../services/xserver/desktopManager.md): 39 options
+  - [services.xserver.displayManager](../services/xserver/displayManager.md): 58 options
+  - [services.xserver.windowManager](../services/xserver/windowManager.md): 83 options
+
+## Options under services: y
+
+- [services.yandex-disk](../services/yandex-disk.md): 6 options
+- [services.yarr](../services/yarr.md): 7 options
+- [services.yggdrasil](../services/yggdrasil.md): 12 options
+- [services.yggdrasil-jumper](../services/yggdrasil-jumper.md): 9 options
+- [services.ympd](../services/ympd.md): 4 options
+- [services.yopass](../services/yopass.md): 4 options
+- [services.your_spotify](../services/your_spotify.md): 12 options
+- [services.youtrack](../services/youtrack.md): 10 options
+- [services.ytdl-sub](../services/ytdl-sub.md): 9 options
+- [services.yubikey-agent](../services/yubikey-agent.md): 2 options
+
+## Options under services: z
+
+- [services.zabbixAgent](../services/zabbixAgent.md): 9 options
+- [services.zabbixProxy](../services/zabbixProxy.md): 17 options
+- [services.zabbixServer](../services/zabbixServer.md): 16 options
+- [services.zabbixWeb](../services/zabbixWeb.md): 99 options
+- [services.zammad](../services/zammad.md): 22 options
+- [services.zapret](../services/zapret.md): 11 options
+- [services.zapret2](../services/zapret2.md): 21 options
+- [services.zeitgeist](../services/zeitgeist.md): 1 option
+- [services.zenohd](../services/zenohd.md): 8 options
+- [services.zerobin](../services/zerobin.md): 7 options
+- [services.zerobyte](../services/zerobyte.md): 11 options
+- [services.zeronet](../services/zeronet.md): 7 options
+- [services.zeronsd](../services/zeronsd.md): 7 options
+- [services.zerotierone](../services/zerotierone.md): 5 options
+- [services.zeyple](../services/zeyple.md): 6 options
+- [services.zfs](../services/zfs.md): 26 options
+- [services.zigbee2mqtt](../services/zigbee2mqtt.md): 4 options
+- [services.zipline](../services/zipline.md): 8 options
+- [services.zitadel](../services/zitadel.md): 16 options
+- [services.znapzend](../services/znapzend.md): 33 options
+- [services.znc](../services/znc.md): 29 options
+- [services.zoneminder](../services/zoneminder.md): 13 options
+- [services.zookeeper](../services/zookeeper.md): 12 options
+- [services.zram-generator](../services/zram-generator.md): 3 options
+- [services.zrepl](../services/zrepl.md): 3 options
+- [services.zwave-js](../services/zwave-js.md): 8 options
+- [services.zwave-js-ui](../services/zwave-js-ui.md): 4 options

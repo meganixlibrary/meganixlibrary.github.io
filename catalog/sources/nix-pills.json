@@ -1,0 +1,16 @@
+{
+  "id": "nix-pills",
+  "name": "Nix Pills",
+  "homepage": "https://nixos.org/guides/nix-pills/",
+  "license": "CC-BY-SA-4.0",
+  "kind": "nix",
+  "official": true,
+  "description": "A tutorial in 20 short chapters that builds up Nix from the ground: the store, the language, derivations by hand, generic builders, callPackage, overrides, search paths and the standard environment of Nixpkgs.",
+  "attribution": "Luca Bruno (Lethalman); ported to the current format by Graham Christensen and other contributors",
+  "changes": "Converted from mdBook Markdown to plain Markdown, front matter added, links adjusted. Boxes written as HTML are quotes, and terminal output written as HTML is a code block, without the bold it had in some places. The text itself is unchanged.",
+  "upstream": "https://github.com/NixOS/nix-pills.git",
+  "revision": "4df971884fa974c49b944ba648f2e48a82404c84",
+  "date": "2026-05-28",
+  "pages": 21,
+  "bytes": 189403
+}

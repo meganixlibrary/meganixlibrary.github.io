@@ -1,0 +1,16 @@
+{
+  "id": "awesome-nix",
+  "name": "Awesome Nix",
+  "homepage": "https://github.com/nix-community/awesome-nix",
+  "license": "CC0-1.0",
+  "kind": "ecosystem",
+  "official": false,
+  "description": "A curated list of the best Nix resources, each with a link and one line: learning material, tools for the command line, development, deployment, desktop, NixOS modules, overlays, programming languages.",
+  "attribution": "The awesome-nix contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/awesome-nix.git",
+  "revision": "ecbb552376aef2bcf1614c0879dcd4268f59da6b",
+  "date": "2026-07-23",
+  "pages": 1,
+  "bytes": 27141
+}

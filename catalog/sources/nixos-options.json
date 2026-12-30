@@ -1,0 +1,16 @@
+{
+  "id": "nixos-options",
+  "name": "NixOS options",
+  "homepage": "https://search.nixos.org/options?channel=26.11",
+  "license": "MIT",
+  "kind": "reference",
+  "official": true,
+  "description": "Every option of NixOS 26.11 with its description, type, default, example and the file that declares it.",
+  "attribution": "Eelco Dolstra and the Nixpkgs/NixOS contributors",
+  "changes": "Made from options.json, built from the pinned Nixpkgs commit with nixos/release.nix: one page for each group of options, descriptions converted from the Markdown of nixos-render-docs to plain Markdown, links between options added; the text itself is unchanged.",
+  "upstream": "https://github.com/NixOS/nixpkgs.git",
+  "revision": "2b3e32f383b898dd2d63f0133062d3f176925674",
+  "date": "2026-12-29",
+  "pages": 2072,
+  "bytes": 12334974
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sops-nix",
+  "name": "sops-nix",
+  "homepage": "https://github.com/Mic92/sops-nix",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Secrets in a NixOS or Home Manager configuration, encrypted with sops (age, GPG, cloud keys): setup, key handling, permissions, templates, file formats.",
+  "attribution": "Jörg Thalheim and the sops-nix contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged. The titles of the five steps of the usage example, which are collapsed sections upstream, are headings here.",
+  "upstream": "https://github.com/Mic92/sops-nix.git",
+  "revision": "031cadb3ecf121a36c6808fd920bc7475e4215e7",
+  "date": "2026-12-08",
+  "pages": 1,
+  "bytes": 42989
+}

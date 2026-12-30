@@ -1,0 +1,47 @@
+---
+title: "Kakoune"
+source: "arch-wiki"
+url: "https://wiki.archlinux.org/title/Kakoune"
+license: "GFDL-1.3-or-later"
+categories: ["Text editors", "Console applications"]
+revision: 854179
+updated: "2025-11-26"
+---
+
+# Kakoune
+
+**Related articles**
+
+- [Helix](Helix.md)
+- [Vim](Vim.md)
+- [List of applications/Documents#Vi-style text editors](List_of_applications/Documents/text-editors.md#vi-style-text-editors)
+
+[Kakoune](https://en.wikipedia.org/wiki/Kakoune) is a modal text editor. It is inspired by Vim and similar alternatives, but tries to improve the text editing workflow as well as fit better to the Unix philosophy. Besides modal editing, two other main concepts are selection based editing, and multi-cursor editing. It has an interactive help system, and supports many languages. Kakoune inspired editors like [Helix](Helix.md).
+
+## Installation
+
+[Install](Help/Reading.md#installation-of-packages) the [kakoune](https://archlinux.org/packages/?name=kakoune) package.
+
+## Usage
+
+`:doc <topic>` opens the documentation of \<topic>.
+
+It has an interactive help system, which means e.g. pressing `g` `(goto mode)` shows a dialog with possible keys and destinations, or it displays a help dialog with the description of the highlighted completion candidate in `prompt` mode.
+
+## Configuration
+
+Kakoune reads configuration from `$XDG_CONFIG_HOME/kak/`.
+
+The main configuration file is `kakrc`, and custom colorschemes can be stored in the `colors` directory.
+
+Every `*.kak` file is loaded from `autoload` at startup. If this directory exists in `$XDG_CONFIG_HOME`, Kakoune does not load the system wide `autoload` dir (located at `/usr/share/kak/autoload`), so it has to be linked there. For example:
+
+```
+$ ln -s /usr/share/kak/autoload $XDG_CONFIG_HOME/kak/autoload/default
+```
+
+## See also
+
+- [Official website](https://kakoune.org/)
+- [GitHub repository](https://github.com/mawww/kakoune)
+- [GitHub wiki](https://github.com/mawww/kakoune/wiki)

@@ -1,0 +1,16 @@
+{
+  "id": "cryptsetup",
+  "name": "cryptsetup manual pages and FAQ",
+  "homepage": "https://gitlab.com/cryptsetup/cryptsetup",
+  "license": "GPL-2.0-or-later AND CC-BY-SA-4.0",
+  "kind": "linux",
+  "official": true,
+  "description": "The manual pages of cryptsetup 2.8.8 (cryptsetup, its commands such as open, luksFormat, luksAddKey and reencrypt, integritysetup, veritysetup) and the cryptsetup FAQ about disk encryption with LUKS and dm-crypt: setup, common problems, security, backup and recovery.",
+  "attribution": "The cryptsetup project and its contributors; the FAQ is maintained by Arno Wagner and names its contributors in its last section",
+  "changes": "Manual pages converted from AsciiDoc to Markdown: the options that all pages share are worked in for the command of each page, references between the manual pages are links. FAQ: every question is a heading where upstream has a list item, the sections are one level lower, the list of sections at the start is left out. Front matter added. The text itself is unchanged.",
+  "upstream": "https://gitlab.com/cryptsetup/cryptsetup.git",
+  "revision": "f1dbcce190719c9e177e8fbaf3df0b908f87d920",
+  "date": "2026-09-07",
+  "pages": 45,
+  "bytes": 422764
+}

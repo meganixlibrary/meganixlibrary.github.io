@@ -1,0 +1,16 @@
+{
+  "id": "nix-ld",
+  "name": "nix-ld",
+  "homepage": "https://github.com/nix-community/nix-ld",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Running unpatched programs on NixOS (downloaded binaries, editors' language servers, pip wheels): how nix-ld gives them a dynamic linker and libraries, installation, usage, FAQ. Describes version 2.0.7, the one in NixOS 26.11.",
+  "attribution": "Jörg Thalheim, Zhaofeng Li and the nix-ld contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/nix-ld.git",
+  "revision": "af1a6c38d6a9889f7acfd14cece8ea1834ee8035",
+  "date": "2026-10-28",
+  "pages": 1,
+  "bytes": 9184
+}

@@ -1,0 +1,16 @@
+{
+  "id": "stylix",
+  "name": "Stylix",
+  "homepage": "https://nix-community.github.io/stylix/",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Theming for NixOS, Home Manager and nix-darwin from one colour scheme, wallpaper and set of fonts: installation, configuration, tips and tricks. Taken from upstream's branch for NixOS 26.11.",
+  "attribution": "Daniel Thwaites and the Stylix contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/stylix.git",
+  "revision": "2968f1adbf953d522a5eb2b2c463b887a8c048de",
+  "date": "2026-12-28",
+  "pages": 4,
+  "bytes": 19419
+}

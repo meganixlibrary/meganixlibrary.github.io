@@ -1,0 +1,16 @@
+{
+  "id": "nix-direnv",
+  "name": "nix-direnv",
+  "homepage": "https://github.com/nix-community/nix-direnv",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "direnv with Nix: development shells that load when you enter a folder, are cached and are safe from garbage collection. Installation on NixOS and Home Manager, use with flakes, options. Describes version 3.2.0, the one in NixOS 26.11.",
+  "attribution": "Nix community projects (the nix-direnv contributors)",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/nix-direnv.git",
+  "revision": "7a8340f7478661c9a28b9014d0575a171f49dbce",
+  "date": "2026-07-28",
+  "pages": 1,
+  "bytes": 10355
+}

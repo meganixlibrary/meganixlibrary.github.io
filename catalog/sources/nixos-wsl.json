@@ -1,0 +1,16 @@
+{
+  "id": "nixos-wsl",
+  "name": "NixOS-WSL",
+  "homepage": "https://nix-community.github.io/NixOS-WSL/",
+  "license": "Apache-2.0",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "NixOS on the Windows Subsystem for Linux: installation, design, building the tarball, VS Code remote, changing the user name, flakes, recovery shell. Taken from upstream's branch for NixOS 26.11.",
+  "attribution": "The NixOS-WSL contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/NixOS-WSL.git",
+  "revision": "bd3c54998610e86ff6531b879fb8d70b6cfda271",
+  "date": "2026-12-06",
+  "pages": 10,
+  "bytes": 13159
+}

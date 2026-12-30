@@ -1,0 +1,16 @@
+{
+  "id": "nixos-hardware",
+  "name": "nixos-hardware",
+  "homepage": "https://github.com/NixOS/nixos-hardware",
+  "license": "CC0-1.0",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "NixOS profiles for specific hardware: how to use them, the list of all profiles with their module names, and the notes that come with a device (laptops, boards, servers).",
+  "attribution": "The nixos-hardware contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged. The device notes that upstream wrote as MediaWiki text (README.wiki) are converted with pandoc; Markdown code marks and lists in them are read as code and lists, and three of these notes that have no name of their own are named after their device in the list of profiles.",
+  "upstream": "https://github.com/NixOS/nixos-hardware.git",
+  "revision": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
+  "date": "2026-12-29",
+  "pages": 160,
+  "bytes": 394158
+}

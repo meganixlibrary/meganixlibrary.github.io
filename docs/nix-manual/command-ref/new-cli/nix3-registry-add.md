@@ -1,0 +1,147 @@
+---
+title: "nix registry add"
+source: "nix-manual"
+url: "https://nix.dev/manual/nix/2.35/command-ref/new-cli/nix3-registry-add.html"
+license: "LGPL-2.1-or-later"
+nav: "Command Reference > Experimental Commands > nix registry add"
+---
+
+# nix registry add
+
+> **Warning:** This program is [**experimental**](../../development/experimental-features.md#nix-command) and its interface is subject to change.
+
+## Name
+
+`nix registry add` - add/replace flake in user flake registry
+
+## Synopsis
+
+`nix registry add` \[*option*...\] *from-url* *to-url*
+
+## Examples
+
+- Set the `nixpkgs` flake identifier to a specific branch of Nixpkgs:
+
+  ```console
+  # nix registry add nixpkgs github:NixOS/nixpkgs/nixos-20.03
+  ```
+
+- Pin `nixpkgs` to a specific revision:
+
+  ```console
+  # nix registry add nixpkgs github:NixOS/nixpkgs/925b70cd964ceaedee26fde9b19cc4c4f081196a
+  ```
+
+- Add an entry that redirects a specific branch of `nixpkgs` to another fork:
+
+  ```console
+  # nix registry add nixpkgs/nixos-20.03 ~/Dev/nixpkgs
+  ```
+
+- Add `nixpkgs` pointing to `github:nixos/nixpkgs` to your custom flake registry:
+
+  ```console
+  nix registry add --registry ./custom-flake-registry.json nixpkgs github:nixos/nixpkgs
+  ```
+
+## Description
+
+This command adds an entry to the user registry that maps flake reference *from-url* to flake reference *to-url*. If an entry for *from-url* already exists, it is overwritten.
+
+Entries can be removed using [`nix registry remove`](nix3-registry-remove.md).
+
+## Options
+
+### `--registry` *registry*
+
+The registry to operate on.
+
+### Common evaluation options
+
+#### `--arg` *name* *expr*
+
+Pass the value *expr* as the argument *name* to Nix functions.
+
+#### `--arg-from-file` *name* *path*
+
+Pass the contents of file *path* as the argument *name* to Nix functions.
+
+#### `--arg-from-stdin` *name*
+
+Pass the contents of stdin as the argument *name* to Nix functions.
+
+#### `--argstr` *name* *string*
+
+Pass the string *string* as the argument *name* to Nix functions.
+
+#### `--eval-store` *store-url*
+
+The [URL of the Nix store](../../store/types/index.md#store-url-format) to use for evaluation, i.e. to store derivations (`.drv` files) and inputs referenced by them.
+
+#### `--impure`
+
+Allow access to mutable paths and repositories.
+
+#### `--include` / `-I` *path*
+
+Add *path* to search path entries used to resolve [lookup paths](../../language/constructs/lookup-path.md)
+
+This option may be given multiple times.
+
+Paths added through `-I` take precedence over the [`nix-path` configuration setting](../conf-file/available-settings/nix-path.md) and the [`NIX_PATH` environment variable](../env-common.md#nix_path).
+
+#### `--override-flake` *original-ref* *resolved-ref*
+
+Override the flake registries, redirecting *original-ref* to *resolved-ref*.
+
+### Logging-related options
+
+#### `--debug`
+
+Set the logging verbosity level to 'debug'.
+
+#### `--log-format` *format*
+
+Set the format of log output; one of `raw`, `internal-json`, `bar` or `bar-with-logs`.
+
+#### `--print-build-logs` / `-L`
+
+Print full build logs on standard error.
+
+#### `--quiet`
+
+Decrease the logging verbosity level.
+
+#### `--verbose` / `-v`
+
+Increase the logging verbosity level.
+
+### Miscellaneous global options
+
+#### `--help`
+
+Show usage information.
+
+#### `--offline`
+
+Disable substituters and consider all previously downloaded files up-to-date.
+
+#### `--option` *name* *value*
+
+Set the Nix configuration setting *name* to *value* (overriding `nix.conf`).
+
+#### `--refresh`
+
+Consider all previously downloaded files out-of-date.
+
+#### `--repair`
+
+During evaluation, rewrite missing or corrupted files in the Nix store. During building, rebuild missing or corrupted store paths.
+
+#### `--version`
+
+Show version information.
+
+------------------------------------------------------------------------
+
+> **Note:** See [`man nix.conf`](../conf-file/description.md#command-line-flags) for overriding configuration settings with command line flags.

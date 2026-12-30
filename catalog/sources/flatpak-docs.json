@@ -1,0 +1,16 @@
+{
+  "id": "flatpak-docs",
+  "name": "Flatpak documentation",
+  "homepage": "https://docs.flatpak.org/en/latest/",
+  "license": "CC-BY-4.0",
+  "kind": "linux",
+  "official": true,
+  "description": "The documentation of Flatpak for people who build and publish applications: basic concepts, using the flatpak command, building with flatpak-builder, manifests, sandbox permissions, portals, repositories and debugging.",
+  "attribution": "Flatpak Team",
+  "changes": "Converted from reStructuredText to Markdown: Sphinx directives worked out, references between the documents turned into links, pictures replaced by links. Every page starts with its title as its only top heading: a further top heading is one level lower. Front matter added. The text itself is unchanged.",
+  "upstream": "https://github.com/flatpak/flatpak-docs.git",
+  "revision": "5a6b0c1df0921e503b75b2f6e4bdf335404c0989",
+  "date": "2026-12-01",
+  "pages": 34,
+  "bytes": 242039
+}

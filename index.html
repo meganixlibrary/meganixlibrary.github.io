@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MegaNix: a large, LLM-friendly library of NixOS documentation, offline and in Markdown</title>
+<meta name="description" content="12,129 pages from 41 sources, 89.7 MB of Markdown. Manuals, every option and package of NixOS 26.11, the NixOS wiki, the ArchWiki, systemd and Home Manager, converted to Markdown. Offline, searchable, made for language models and people. Unofficial.">
+<link rel="canonical" href="https://meganixlibrary.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MegaNix: a large, LLM-friendly library of NixOS documentation, offline and in Markdown">
+<meta property="og:description" content="12,129 pages from 41 sources, 89.7 MB of Markdown. Manuals, every option and package of NixOS 26.11, the NixOS wiki, the ArchWiki, systemd and Home Manager, converted to Markdown. Offline, searchable, made for language models and people. Unofficial.">
+<meta property="og:url" content="https://meganixlibrary.github.io/">
+<meta property="og:image" content="https://meganixlibrary.github.io/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+:root { color-scheme: light dark; --bg: #fbfbfa; --fg: #1d2024; --soft: #5b6470; --line: #dde0e5; --card: #fff; --link: #2456b3; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14171a; --fg: #e3e6e9; --soft: #99a2ac; --line: #2b3138; --card: #1b1f24; --link: #8ab4f8; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 58rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 .5rem; letter-spacing: -.02em; }
+h2 { font-size: 1.3rem; margin: 2.8rem 0 .7rem; }
+p, ul { margin: .6rem 0; }
+ul { padding-left: 1.2rem; }
+.lead { font-size: 1.2rem; margin: 0; }
+header { display: flex; gap: 1.5rem; align-items: center; margin: 0 0 1.4rem; }
+header img { flex: none; border-radius: 1rem; }
+@media (max-width: 36rem) { header { flex-direction: column; align-items: flex-start; gap: 1rem; } }
+.soft { color: var(--soft); font-size: .92rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code, pre { font: .88rem/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+pre { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: .8rem 1rem; overflow-x: auto; }
+input { width: 100%; font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: .7rem .9rem; }
+input:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+ol { list-style: none; padding: 0; margin: .4rem 0 0; }
+ol li { padding: .55rem 0; border-bottom: 1px solid var(--line); }
+ol li a:first-child { font-weight: 600; }
+ol li span { display: block; overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .8rem .5rem 0; border-bottom: 1px solid var(--line); }
+th { font-size: .85rem; color: var(--soft); font-weight: 600; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+td.l { white-space: nowrap; font-size: .88rem; }
+td span { display: block; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="logo.png" width="136" height="136" alt="The logo of the MegaNix Library: an open book with a snowflake above it">
+<div>
+<h1>MegaNix</h1>
+<p class="lead">A large, LLM-friendly library of NixOS documentation, offline and in Markdown.</p>
+</div>
+</header>
+<p>12,129 pages from 41 sources, 89.7 MB of Markdown. The manuals of NixOS, Nixpkgs, Nix and Home Manager, every option and every package of NixOS 26.11, the NixOS wiki, the ArchWiki, the documentation of systemd, the kernel, Btrfs and cryptsetup, and the guides of community projects. Copied from their sources and converted to Markdown, one page per file. Every page names its source, its upstream address and its licence. Nothing is rewritten or summarised.</p>
+<p><a href="https://github.com/meganixlibrary/meganixlibrary.github.io">The repository on GitHub</a> · <a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/README.md">README</a> · <a href="llms.txt">llms.txt</a></p>
+
+<h2>Find a page</h2>
+<input id="q" type="search" placeholder="services.openssh.enable   flakes   suspend   btrfs snapshot" autocomplete="off" spellcheck="false" aria-label="Search the titles and headings of all pages">
+<p id="state" class="soft">Looks in the titles and headings of all 12,129 pages. The search tool in the repository also looks in their text.</p>
+<ol id="found"></ol>
+
+<h2>Get it</h2>
+<pre>git clone --depth 1 https://github.com/meganixlibrary/meganixlibrary.github.io meganix
+cd meganix
+python3 tools/nixlib.py find enable flakes</pre>
+<p>It needs Python 3 and nothing else. Copy it, mirror it, give it to your tools and your language model: that is what it is for.</p>
+
+<h2>For a language model</h2>
+<p>This site serves the repository as it is, so a program can read it without a clone.</p>
+<ul>
+<li><a href="llms.txt"><code>/llms.txt</code></a>: where to start</li>
+<li><a href="AGENTS.md"><code>/AGENTS.md</code></a>: where to look first, how the paths of pages are formed, which source to trust for which question</li>
+<li><a href="catalog/pages.jsonl"><code>/catalog/pages.jsonl</code></a>: one line of JSON per page, with its path, title, source, licence, address and headings</li>
+<li><code>/docs/&lt;source&gt;/&lt;page&gt;.md</code>: every page as Markdown</li>
+</ul>
+
+<h2>The sources</h2>
+<table>
+<thead><tr><th>Source</th><th class="n">Pages</th><th>Licence</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-manual.md">NixOS Manual</a><span class="soft">The NixOS manual of release 26.11: installing, configuring and administering NixOS, the chapters on single services and programs that live beside their modules, and how to write modules and tests.</span></td><td class="n">226</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-release-notes.md">NixOS Release Notes</a><span class="soft">The release notes of every NixOS release up to 26.11, one page per release: highlights, new modules, what breaks when upgrading and other changes.</span></td><td class="n">64</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixpkgs-manual.md">Nixpkgs Manual</a><span class="soft">The Nixpkgs manual of release 26.11: the standard environment, build helpers, fetchers, hooks, languages and frameworks, overrides, overlays, contributing, and the release notes of Nixpkgs.</span></td><td class="n">221</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-options.md">NixOS options</a><span class="soft">Every option of NixOS 26.11 with its description, type, default, example and the file that declares it.</span></td><td class="n">2,072</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixpkgs-lib.md">Nixpkgs Library Functions</a><span class="soft">The reference of the Nixpkgs library (lib.strings, lib.attrsets, lib.lists and the others) of release 26.11, made from the doc comments in lib/: a page per set, a heading per function with its type, arguments and examples.</span></td><td class="n">21</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixpkgs-packages.md">Nixpkgs packages</a><span class="soft">Every package of Nixpkgs for NixOS 26.11: attribute name, version, description, homepage, licence, flags and main program, in tables made for searching.</span></td><td class="n">666</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-dev.md">nix.dev</a><span class="soft">The official Nix documentation site: tutorials (first steps, the Nix language, packaging, the module system, NixOS), guides and recipes, concepts, a glossary and how to contribute.</span></td><td class="n">54</td><td class="l">CC-BY-SA-4.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-manual.md">Nix Reference Manual</a><span class="soft">The reference manual of Nix 2.35.6, the Nix of NixOS 26.11: every command, the settings of nix.conf, the Nix language and its built-ins, the store, formats and protocols, and the release notes.</span></td><td class="n">598</td><td class="l">LGPL-2.1-or-later</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-pills.md">Nix Pills</a><span class="soft">A tutorial in 20 short chapters that builds up Nix from the ground: the store, the language, derivations by hand, generic builders, callPackage, overrides, search paths and the standard environment of Nixpkgs.</span></td><td class="n">21</td><td class="l">CC-BY-SA-4.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-rfcs.md">Nix RFCs</a><span class="soft">The accepted RFCs of the Nix community, and how the RFC process works: flakes-era design decisions on Nix, Nixpkgs and NixOS, such as content-addressed paths, by-name packages, formatting, release schedules, bootspec.</span></td><td class="n">45</td><td class="l">CC-BY-SA-4.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/home-manager-manual.md">Home Manager manual</a><span class="soft">The Home Manager manual: installing, using, Nix flakes, writing modules, contributing, FAQ, and the release notes of every release.</span></td><td class="n">59</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/home-manager-options.md">Home Manager options</a><span class="soft">Every option of Home Manager 26.11 and of its NixOS module, with its description, type, default, example and the file that declares it.</span></td><td class="n">657</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/arch-wiki.md">ArchWiki</a><span class="soft">The English pages of the wiki of Arch Linux: hardware, laptops, drivers, kernel, boot, file systems, desktops, sound, networks, applications and system administration on Linux. Not written for NixOS: its install commands and packaging advice don&#x27;t apply there.</span></td><td class="n">2,823</td><td class="l">GFDL-1.3-or-later</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-wiki.md">NixOS Wiki</a><span class="soft">The official NixOS wiki: guides by the community for Nix, Nixpkgs and NixOS, about installing, hardware, desktops, programs, programming languages, servers and what to do when something fails.</span></td><td class="n">947</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/agenix.md">agenix</a><span class="soft">Secrets for NixOS and Home Manager, encrypted with age and SSH keys: installation, tutorial, module and command reference, rekeying, threat model.</span></td><td class="n">17</td><td class="l">CC0-1.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/awesome-nix.md">Awesome Nix</a><span class="soft">A curated list of the best Nix resources, each with a link and one line: learning material, tools for the command line, development, deployment, desktop, NixOS modules, overlays, programming languages.</span></td><td class="n">1</td><td class="l">CC0-1.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/deploy-rs.md">deploy-rs</a><span class="soft">deploy-rs, a tool that deploys NixOS systems and other Nix profiles from a flake to remote machines over SSH, with automatic rollback (magic rollback): usage, the deploy output of a flake, options per node and profile.</span></td><td class="n">1</td><td class="l">MPL-2.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/disko.md">disko</a><span class="soft">Declarative disk partitioning and formatting with Nix: quickstart, how-to guides, disko-install, disk images, reference and upgrade guide.</span></td><td class="n">10</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/flake-parts.md">flake-parts</a><span class="soft">The module system for flakes: what flake-parts is, how to start with it, and its changelog. The guides and the list of options are only on flake.parts.</span></td><td class="n">2</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/impermanence.md">impermanence</a><span class="soft">NixOS and Home Manager modules for a root file system that is wiped at every boot: how to set it up (tmpfs, Btrfs) and how to say what stays.</span></td><td class="n">1</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/lanzaboote.md">Lanzaboote</a><span class="soft">Secure Boot for NixOS: preparing the system, creating and enrolling keys, measured boot with the TPM, dual boot with Windows and BitLocker, troubleshooting, changelog.</span></td><td class="n">16</td><td class="l">GPL-3.0-only</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nh.md">nh</a><span class="soft">nh, a command that wraps nixos-rebuild, home-manager and darwin-rebuild with build diffs and confirmation, plus search and garbage collection: usage, configuration, remote builds. Describes version 4.5.2, the one in NixOS 26.11.</span></td><td class="n">2</td><td class="l">EUPL-1.2</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-direnv.md">nix-direnv</a><span class="soft">direnv with Nix: development shells that load when you enter a folder, are cached and are safe from garbage collection. Installation on NixOS and Home Manager, use with flakes, options. Describes version 3.2.0, the one in NixOS 26.11.</span></td><td class="n">1</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-index.md">nix-index</a><span class="soft">nix-index and nix-locate: find which Nixpkgs package has a file, and a command-not-found replacement for the shell. Describes version 0.1.11, the one in NixOS 26.11.</span></td><td class="n">1</td><td class="l">BSD-3-Clause</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nix-ld.md">nix-ld</a><span class="soft">Running unpatched programs on NixOS (downloaded binaries, editors&#x27; language servers, pip wheels): how nix-ld gives them a dynamic linker and libraries, installation, usage, FAQ. Describes version 2.0.7, the one in NixOS 26.11.</span></td><td class="n">1</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-and-flakes-book.md">NixOS &amp; Flakes Book</a><span class="soft">An unofficial, opinionated book for beginners: NixOS with flakes, Home Manager, the module system, Nixpkgs overrides and overlays, the Nix store and binary caches, development environments, best practices.</span></td><td class="n">44</td><td class="l">CC-BY-SA-4.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-anywhere.md">nixos-anywhere</a><span class="soft">Installing NixOS on a remote machine over SSH, with disko for the disks: quickstart, how-to guides (no operating system, secrets, IPv6, limited memory), command reference, Terraform modules.</span></td><td class="n">20</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-hardware.md">nixos-hardware</a><span class="soft">NixOS profiles for specific hardware: how to use them, the list of all profiles with their module names, and the notes that come with a device (laptops, boards, servers).</span></td><td class="n">160</td><td class="l">CC0-1.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixos-wsl.md">NixOS-WSL</a><span class="soft">NixOS on the Windows Subsystem for Linux: installation, design, building the tarball, VS Code remote, changing the user name, flakes, recovery shell. Taken from upstream&#x27;s branch for NixOS 26.11.</span></td><td class="n">10</td><td class="l">Apache-2.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/nixvim.md">Nixvim</a><span class="soft">Neovim configured with Nix modules: installation on NixOS, Home Manager and standalone, lazy loading, configuration examples, FAQ. The list of options is only on the site. Taken from upstream&#x27;s branch for NixOS 26.11.</span></td><td class="n">8</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/sops-nix.md">sops-nix</a><span class="soft">Secrets in a NixOS or Home Manager configuration, encrypted with sops (age, GPG, cloud keys): setup, key handling, permissions, templates, file formats.</span></td><td class="n">1</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/stylix.md">Stylix</a><span class="soft">Theming for NixOS, Home Manager and nix-darwin from one colour scheme, wallpaper and set of fonts: installation, configuration, tips and tricks. Taken from upstream&#x27;s branch for NixOS 26.11.</span></td><td class="n">4</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/hyprland-wiki.md">Hyprland Wiki</a><span class="soft">The Hyprland wiki as it was when Hyprland 0.57.0 came out (NixOS 26.11 has Hyprland 0.57.2): configuration, binds, dispatchers, window rules, monitors, layouts, the hypr* tools (hyprlock, hypridle, hyprpaper), plugins, Nix and NVIDIA.</span></td><td class="n">120</td><td class="l">BSD-3-Clause</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/niri.md">niri</a><span class="soft">The scrollable-tiling Wayland compositor niri: getting started, every section of the configuration (input, outputs, key bindings, layout, window rules, animations), IPC, screencasting, Xwayland, NVIDIA, FAQ. Describes version 26.04, the one in NixOS 26.11.</span></td><td class="n">44</td><td class="l">GPL-3.0-or-later</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/uwsm.md">UWSM</a><span class="soft">Universal Wayland Session Manager: starting a Wayland compositor (Hyprland, Sway, niri, labwc) as a systemd user session, with environment handling, XDG autostart and applications as units. Describes version 0.27.2, the one in NixOS 26.11.</span></td><td class="n">1</td><td class="l">MIT</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/btrfs-docs.md">Btrfs documentation</a><span class="soft">The documentation of Btrfs from btrfs-progs 7.3: the manual pages of btrfs, mkfs.btrfs and the other commands, mount options, and guides to subvolumes, snapshots, compression, scrub, balance, RAID profiles and send/receive.</span></td><td class="n">113</td><td class="l">GPL-2.0-only</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/cryptsetup.md">cryptsetup manual pages and FAQ</a><span class="soft">The manual pages of cryptsetup 2.8.8 (cryptsetup, its commands such as open, luksFormat, luksAddKey and reencrypt, integritysetup, veritysetup) and the cryptsetup FAQ about disk encryption with LUKS and dm-crypt: setup, common problems, security, backup and recovery.</span></td><td class="n">45</td><td class="l">GPL-2.0-or-later AND CC-BY-SA-4.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/flatpak-docs.md">Flatpak documentation</a><span class="soft">The documentation of Flatpak for people who build and publish applications: basic concepts, using the flatpak command, building with flatpak-builder, manifests, sandbox permissions, portals, repositories and debugging.</span></td><td class="n">34</td><td class="l">CC-BY-4.0</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/linux-kernel-docs.md">Linux kernel documentation</a><span class="soft">The documentation of Linux 6.18 for administrators: the kernel&#x27;s command-line parameters, sysctl settings, hardware vulnerabilities, device mapper, memory management, power management and the file systems.</span></td><td class="n">2,119</td><td class="l">GPL-2.0-only</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/systemd-docs.md">systemd.io</a><span class="soft">The documents of systemd.io for systemd 262.2: interfaces and specifications, concepts, guides for users, administrators and developers.</span></td><td class="n">95</td><td class="l">LGPL-2.1-or-later</td></tr>
+<tr><td><a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/pages/systemd-man.md">systemd manual pages</a><span class="soft">Every manual page of systemd 262.2: the settings of unit files, the commands, the services and their configuration files, the library and the D-Bus interfaces.</span></td><td class="n">784</td><td class="l">LGPL-2.1-or-later AND MIT-0</td></tr>
+</tbody>
+</table>
+<p class="soft">The revision and date of each source are in <a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/SOURCES.md">catalog/SOURCES.md</a>. What could not be copied has a link in <a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/catalog/ELSEWHERE.md">catalog/ELSEWHERE.md</a>.</p>
+
+<h2>Licences</h2>
+<p>MegaNix is a collection and has no licence of its own. Each source keeps its licence: every page names it, and its text is in <a href="https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/LICENSES/README.md">LICENSES/</a>. All of them allow copying and passing on; some ask that the licence and the credit go along with the pages. The tools, the catalog and this page are MegaNix's own work, under MIT No Attribution.</p>
+<p class="soft">MegaNix is not official. The NixOS project and the other sources did not make this collection and do not endorse it.</p>
+</main>
+<script>
+(function () {
+  var REPO = "https://github.com/meganixlibrary/meganixlibrary.github.io/blob/main/";
+  var q = document.getElementById("q"), state = document.getElementById("state"), found = document.getElementById("found");
+  var first = state.textContent, pages = null, loading = null, timer = 0;
+
+  function load() {
+    if (!loading) {
+      state.textContent = "Loading the catalog ...";
+      loading = fetch("catalog/pages.jsonl").then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (text) {
+        pages = text.split("\n").filter(Boolean).map(function (line) {
+          var p = JSON.parse(line);
+          p.t = p.title.toLowerCase();
+          p.h = p.headings.map(function (h) { return h.toLowerCase().replace(/`/g, ""); });
+          p.p = p.path.toLowerCase();
+          return p;
+        });
+      });
+    }
+    return loading;
+  }
+
+  function address(path) { return path.split("/").map(encodeURIComponent).join("/"); }
+
+  function add(parent, tag, text, href) {
+    var e = document.createElement(tag);
+    e.textContent = text;
+    if (href) e.href = href;
+    parent.appendChild(e);
+    return e;
+  }
+
+  function show() {
+    var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), hits = [];
+    found.textContent = "";
+    if (!words.length) { state.textContent = first; return; }
+    for (var i = 0; i < pages.length; i++) {
+      var p = pages[i], score = 0, heading = "", ok = true;
+      for (var w = 0; w < words.length && ok; w++) {
+        var word = words[w], at = -1, whole = false;
+        if (p.t === word) { score += 14; continue; }
+        if (p.t.indexOf(word) >= 0) score += 8;
+        for (var k = 0; k < p.h.length && !whole; k++) {
+          if (p.h[k] === word) { at = k; whole = true; }
+          else if (at < 0 && p.h[k].indexOf(word) >= 0) at = k;
+        }
+        if (at >= 0) { score += whole ? 7 : 2; if (!heading) heading = p.headings[at]; }
+        else if (p.t.indexOf(word) < 0) { if (p.p.indexOf(word) >= 0) score += 1; else ok = false; }
+      }
+      if (ok) hits.push([score - p.t.length / 200, p, heading]);
+    }
+    hits.sort(function (a, b) { return b[0] - a[0]; });
+    state.textContent = !hits.length ? "No page has all of these words in its title or headings."
+      : (hits.length === 1 ? "1 page" : hits.length + " pages") + (hits.length > 50 ? ", the first 50 shown" : "");
+    hits.slice(0, 50).forEach(function (hit) {
+      var p = hit[1], li = document.createElement("li");
+      add(li, "a", p.title, REPO + address(p.path));
+      if (hit[2]) add(li, "span", hit[2].replace(/`/g, ""));
+      var line = add(li, "span", p.path + "  ");
+      line.className = "soft";
+      add(line, "a", "as Markdown", address(p.path));
+      found.appendChild(li);
+    });
+  }
+
+  function ask() { load().then(show, function () { state.textContent = "The catalog could not be loaded."; }); }
+
+  q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(ask, 150); });
+  var given = new URLSearchParams(location.search).get("q");
+  if (given) { q.value = given; ask(); }
+})();
+</script>
+</body>
+</html>

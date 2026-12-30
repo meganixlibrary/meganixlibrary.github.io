@@ -1,0 +1,795 @@
+# systemd manual pages: the pages
+
+Every manual page of systemd 262.2: the settings of unit files, the commands, the services and their configuration files, the library and the D-Bus interfaces.
+
+- Source: `systemd-man`, kind `linux`, written by the project it describes.
+- Pages: 784 in `docs/systemd-man/`, 5.3 MB.
+- Licence: LGPL-2.1-or-later AND MIT-0, text in [LICENSES/systemd-man.txt](../../LICENSES/systemd-man.txt).
+- Upstream: <https://www.freedesktop.org/software/systemd/man/262/>, revision `63511d7283d7` of 2026-11-04.
+
+A start page comes first. Then come the pages that the page above them lists, in its order, and then the rest in the order of their paths. What is in a folder is under the page of that folder.
+
+- [binfmt.d(5)](../../docs/systemd-man/binfmt.d.5.md): Configure additional binary formats for executables at boot
+- [bootctl(1)](../../docs/systemd-man/bootctl.1.md): Control EFI firmware boot settings and manage boot loader
+- [bootup(7)](../../docs/systemd-man/bootup.7.md): System bootup process
+- [busctl(1)](../../docs/systemd-man/busctl.1.md): Introspect the bus
+- [capsule@.service(5)](../../docs/systemd-man/capsule@.service.5.md): System unit for the capsule service manager
+- [clonetab(5)](../../docs/systemd-man/clonetab.5.md): Configuration for dm-clone block devices
+- [coredump.conf(5)](../../docs/systemd-man/coredump.conf.5.md): Core dump storage configuration files
+- [coredumpctl(1)](../../docs/systemd-man/coredumpctl.1.md): Retrieve and process saved core dumps and metadata
+- [crypttab(5)](../../docs/systemd-man/crypttab.5.md): Configuration for encrypted block devices
+- [daemon(7)](../../docs/systemd-man/daemon.7.md): Writing and packaging system daemons
+- [dnssec-trust-anchors.d(5)](../../docs/systemd-man/dnssec-trust-anchors.d.5.md): DNSSEC trust anchor configuration files
+- [environment.d(5)](../../docs/systemd-man/environment.d.5.md): Definition of user service environment
+- [file-hierarchy(7)](../../docs/systemd-man/file-hierarchy.7.md): systemd file system hierarchy requirements
+- [homectl(1)](../../docs/systemd-man/homectl.1.md): Create, remove, change or inspect home directories
+  - [homectl(1): Description](../../docs/systemd-man/homectl.1/description.md): Create, remove, change or inspect home directories
+  - [homectl(1): Options](../../docs/systemd-man/homectl.1/options.md): Create, remove, change or inspect home directories
+  - [homectl(1): General User Record Properties](../../docs/systemd-man/homectl.1/general-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Authentication User Record Properties](../../docs/systemd-man/homectl.1/authentication-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Blob Directory User Record Properties](../../docs/systemd-man/homectl.1/blob-directory-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Account Management User Record Properties](../../docs/systemd-man/homectl.1/account-management-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Resource Management User Record Properties](../../docs/systemd-man/homectl.1/resource-management-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Storage User Record Properties](../../docs/systemd-man/homectl.1/storage-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): LUKS Storage User Record Properties](../../docs/systemd-man/homectl.1/luks-storage-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Mounting User Record Properties](../../docs/systemd-man/homectl.1/mounting-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): CIFS User Record Properties](../../docs/systemd-man/homectl.1/cifs-user-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Login Behaviour Record Properties](../../docs/systemd-man/homectl.1/login-behaviour-record-properties.md): Create, remove, change or inspect home directories
+  - [homectl(1): Commands](../../docs/systemd-man/homectl.1/commands.md): Create, remove, change or inspect home directories
+  - [homectl(1): Credentials](../../docs/systemd-man/homectl.1/credentials.md): Create, remove, change or inspect home directories
+  - [homectl(1): Kernel Command Line](../../docs/systemd-man/homectl.1/kernel-command-line.md): Create, remove, change or inspect home directories
+  - [homectl(1): Exit status](../../docs/systemd-man/homectl.1/exit-status.md): Create, remove, change or inspect home directories
+  - [homectl(1): Environment](../../docs/systemd-man/homectl.1/environment.md): Create, remove, change or inspect home directories
+  - [homectl(1): Examples](../../docs/systemd-man/homectl.1/examples.md): Create, remove, change or inspect home directories
+  - [homectl(1): See Also](../../docs/systemd-man/homectl.1/see-also.md): Create, remove, change or inspect home directories
+- [homed.conf(5)](../../docs/systemd-man/homed.conf.5.md): Home area/user account manager configuration files
+- [hostname(5)](../../docs/systemd-man/hostname.5.md): Local hostname configuration file
+- [hostnamectl(1)](../../docs/systemd-man/hostnamectl.1.md): Control the system hostname
+- [hwdb(7)](../../docs/systemd-man/hwdb.7.md): Hardware Database
+- [importctl(1)](../../docs/systemd-man/importctl.1.md): Download, import or export disk images
+- [integritytab(5)](../../docs/systemd-man/integritytab.5.md): Configuration for integrity block devices
+- [iocost.conf(5)](../../docs/systemd-man/iocost.conf.5.md): Configuration files for the iocost solution manager
+- [journal-remote.conf(5)](../../docs/systemd-man/journal-remote.conf.5.md): Configuration files for the service accepting remote journal uploads
+- [journal-upload.conf(5)](../../docs/systemd-man/journal-upload.conf.5.md): Configuration files for the journal upload service
+- [journalctl(1)](../../docs/systemd-man/journalctl.1.md): Print log entries from the systemd journal
+- [journald.conf(5)](../../docs/systemd-man/journald.conf.5.md): Journal service configuration files
+- [kernel-command-line(7)](../../docs/systemd-man/kernel-command-line.7.md): Kernel command line parameters
+- [kernel-install(8)](../../docs/systemd-man/kernel-install.8.md): Add and remove kernel and initrd images to and from the boot partition
+- [libsystemd(3)](../../docs/systemd-man/libsystemd.3.md): Functions for implementing services and interacting with systemd
+- [libudev(3)](../../docs/systemd-man/libudev.3.md): API for enumerating and introspecting local devices
+- [loader.conf(5)](../../docs/systemd-man/loader.conf.5.md): Configuration file for systemd-boot
+- [locale.conf(5)](../../docs/systemd-man/locale.conf.5.md): Configuration file for locale settings
+- [localectl(1)](../../docs/systemd-man/localectl.1.md): Control the system locale and keyboard layout settings
+- [localtime(5)](../../docs/systemd-man/localtime.5.md): Local timezone configuration file
+- [loginctl(1)](../../docs/systemd-man/loginctl.1.md): Control the systemd login manager
+- [logind.conf(5)](../../docs/systemd-man/logind.conf.5.md): Login manager configuration files
+- [machine-id(5)](../../docs/systemd-man/machine-id.5.md): Local machine ID configuration file
+- [machine-info(5)](../../docs/systemd-man/machine-info.5.md): Local machine information file
+- [machinectl(1)](../../docs/systemd-man/machinectl.1.md): Control the systemd machine manager
+- [modules-load.d(5)](../../docs/systemd-man/modules-load.d.5.md): Configure kernel modules to load at boot
+- [networkctl(1)](../../docs/systemd-man/networkctl.1.md): Query or modify the status of network links
+- [networkd.conf(5)](../../docs/systemd-man/networkd.conf.5.md): Global Network configuration files
+- [nss-myhostname(8)](../../docs/systemd-man/nss-myhostname.8.md): Hostname resolution for the locally configured system hostname
+- [nss-mymachines(8)](../../docs/systemd-man/nss-mymachines.8.md): Hostname resolution for local container instances
+- [nss-resolve(8)](../../docs/systemd-man/nss-resolve.8.md): Hostname resolution via systemd-resolved.service
+- [nss-systemd(8)](../../docs/systemd-man/nss-systemd.8.md): UNIX user and group name resolution for user/group lookup via Varlink
+- [oomctl(1)](../../docs/systemd-man/oomctl.1.md): Analyze the state stored in systemd-oomd
+- [oomd.conf(5)](../../docs/systemd-man/oomd.conf.5.md): Global systemd-oomd configuration files
+- [org.freedesktop.home1(5)](../../docs/systemd-man/org.freedesktop.home1.5.md): The D-Bus interface of systemd-homed
+- [org.freedesktop.hostname1(5)](../../docs/systemd-man/org.freedesktop.hostname1.5.md): The D-Bus interface of systemd-hostnamed
+- [org.freedesktop.import1(5)](../../docs/systemd-man/org.freedesktop.import1.5.md): The D-Bus interface of systemd-importd
+- [org.freedesktop.locale1(5)](../../docs/systemd-man/org.freedesktop.locale1.5.md): The D-Bus interface of systemd-localed
+- [org.freedesktop.LogControl1(5)](../../docs/systemd-man/org.freedesktop.LogControl1.5.md): D-Bus interface to query and set logging configuration
+- [org.freedesktop.login1(5)](../../docs/systemd-man/org.freedesktop.login1.5.md): The D-Bus interface of systemd-logind
+- [org.freedesktop.machine1(5)](../../docs/systemd-man/org.freedesktop.machine1.5.md): The D-Bus interface of systemd-machined
+- [org.freedesktop.network1(5)](../../docs/systemd-man/org.freedesktop.network1.5.md): The D-Bus interface of systemd-networkd
+- [org.freedesktop.oom1(5)](../../docs/systemd-man/org.freedesktop.oom1.5.md): The D-Bus interface of systemd-oomd
+- [org.freedesktop.portable1(5)](../../docs/systemd-man/org.freedesktop.portable1.5.md): The D-Bus interface of systemd-portabled
+- [org.freedesktop.resolve1(5)](../../docs/systemd-man/org.freedesktop.resolve1.5.md): The D-Bus interface of systemd-resolved
+- [org.freedesktop.systemd1(5)](../../docs/systemd-man/org.freedesktop.systemd1.5.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Introduction](../../docs/systemd-man/org.freedesktop.systemd1.5/introduction.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): The Manager Object](../../docs/systemd-man/org.freedesktop.systemd1.5/the-manager-object.md): The D-Bus interface of systemd
+    - [org.freedesktop.systemd1(5): The Manager Object: Methods](../../docs/systemd-man/org.freedesktop.systemd1.5/the-manager-object/methods.md): The D-Bus interface of systemd
+    - [org.freedesktop.systemd1(5): The Manager Object: Signals](../../docs/systemd-man/org.freedesktop.systemd1.5/the-manager-object/signals.md): The D-Bus interface of systemd
+    - [org.freedesktop.systemd1(5): The Manager Object: Properties](../../docs/systemd-man/org.freedesktop.systemd1.5/the-manager-object/properties.md): The D-Bus interface of systemd
+    - [org.freedesktop.systemd1(5): The Manager Object: Security](../../docs/systemd-man/org.freedesktop.systemd1.5/the-manager-object/security.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Service Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/service-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Socket Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/socket-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Target Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/target-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Device Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/device-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Mount Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/mount-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Automount Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/automount-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Timer Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/timer-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Swap Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/swap-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Path Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/path-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Slice Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/slice-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Scope Unit Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/scope-unit-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Job Objects](../../docs/systemd-man/org.freedesktop.systemd1.5/job-objects.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Examples](../../docs/systemd-man/org.freedesktop.systemd1.5/examples.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): Versioning](../../docs/systemd-man/org.freedesktop.systemd1.5/versioning.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): History](../../docs/systemd-man/org.freedesktop.systemd1.5/history.md): The D-Bus interface of systemd
+  - [org.freedesktop.systemd1(5): See Also](../../docs/systemd-man/org.freedesktop.systemd1.5/see-also.md): The D-Bus interface of systemd
+- [org.freedesktop.sysupdate1(5)](../../docs/systemd-man/org.freedesktop.sysupdate1.5.md): The D-Bus interface of systemd-sysupdated
+- [org.freedesktop.timedate1(5)](../../docs/systemd-man/org.freedesktop.timedate1.5.md): The D-Bus interface of systemd-timedated
+- [org.freedesktop.timesync1(5)](../../docs/systemd-man/org.freedesktop.timesync1.5.md): The D-Bus interface of systemd-timesyncd
+- [os-release(5)](../../docs/systemd-man/os-release.5.md): Operating system identification
+- [pam_systemd(8)](../../docs/systemd-man/pam_systemd.8.md): Register user sessions in the systemd login manager
+- [pam_systemd_home(8)](../../docs/systemd-man/pam_systemd_home.8.md): Authenticate users and mount home directories via systemd-homed.service
+- [pam_systemd_loadkey(8)](../../docs/systemd-man/pam_systemd_loadkey.8.md): Read password from kernel keyring and set it as PAM authtok
+- [portablectl(1)](../../docs/systemd-man/portablectl.1.md): Attach, detach or inspect portable service images
+- [poweroff(8)](../../docs/systemd-man/poweroff.8.md): Power off, reboot, or halt the machine
+- [pstore.conf(5)](../../docs/systemd-man/pstore.conf.5.md): PStore configuration file
+- [repart.d(5)](../../docs/systemd-man/repart.d.5.md): Partition Definition Files for Automatic Boot-Time Repartitioning
+- [resolvectl(1)](../../docs/systemd-man/resolvectl.1.md): Resolve domain names, IPV4 and IPv6 addresses, DNS resource records, and services; introspect and reconfigure the DNS resolver
+- [resolved.conf(5)](../../docs/systemd-man/resolved.conf.5.md): Network Name Resolution configuration files
+- [run0(1)](../../docs/systemd-man/run0.1.md): Elevate privileges
+- [sd-bus(3)](../../docs/systemd-man/sd-bus.3.md): A lightweight D-Bus IPC client library
+- [sd-bus-errors(3)](../../docs/systemd-man/sd-bus-errors.3.md): Standard D-Bus error names
+- [sd-daemon(3)](../../docs/systemd-man/sd-daemon.3.md): APIs for new-style daemons
+- [sd-device(3)](../../docs/systemd-man/sd-device.3.md): API for enumerating and introspecting local devices
+- [sd-dlopen(3)](../../docs/systemd-man/sd-dlopen.3.md): ELF dlopen metadata annotation macros
+- [sd-event(3)](../../docs/systemd-man/sd-event.3.md): A generic event loop implementation
+- [sd-hwdb(3)](../../docs/systemd-man/sd-hwdb.3.md): Read-only access to the hardware description database
+- [sd-id128(3)](../../docs/systemd-man/sd-id128.3.md): APIs for processing 128-bit IDs
+- [sd-journal(3)](../../docs/systemd-man/sd-journal.3.md): APIs for submitting and querying log entries to and from the journal
+- [sd-json(3)](../../docs/systemd-man/sd-json.3.md): APIs for Dealing with JSON Objects
+- [sd-login(3)](../../docs/systemd-man/sd-login.3.md): APIs for tracking logins
+- [sd-path(3)](../../docs/systemd-man/sd-path.3.md): APIs to query file system paths
+- [sd-varlink(3)](../../docs/systemd-man/sd-varlink.3.md): APIs for Varlink IPC
+- [sd_booted(3)](../../docs/systemd-man/sd_booted.3.md): Test whether the system is running the systemd init system
+- [sd_bus_add_match(3)](../../docs/systemd-man/sd_bus_add_match.3.md): Add a match rule for incoming message dispatching
+- [sd_bus_add_node_enumerator(3)](../../docs/systemd-man/sd_bus_add_node_enumerator.3.md): Add a node enumerator for a D-Bus object path prefix
+- [sd_bus_add_object(3)](../../docs/systemd-man/sd_bus_add_object.3.md): Declare properties and methods for a D-Bus path
+- [sd_bus_add_object_manager(3)](../../docs/systemd-man/sd_bus_add_object_manager.3.md): Add a D-Bus object manager for a D-Bus object sub-tree
+- [sd_bus_attach_event(3)](../../docs/systemd-man/sd_bus_attach_event.3.md): Attach a bus connection object to an event loop
+- [sd_bus_call(3)](../../docs/systemd-man/sd_bus_call.3.md): Invoke a D-Bus method call
+- [sd_bus_call_method(3)](../../docs/systemd-man/sd_bus_call_method.3.md): Initialize a bus message object and invoke the corresponding D-Bus method call
+- [sd_bus_can_send(3)](../../docs/systemd-man/sd_bus_can_send.3.md): Check which types can be sent over a bus object
+- [sd_bus_close(3)](../../docs/systemd-man/sd_bus_close.3.md): Close and flush a bus connection
+- [sd_bus_creds_get_pid(3)](../../docs/systemd-man/sd_bus_creds_get_pid.3.md): Retrieve fields from a credentials object
+- [sd_bus_creds_new_from_pid(3)](../../docs/systemd-man/sd_bus_creds_new_from_pid.3.md): Retrieve credentials object for the specified PID
+- [sd_bus_default(3)](../../docs/systemd-man/sd_bus_default.3.md): Acquire a connection to a system or user bus
+- [sd_bus_emit_signal(3)](../../docs/systemd-man/sd_bus_emit_signal.3.md): Convenience functions for emitting (standard) D-Bus signals
+- [sd_bus_enqueue_for_read(3)](../../docs/systemd-man/sd_bus_enqueue_for_read.3.md): Re-enqueue a bus message on a bus connection, for reading
+- [sd_bus_error(3)](../../docs/systemd-man/sd_bus_error.3.md): sd-bus error handling
+- [sd_bus_error_add_map(3)](../../docs/systemd-man/sd_bus_error_add_map.3.md): Additional sd-dbus error mappings
+- [sd_bus_get_current_handler(3)](../../docs/systemd-man/sd_bus_get_current_handler.3.md): Query information of the callback a bus object is currently running
+- [sd_bus_get_fd(3)](../../docs/systemd-man/sd_bus_get_fd.3.md): Get the file descriptor, I/O events and timeout to wait for from a message bus object
+- [sd_bus_get_n_queued_read(3)](../../docs/systemd-man/sd_bus_get_n_queued_read.3.md): Get the number of pending bus messages in the read and write queues of a bus connection object
+- [sd_bus_get_name_creds(3)](../../docs/systemd-man/sd_bus_get_name_creds.3.md): Query bus client credentials
+- [sd_bus_get_name_machine_id(3)](../../docs/systemd-man/sd_bus_get_name_machine_id.3.md): Retrieve a bus client's machine identity
+- [sd_bus_interface_name_is_valid(3)](../../docs/systemd-man/sd_bus_interface_name_is_valid.3.md): Check if a string is a valid bus name or object path
+- [sd_bus_is_open(3)](../../docs/systemd-man/sd_bus_is_open.3.md): Check whether the bus connection is open or ready
+- [sd_bus_list_names(3)](../../docs/systemd-man/sd_bus_list_names.3.md): Retrieve information about registered names on a bus
+- [sd_bus_message_append(3)](../../docs/systemd-man/sd_bus_message_append.3.md): Attach fields to a D-Bus message based on a type string
+- [sd_bus_message_append_array(3)](../../docs/systemd-man/sd_bus_message_append_array.3.md): Append an array of fields to a D-Bus message
+- [sd_bus_message_append_basic(3)](../../docs/systemd-man/sd_bus_message_append_basic.3.md): Attach a single field to a message
+- [sd_bus_message_append_string_memfd(3)](../../docs/systemd-man/sd_bus_message_append_string_memfd.3.md): Attach a string to a message
+- [sd_bus_message_append_strv(3)](../../docs/systemd-man/sd_bus_message_append_strv.3.md): Attach an array of strings to a message
+- [sd_bus_message_at_end(3)](../../docs/systemd-man/sd_bus_message_at_end.3.md): Check if a message has been fully read
+- [sd_bus_message_copy(3)](../../docs/systemd-man/sd_bus_message_copy.3.md): Copy the contents of one message to another
+- [sd_bus_message_dump(3)](../../docs/systemd-man/sd_bus_message_dump.3.md): Produce a string representation of a message for debugging purposes
+- [sd_bus_message_get_cookie(3)](../../docs/systemd-man/sd_bus_message_get_cookie.3.md): Return the transaction cookie of a message
+- [sd_bus_message_get_monotonic_usec(3)](../../docs/systemd-man/sd_bus_message_get_monotonic_usec.3.md): Retrieve the sender timestamps and sequence number of a message
+- [sd_bus_message_get_signature(3)](../../docs/systemd-man/sd_bus_message_get_signature.3.md): Query bus message signature
+- [sd_bus_message_get_type(3)](../../docs/systemd-man/sd_bus_message_get_type.3.md): Query bus message addressing/credentials metadata
+- [sd_bus_message_new(3)](../../docs/systemd-man/sd_bus_message_new.3.md): Create a new bus message object and create or destroy references to it
+- [sd_bus_message_new_method_call(3)](../../docs/systemd-man/sd_bus_message_new_method_call.3.md): Create a method call message
+- [sd_bus_message_new_method_error(3)](../../docs/systemd-man/sd_bus_message_new_method_error.3.md): Create an error reply for a method call
+- [sd_bus_message_new_signal(3)](../../docs/systemd-man/sd_bus_message_new_signal.3.md): Create a signal message
+- [sd_bus_message_open_container(3)](../../docs/systemd-man/sd_bus_message_open_container.3.md): Create and move between containers in D-Bus messages
+- [sd_bus_message_read(3)](../../docs/systemd-man/sd_bus_message_read.3.md): Read a sequence of values from a message
+- [sd_bus_message_read_array(3)](../../docs/systemd-man/sd_bus_message_read_array.3.md): Access an array of elements in a message
+- [sd_bus_message_read_basic(3)](../../docs/systemd-man/sd_bus_message_read_basic.3.md): Read a basic type from a message
+- [sd_bus_message_read_strv(3)](../../docs/systemd-man/sd_bus_message_read_strv.3.md): Access an array of strings in a message
+- [sd_bus_message_rewind(3)](../../docs/systemd-man/sd_bus_message_rewind.3.md): Return to beginning of message or current container
+- [sd_bus_message_seal(3)](../../docs/systemd-man/sd_bus_message_seal.3.md): Prepare a D-Bus message for transmission
+- [sd_bus_message_sensitive(3)](../../docs/systemd-man/sd_bus_message_sensitive.3.md): Mark a message object as containing sensitive data
+- [sd_bus_message_set_destination(3)](../../docs/systemd-man/sd_bus_message_set_destination.3.md): Set and query bus message addressing information
+- [sd_bus_message_set_expect_reply(3)](../../docs/systemd-man/sd_bus_message_set_expect_reply.3.md): Set and query bus message metadata
+- [sd_bus_message_skip(3)](../../docs/systemd-man/sd_bus_message_skip.3.md): Skip elements in a bus message
+- [sd_bus_message_verify_type(3)](../../docs/systemd-man/sd_bus_message_verify_type.3.md): Check if the message has specified type at the current location
+- [sd_bus_negotiate_fds(3)](../../docs/systemd-man/sd_bus_negotiate_fds.3.md): Control feature negotiation on bus connections
+- [sd_bus_new(3)](../../docs/systemd-man/sd_bus_new.3.md): Create a new bus object and create or destroy references to it
+- [sd_bus_path_encode(3)](../../docs/systemd-man/sd_bus_path_encode.3.md): Convert an external identifier into an object path and back
+- [sd_bus_pending_method_calls(3)](../../docs/systemd-man/sd_bus_pending_method_calls.3.md): Return the number of currently pending, outgoing method calls
+- [sd_bus_process(3)](../../docs/systemd-man/sd_bus_process.3.md): Drive the connection
+- [sd_bus_query_sender_creds(3)](../../docs/systemd-man/sd_bus_query_sender_creds.3.md): Query bus message sender credentials/privileges
+- [sd_bus_reply_method_error(3)](../../docs/systemd-man/sd_bus_reply_method_error.3.md): Reply with an error to a D-Bus method call
+- [sd_bus_reply_method_return(3)](../../docs/systemd-man/sd_bus_reply_method_return.3.md): Reply to a D-Bus method call
+- [sd_bus_request_name(3)](../../docs/systemd-man/sd_bus_request_name.3.md): Request or release a well-known service name on a bus
+- [sd_bus_send(3)](../../docs/systemd-man/sd_bus_send.3.md): Queue a D-Bus message for transfer
+- [sd_bus_set_address(3)](../../docs/systemd-man/sd_bus_set_address.3.md): Set or query the address of the bus connection
+- [sd_bus_set_close_on_exit(3)](../../docs/systemd-man/sd_bus_set_close_on_exit.3.md): Control whether to close the bus connection during the event loop exit phase
+- [sd_bus_set_connected_signal(3)](../../docs/systemd-man/sd_bus_set_connected_signal.3.md): Control emission of local connection establishment signal on bus connections
+- [sd_bus_set_description(3)](../../docs/systemd-man/sd_bus_set_description.3.md): Set or query properties of a bus object
+- [sd_bus_set_exit_on_disconnect(3)](../../docs/systemd-man/sd_bus_set_exit_on_disconnect.3.md): Control the exit behavior when the bus object disconnects
+- [sd_bus_set_fd(3)](../../docs/systemd-man/sd_bus_set_fd.3.md): Set the file descriptors to use for bus communication
+- [sd_bus_set_method_call_timeout(3)](../../docs/systemd-man/sd_bus_set_method_call_timeout.3.md): Set or query the default D-Bus method call timeout of a bus object
+- [sd_bus_set_property(3)](../../docs/systemd-man/sd_bus_set_property.3.md): Set or query D-Bus service properties
+- [sd_bus_set_sender(3)](../../docs/systemd-man/sd_bus_set_sender.3.md): Configure default sender for outgoing messages
+- [sd_bus_set_server(3)](../../docs/systemd-man/sd_bus_set_server.3.md): Configure connection mode for a bus object
+- [sd_bus_set_watch_bind(3)](../../docs/systemd-man/sd_bus_set_watch_bind.3.md): Control socket binding watching on bus connections
+- [sd_bus_slot_get_bus(3)](../../docs/systemd-man/sd_bus_slot_get_bus.3.md): Query information attached to a bus slot object
+- [sd_bus_slot_ref(3)](../../docs/systemd-man/sd_bus_slot_ref.3.md): Create and destroy references to a bus slot object
+- [sd_bus_slot_set_description(3)](../../docs/systemd-man/sd_bus_slot_set_description.3.md): Set or query the description of bus slot objects
+- [sd_bus_slot_set_destroy_callback(3)](../../docs/systemd-man/sd_bus_slot_set_destroy_callback.3.md): Define the callback function for resource cleanup
+- [sd_bus_slot_set_floating(3)](../../docs/systemd-man/sd_bus_slot_set_floating.3.md): Control whether a bus slot object is "floating"
+- [sd_bus_slot_set_userdata(3)](../../docs/systemd-man/sd_bus_slot_set_userdata.3.md): Set and query the value in the "userdata" field
+- [sd_bus_start(3)](../../docs/systemd-man/sd_bus_start.3.md): Initiate a bus connection to the D-bus broker daemon
+- [sd_bus_track_add_name(3)](../../docs/systemd-man/sd_bus_track_add_name.3.md): Add, remove and retrieve bus peers tracked in a bus peer tracking object
+- [sd_bus_track_new(3)](../../docs/systemd-man/sd_bus_track_new.3.md): Track bus peers
+- [sd_bus_wait(3)](../../docs/systemd-man/sd_bus_wait.3.md): Wait for I/O on a bus connection
+- [sd_device_enumerator_add_match_parent(3)](../../docs/systemd-man/sd_device_enumerator_add_match_parent.3.md): Add a filter to the device enumerator
+- [sd_device_enumerator_get_device_first(3)](../../docs/systemd-man/sd_device_enumerator_get_device_first.3.md): Enumerates devices and get the first or next device.
+- [sd_device_enumerator_new(3)](../../docs/systemd-man/sd_device_enumerator_new.3.md): Create, reference, and release a device enumerator object
+- [sd_device_get_syspath(3)](../../docs/systemd-man/sd_device_get_syspath.3.md): Returns various fields of device objects
+- [sd_device_ref(3)](../../docs/systemd-man/sd_device_ref.3.md): Create or destroy references to a device object
+- [SD_ELF_NOTE_DLOPEN(3)](../../docs/systemd-man/SD_ELF_NOTE_DLOPEN.3.md): Embed ELF .note.dlopen metadata for shared library dependencies
+- [sd_event_add_child(3)](../../docs/systemd-man/sd_event_add_child.3.md): Add a child process state change event source to an event loop
+- [sd_event_add_defer(3)](../../docs/systemd-man/sd_event_add_defer.3.md): Add static event sources to an event loop
+- [sd_event_add_inotify(3)](../../docs/systemd-man/sd_event_add_inotify.3.md): Add an "inotify" file system inode event source to an event loop
+- [sd_event_add_io(3)](../../docs/systemd-man/sd_event_add_io.3.md): Add an I/O event source to an event loop
+- [sd_event_add_memory_pressure(3)](../../docs/systemd-man/sd_event_add_memory_pressure.3.md): Add and configure an event source for memory, CPU, or IO pressure notifications
+- [sd_event_add_signal(3)](../../docs/systemd-man/sd_event_add_signal.3.md): Add a UNIX process signal event source to an event loop
+- [sd_event_add_time(3)](../../docs/systemd-man/sd_event_add_time.3.md): Add a timer event source to an event loop
+- [sd_event_exit(3)](../../docs/systemd-man/sd_event_exit.3.md): Ask the event loop to exit
+- [sd_event_get_fd(3)](../../docs/systemd-man/sd_event_get_fd.3.md): Obtain a file descriptor to poll for event loop events
+- [sd_event_new(3)](../../docs/systemd-man/sd_event_new.3.md): Acquire and release an event loop object
+- [sd_event_now(3)](../../docs/systemd-man/sd_event_now.3.md): Retrieve current event loop iteration timestamp
+- [sd_event_run(3)](../../docs/systemd-man/sd_event_run.3.md): Run an event loop
+- [sd_event_set_exit_on_idle(3)](../../docs/systemd-man/sd_event_set_exit_on_idle.3.md): Enable event loop exit-on-idle support
+- [sd_event_set_signal_exit(3)](../../docs/systemd-man/sd_event_set_signal_exit.3.md): Automatically leave event loop on SIGINT and SIGTERM
+- [sd_event_set_watchdog(3)](../../docs/systemd-man/sd_event_set_watchdog.3.md): Enable event loop watchdog support
+- [sd_event_source_get_event(3)](../../docs/systemd-man/sd_event_source_get_event.3.md): Retrieve the event loop of an event source
+- [sd_event_source_get_pending(3)](../../docs/systemd-man/sd_event_source_get_pending.3.md): Determine pending state of event sources
+- [sd_event_source_set_description(3)](../../docs/systemd-man/sd_event_source_set_description.3.md): Set or retrieve descriptive names of event sources
+- [sd_event_source_set_destroy_callback(3)](../../docs/systemd-man/sd_event_source_set_destroy_callback.3.md): Define the callback function for resource cleanup
+- [sd_event_source_set_enabled(3)](../../docs/systemd-man/sd_event_source_set_enabled.3.md): Enable or disable event sources
+- [sd_event_source_set_exit_on_failure(3)](../../docs/systemd-man/sd_event_source_set_exit_on_failure.3.md): Set or retrieve the exit-on-failure feature of event sources
+- [sd_event_source_set_floating(3)](../../docs/systemd-man/sd_event_source_set_floating.3.md): Set or retrieve 'floating' state of event sources
+- [sd_event_source_set_prepare(3)](../../docs/systemd-man/sd_event_source_set_prepare.3.md): Set a preparation callback for event sources
+- [sd_event_source_set_priority(3)](../../docs/systemd-man/sd_event_source_set_priority.3.md): Set or retrieve the priority of event sources
+- [sd_event_source_set_ratelimit(3)](../../docs/systemd-man/sd_event_source_set_ratelimit.3.md): Configure rate limiting on event sources
+- [sd_event_source_set_userdata(3)](../../docs/systemd-man/sd_event_source_set_userdata.3.md): Set or retrieve user data pointer of event sources
+- [sd_event_source_unref(3)](../../docs/systemd-man/sd_event_source_unref.3.md): Increase or decrease event source reference counters
+- [sd_event_wait(3)](../../docs/systemd-man/sd_event_wait.3.md): Low-level event loop operations
+- [sd_get_seats(3)](../../docs/systemd-man/sd_get_seats.3.md): Determine available seats, sessions, logged in users and virtual machines/containers
+- [sd_hwdb_get(3)](../../docs/systemd-man/sd_hwdb_get.3.md): Seek to a location in hwdb or access entries
+- [sd_hwdb_new(3)](../../docs/systemd-man/sd_hwdb_new.3.md): Create a new hwdb object and create or destroy references to it
+- [sd_id128_get_machine(3)](../../docs/systemd-man/sd_id128_get_machine.3.md): Retrieve 128-bit IDs
+- [sd_id128_randomize(3)](../../docs/systemd-man/sd_id128_randomize.3.md): Generate 128-bit IDs
+- [sd_id128_to_string(3)](../../docs/systemd-man/sd_id128_to_string.3.md): Format or parse 128-bit IDs as strings
+- [sd_is_fifo(3)](../../docs/systemd-man/sd_is_fifo.3.md): Check the type of a file descriptor
+- [sd_journal_add_match(3)](../../docs/systemd-man/sd_journal_add_match.3.md): Add or remove entry matches
+- [sd_journal_enumerate_fields(3)](../../docs/systemd-man/sd_journal_enumerate_fields.3.md): Read used field names from the journal
+- [sd_journal_get_catalog(3)](../../docs/systemd-man/sd_journal_get_catalog.3.md): Retrieve message catalog entry
+- [sd_journal_get_cursor(3)](../../docs/systemd-man/sd_journal_get_cursor.3.md): Get cursor string for or test cursor string against the current journal entry
+- [sd_journal_get_cutoff_realtime_usec(3)](../../docs/systemd-man/sd_journal_get_cutoff_realtime_usec.3.md): Read cut-off timestamps from the current journal entry
+- [sd_journal_get_data(3)](../../docs/systemd-man/sd_journal_get_data.3.md): Read data fields from the current journal entry
+- [sd_journal_get_fd(3)](../../docs/systemd-man/sd_journal_get_fd.3.md): Journal change notification interface
+- [sd_journal_get_realtime_usec(3)](../../docs/systemd-man/sd_journal_get_realtime_usec.3.md): Read timestamps from the current journal entry
+- [sd_journal_get_seqnum(3)](../../docs/systemd-man/sd_journal_get_seqnum.3.md): Read sequence number from the current journal entry
+- [sd_journal_get_usage(3)](../../docs/systemd-man/sd_journal_get_usage.3.md): Journal disk usage
+- [sd_journal_has_runtime_files(3)](../../docs/systemd-man/sd_journal_has_runtime_files.3.md): Query availability of runtime or persistent journal files
+- [sd_journal_next(3)](../../docs/systemd-man/sd_journal_next.3.md): Advance or set back the read pointer in the journal
+- [sd_journal_open(3)](../../docs/systemd-man/sd_journal_open.3.md): Open the system journal for reading
+- [sd_journal_print(3)](../../docs/systemd-man/sd_journal_print.3.md): Submit log entries to the journal
+- [sd_journal_query_unique(3)](../../docs/systemd-man/sd_journal_query_unique.3.md): Read unique data fields from the journal
+- [sd_journal_seek_head(3)](../../docs/systemd-man/sd_journal_seek_head.3.md): Seek to a position in the journal
+- [sd_journal_stream_fd(3)](../../docs/systemd-man/sd_journal_stream_fd.3.md): Create log stream file descriptor to the journal
+- [sd_json_dispatch_string(3)](../../docs/systemd-man/sd_json_dispatch_string.3.md): Decode JSON variant values and write them to the specified memory
+- [sd_json_parse(3)](../../docs/systemd-man/sd_json_parse.3.md): Parse JSON strings and files into JSON variant objects
+- [sd_listen_fds(3)](../../docs/systemd-man/sd_listen_fds.3.md): Check for file descriptors passed by the system manager
+- [sd_login_monitor_new(3)](../../docs/systemd-man/sd_login_monitor_new.3.md): Monitor login sessions, seats, users and virtual machines/containers
+- [sd_machine_get_class(3)](../../docs/systemd-man/sd_machine_get_class.3.md): Determine the class and network interface indices of a locally running virtual machine or container
+- [sd_notify(3)](../../docs/systemd-man/sd_notify.3.md): Notify service manager about start-up completion and other service status changes
+- [sd_path_lookup(3)](../../docs/systemd-man/sd_path_lookup.3.md): Query well-known file system paths
+- [sd_pid_get_owner_uid(3)](../../docs/systemd-man/sd_pid_get_owner_uid.3.md): Determine the owner uid of the user unit or session, or the session, user unit, system unit, container/VM or slice that a specific PID or socket peer belongs to
+- [sd_pidfd_get_inode_id(3)](../../docs/systemd-man/sd_pidfd_get_inode_id.3.md): Acquire the 64-bit inode ID of a PID file descriptor (PIDFD)
+- [sd_seat_get_active(3)](../../docs/systemd-man/sd_seat_get_active.3.md): Determine state of a specific seat
+- [sd_session_is_active(3)](../../docs/systemd-man/sd_session_is_active.3.md): Determine state of a specific session
+- [sd_uid_get_state(3)](../../docs/systemd-man/sd_uid_get_state.3.md): Determine login state of a specific Unix user ID
+- [sd_varlink_call_and_upgrade(3)](../../docs/systemd-man/sd_varlink_call_and_upgrade.3.md): Invoke a Varlink method and take over the connection for a raw protocol
+- [sd_varlink_connect_address(3)](../../docs/systemd-man/sd_varlink_connect_address.3.md): Create a Varlink connection object and connect it to a service
+- [sd_varlink_is_connected(3)](../../docs/systemd-man/sd_varlink_is_connected.3.md): Query if a Varlink connection object is currently connected or idle
+- [sd_varlink_push_fd(3)](../../docs/systemd-man/sd_varlink_push_fd.3.md): Submit a file descriptor to send along with the next outgoing Varlink message
+- [sd_varlink_reply_and_upgrade(3)](../../docs/systemd-man/sd_varlink_reply_and_upgrade.3.md): Reply to a Varlink method call and take over the connection for a raw protocol
+- [sd_varlink_send(3)](../../docs/systemd-man/sd_varlink_send.3.md): Enqueues a Varlink method call, not expecting a reply
+- [sd_varlink_server_listen_address(3)](../../docs/systemd-man/sd_varlink_server_listen_address.3.md): Bind a Varlink server object to listening sockets
+- [sd_varlink_server_new(3)](../../docs/systemd-man/sd_varlink_server_new.3.md): Allocate Varlink server object
+- [sd_varlink_set_description(3)](../../docs/systemd-man/sd_varlink_set_description.3.md): Set or query description of a Varlink connection object
+- [sd_varlink_set_relative_timeout(3)](../../docs/systemd-man/sd_varlink_set_relative_timeout.3.md): Set method call time-out
+- [sd_watchdog_enabled(3)](../../docs/systemd-man/sd_watchdog_enabled.3.md): Check whether the service manager expects watchdog keep-alive notifications from a service
+- [shutdown(8)](../../docs/systemd-man/shutdown.8.md): Halt, power off or reboot the machine
+- [smbios-type-11(7)](../../docs/systemd-man/smbios-type-11.7.md): SMBIOS Type 11 strings
+- [storagectl(1)](../../docs/systemd-man/storagectl.1.md): Enumerate and mount storage volumes provided by storage providers
+- [sysctl.d(5)](../../docs/systemd-man/sysctl.d.5.md): Configure kernel parameters at boot
+- [sysext.conf(5)](../../docs/systemd-man/sysext.conf.5.md): Configuration files for systemd-sysext
+- [systemctl(1)](../../docs/systemd-man/systemctl.1.md): Control the systemd system and service manager
+  - [systemctl(1): Description](../../docs/systemd-man/systemctl.1/description.md): Control the systemd system and service manager
+  - [systemctl(1): Commands](../../docs/systemd-man/systemctl.1/commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Unit Commands (Introspection and Modification)](../../docs/systemd-man/systemctl.1/commands/unit-commands-introspection-and-modification.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Unit File Commands](../../docs/systemd-man/systemctl.1/commands/unit-file-commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Machine Commands](../../docs/systemd-man/systemctl.1/commands/machine-commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Job Commands](../../docs/systemd-man/systemctl.1/commands/job-commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Environment Commands](../../docs/systemd-man/systemctl.1/commands/environment-commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Manager State Commands](../../docs/systemd-man/systemctl.1/commands/manager-state-commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: System Commands](../../docs/systemd-man/systemctl.1/commands/system-commands.md): Control the systemd system and service manager
+    - [systemctl(1): Commands: Parameter Syntax](../../docs/systemd-man/systemctl.1/commands/parameter-syntax.md): Control the systemd system and service manager
+  - [systemctl(1): Options](../../docs/systemd-man/systemctl.1/options.md): Control the systemd system and service manager
+  - [systemctl(1): Exit status](../../docs/systemd-man/systemctl.1/exit-status.md): Control the systemd system and service manager
+  - [systemctl(1): Environment](../../docs/systemd-man/systemctl.1/environment.md): Control the systemd system and service manager
+  - [systemctl(1): See Also](../../docs/systemd-man/systemctl.1/see-also.md): Control the systemd system and service manager
+- [systemd(1)](../../docs/systemd-man/systemd.1.md): systemd system and service manager
+- [systemd.automount(5)](../../docs/systemd-man/systemd.automount.5.md): Automount unit configuration
+- [systemd.device(5)](../../docs/systemd-man/systemd.device.5.md): Device unit configuration
+- [systemd.dns-delegate(5)](../../docs/systemd-man/systemd.dns-delegate.5.md): DNS Server Delegation Configuration
+- [systemd.dnssd(5)](../../docs/systemd-man/systemd.dnssd.5.md): DNS-SD configuration
+- [systemd.environment-generator(7)](../../docs/systemd-man/systemd.environment-generator.7.md): systemd environment file generators
+- [systemd.exec(5)](../../docs/systemd-man/systemd.exec.5.md): Execution environment configuration
+  - [systemd.exec(5): Description](../../docs/systemd-man/systemd.exec.5/description.md): Execution environment configuration
+  - [systemd.exec(5): Implicit Dependencies](../../docs/systemd-man/systemd.exec.5/implicit-dependencies.md): Execution environment configuration
+  - [systemd.exec(5): Paths](../../docs/systemd-man/systemd.exec.5/paths.md): Execution environment configuration
+  - [systemd.exec(5): User/Group Identity](../../docs/systemd-man/systemd.exec.5/usergroup-identity.md): Execution environment configuration
+  - [systemd.exec(5): Capabilities](../../docs/systemd-man/systemd.exec.5/capabilities.md): Execution environment configuration
+  - [systemd.exec(5): Security](../../docs/systemd-man/systemd.exec.5/security.md): Execution environment configuration
+  - [systemd.exec(5): Mandatory Access Control](../../docs/systemd-man/systemd.exec.5/mandatory-access-control.md): Execution environment configuration
+  - [systemd.exec(5): Process Properties](../../docs/systemd-man/systemd.exec.5/process-properties.md): Execution environment configuration
+  - [systemd.exec(5): Scheduling](../../docs/systemd-man/systemd.exec.5/scheduling.md): Execution environment configuration
+  - [systemd.exec(5): Sandboxing](../../docs/systemd-man/systemd.exec.5/sandboxing.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectSystem=](../../docs/systemd-man/systemd.exec.5/sandboxing/protectsystem.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectHome=](../../docs/systemd-man/systemd.exec.5/sandboxing/protecthome.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RuntimeDirectory=, StateDirectory=, CacheDirectory=, LogsDirectory=, ConfigurationDirectory=](../../docs/systemd-man/systemd.exec.5/sandboxing/runtimedirectory-statedirectory-cachedirectory-logsdirectory-configurationdirectory.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RuntimeDirectoryMode=, StateDirectoryMode=, CacheDirectoryMode=, LogsDirectoryMode=, ConfigurationDirectoryMode=](../../docs/systemd-man/systemd.exec.5/sandboxing/runtimedirectorymode-statedirectorymode-cachedirectorymode-logsdirectorymode-configurationdirectorymode.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: StateDirectoryQuota=, CacheDirectoryQuota=, LogsDirectoryQuota=](../../docs/systemd-man/systemd.exec.5/sandboxing/statedirectoryquota-cachedirectoryquota-logsdirectoryquota.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: StateDirectoryAccounting=, CacheDirectoryAccounting=, LogsDirectoryAccounting=](../../docs/systemd-man/systemd.exec.5/sandboxing/statedirectoryaccounting-cachedirectoryaccounting-logsdirectoryaccounting.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RuntimeDirectoryPreserve=](../../docs/systemd-man/systemd.exec.5/sandboxing/runtimedirectorypreserve.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: TimeoutCleanSec=](../../docs/systemd-man/systemd.exec.5/sandboxing/timeoutcleansec.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ReadWritePaths=, ReadOnlyPaths=, InaccessiblePaths=, ExecPaths=, NoExecPaths=](../../docs/systemd-man/systemd.exec.5/sandboxing/readwritepaths-readonlypaths-inaccessiblepaths-execpaths-noexecpaths.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: TemporaryFileSystem=](../../docs/systemd-man/systemd.exec.5/sandboxing/temporaryfilesystem.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateTmp=](../../docs/systemd-man/systemd.exec.5/sandboxing/privatetmp.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateDevices=](../../docs/systemd-man/systemd.exec.5/sandboxing/privatedevices.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateNetwork=](../../docs/systemd-man/systemd.exec.5/sandboxing/privatenetwork.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: UserNamespacePath=](../../docs/systemd-man/systemd.exec.5/sandboxing/usernamespacepath.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: NetworkNamespacePath=](../../docs/systemd-man/systemd.exec.5/sandboxing/networknamespacepath.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateIPC=](../../docs/systemd-man/systemd.exec.5/sandboxing/privateipc.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: IPCNamespacePath=](../../docs/systemd-man/systemd.exec.5/sandboxing/ipcnamespacepath.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: MemoryKSM=](../../docs/systemd-man/systemd.exec.5/sandboxing/memoryksm.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: MemoryTHP=](../../docs/systemd-man/systemd.exec.5/sandboxing/memorythp.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivatePIDs=](../../docs/systemd-man/systemd.exec.5/sandboxing/privatepids.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateUsers=](../../docs/systemd-man/systemd.exec.5/sandboxing/privateusers.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectHostname=](../../docs/systemd-man/systemd.exec.5/sandboxing/protecthostname.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectClock=](../../docs/systemd-man/systemd.exec.5/sandboxing/protectclock.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectKernelTunables=](../../docs/systemd-man/systemd.exec.5/sandboxing/protectkerneltunables.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectKernelModules=](../../docs/systemd-man/systemd.exec.5/sandboxing/protectkernelmodules.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectKernelLogs=](../../docs/systemd-man/systemd.exec.5/sandboxing/protectkernellogs.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: ProtectControlGroups=](../../docs/systemd-man/systemd.exec.5/sandboxing/protectcontrolgroups.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RestrictAddressFamilies=](../../docs/systemd-man/systemd.exec.5/sandboxing/restrictaddressfamilies.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RestrictFileSystems=](../../docs/systemd-man/systemd.exec.5/sandboxing/restrictfilesystems.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RestrictNamespaces=](../../docs/systemd-man/systemd.exec.5/sandboxing/restrictnamespaces.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: DelegateNamespaces=](../../docs/systemd-man/systemd.exec.5/sandboxing/delegatenamespaces.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateBPF=](../../docs/systemd-man/systemd.exec.5/sandboxing/privatebpf.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: BPFDelegateCommands=](../../docs/systemd-man/systemd.exec.5/sandboxing/bpfdelegatecommands.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: BPFDelegateMaps=](../../docs/systemd-man/systemd.exec.5/sandboxing/bpfdelegatemaps.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: BPFDelegatePrograms=](../../docs/systemd-man/systemd.exec.5/sandboxing/bpfdelegateprograms.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: BPFDelegateAttachments=](../../docs/systemd-man/systemd.exec.5/sandboxing/bpfdelegateattachments.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: LockPersonality=](../../docs/systemd-man/systemd.exec.5/sandboxing/lockpersonality.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: MemoryDenyWriteExecute=](../../docs/systemd-man/systemd.exec.5/sandboxing/memorydenywriteexecute.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RestrictRealtime=](../../docs/systemd-man/systemd.exec.5/sandboxing/restrictrealtime.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RestrictSUIDSGID=](../../docs/systemd-man/systemd.exec.5/sandboxing/restrictsuidsgid.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: RemoveIPC=](../../docs/systemd-man/systemd.exec.5/sandboxing/removeipc.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: PrivateMounts=](../../docs/systemd-man/systemd.exec.5/sandboxing/privatemounts.md): Execution environment configuration
+    - [systemd.exec(5): Sandboxing: MountFlags=](../../docs/systemd-man/systemd.exec.5/sandboxing/mountflags.md): Execution environment configuration
+  - [systemd.exec(5): System Call Filtering](../../docs/systemd-man/systemd.exec.5/system-call-filtering.md): Execution environment configuration
+  - [systemd.exec(5): Environment](../../docs/systemd-man/systemd.exec.5/environment.md): Execution environment configuration
+  - [systemd.exec(5): Logging and Standard Input/Output](../../docs/systemd-man/systemd.exec.5/logging-and-standard-inputoutput.md): Execution environment configuration
+  - [systemd.exec(5): Credentials](../../docs/systemd-man/systemd.exec.5/credentials.md): Execution environment configuration
+  - [systemd.exec(5): System V Compatibility](../../docs/systemd-man/systemd.exec.5/system-v-compatibility.md): Execution environment configuration
+  - [systemd.exec(5): Environment Variables in Spawned Processes](../../docs/systemd-man/systemd.exec.5/environment-variables-in-spawned-processes.md): Execution environment configuration
+  - [systemd.exec(5): Process Exit Codes](../../docs/systemd-man/systemd.exec.5/process-exit-codes.md): Execution environment configuration
+  - [systemd.exec(5): Examples](../../docs/systemd-man/systemd.exec.5/examples.md): Execution environment configuration
+  - [systemd.exec(5): See Also](../../docs/systemd-man/systemd.exec.5/see-also.md): Execution environment configuration
+- [systemd.generator(7)](../../docs/systemd-man/systemd.generator.7.md): systemd unit generators
+- [systemd.image-filter(7)](../../docs/systemd-man/systemd.image-filter.7.md): Disk Image Dissection Filter
+- [systemd.image-policy(7)](../../docs/systemd-man/systemd.image-policy.7.md): Disk Image Dissection Policy
+- [systemd.journal-fields(7)](../../docs/systemd-man/systemd.journal-fields.7.md): Special journal fields
+- [systemd.kill(5)](../../docs/systemd-man/systemd.kill.5.md): Process killing procedure configuration
+- [systemd.link(5)](../../docs/systemd-man/systemd.link.5.md): Network device configuration
+- [systemd.mount(5)](../../docs/systemd-man/systemd.mount.5.md): Mount unit configuration
+- [systemd.mstack(7)](../../docs/systemd-man/systemd.mstack.7.md): Mount stacks in self descriptive directories
+- [systemd.net-naming-scheme(7)](../../docs/systemd-man/systemd.net-naming-scheme.7.md): Network device naming schemes
+- [systemd.netdev(5)](../../docs/systemd-man/systemd.netdev.5.md): Virtual Network Device configuration
+  - [systemd.netdev(5): Description](../../docs/systemd-man/systemd.netdev.5/description.md): Virtual Network Device configuration
+  - [systemd.netdev(5): Supported netdev kinds](../../docs/systemd-man/systemd.netdev.5/supported-netdev-kinds.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Match\] Section Options](../../docs/systemd-man/systemd.netdev.5/match-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[NetDev\] Section Options](../../docs/systemd-man/systemd.netdev.5/netdev-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Bridge\] Section Options](../../docs/systemd-man/systemd.netdev.5/bridge-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[VLAN\] Section Options](../../docs/systemd-man/systemd.netdev.5/vlan-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[MACVLAN\] Section Options](../../docs/systemd-man/systemd.netdev.5/macvlan-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[MACVTAP\] Section Options](../../docs/systemd-man/systemd.netdev.5/macvtap-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[IPVLAN\] Section Options](../../docs/systemd-man/systemd.netdev.5/ipvlan-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[IPVTAP\] Section Options](../../docs/systemd-man/systemd.netdev.5/ipvtap-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[VXLAN\] Section Options](../../docs/systemd-man/systemd.netdev.5/vxlan-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[GENEVE\] Section Options](../../docs/systemd-man/systemd.netdev.5/geneve-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[HSR\] Section Options](../../docs/systemd-man/systemd.netdev.5/hsr-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[BareUDP\] Section Options](../../docs/systemd-man/systemd.netdev.5/bareudp-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[L2TP\] Section Options](../../docs/systemd-man/systemd.netdev.5/l2tp-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[L2TPSession\] Section Options](../../docs/systemd-man/systemd.netdev.5/l2tpsession-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[MACsec\] Section Options](../../docs/systemd-man/systemd.netdev.5/macsec-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[MACsecReceiveChannel\] Section Options](../../docs/systemd-man/systemd.netdev.5/macsecreceivechannel-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[MACsecTransmitAssociation\] Section Options](../../docs/systemd-man/systemd.netdev.5/macsectransmitassociation-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[MACsecReceiveAssociation\] Section Options](../../docs/systemd-man/systemd.netdev.5/macsecreceiveassociation-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Tunnel\] Section Options](../../docs/systemd-man/systemd.netdev.5/tunnel-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[FooOverUDP\] Section Options](../../docs/systemd-man/systemd.netdev.5/foooverudp-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Peer\] Section Options](../../docs/systemd-man/systemd.netdev.5/peer-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[VXCAN\] Section Options](../../docs/systemd-man/systemd.netdev.5/vxcan-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Tun\] Section Options](../../docs/systemd-man/systemd.netdev.5/tun-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Tap\] Section Options](../../docs/systemd-man/systemd.netdev.5/tap-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[WireGuard\] Section Options](../../docs/systemd-man/systemd.netdev.5/wireguard-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[WireGuardPeer\] Section Options](../../docs/systemd-man/systemd.netdev.5/wireguardpeer-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Bond\] Section Options](../../docs/systemd-man/systemd.netdev.5/bond-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[Xfrm\] Section Options](../../docs/systemd-man/systemd.netdev.5/xfrm-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[VRF\] Section Options](../../docs/systemd-man/systemd.netdev.5/vrf-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[BatmanAdvanced\] Section Options](../../docs/systemd-man/systemd.netdev.5/batmanadvanced-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[IPoIB\] Section Options](../../docs/systemd-man/systemd.netdev.5/ipoib-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): \[WLAN\] Section Options](../../docs/systemd-man/systemd.netdev.5/wlan-section-options.md): Virtual Network Device configuration
+  - [systemd.netdev(5): Examples](../../docs/systemd-man/systemd.netdev.5/examples.md): Virtual Network Device configuration
+  - [systemd.netdev(5): See Also](../../docs/systemd-man/systemd.netdev.5/see-also.md): Virtual Network Device configuration
+- [systemd.network(5)](../../docs/systemd-man/systemd.network.5.md): Network configuration
+  - [systemd.network(5): Description](../../docs/systemd-man/systemd.network.5/description.md): Network configuration
+  - [systemd.network(5): \[Match\] Section Options](../../docs/systemd-man/systemd.network.5/match-section-options.md): Network configuration
+  - [systemd.network(5): \[Link\] Section Options](../../docs/systemd-man/systemd.network.5/link-section-options.md): Network configuration
+  - [systemd.network(5): \[SR-IOV\] Section Options](../../docs/systemd-man/systemd.network.5/sr-iov-section-options.md): Network configuration
+  - [systemd.network(5): \[Network\] Section Options](../../docs/systemd-man/systemd.network.5/network-section-options.md): Network configuration
+  - [systemd.network(5): \[Address\] Section Options](../../docs/systemd-man/systemd.network.5/address-section-options.md): Network configuration
+  - [systemd.network(5): \[Neighbor\] Section Options](../../docs/systemd-man/systemd.network.5/neighbor-section-options.md): Network configuration
+  - [systemd.network(5): \[IPv6AddressLabel\] Section Options](../../docs/systemd-man/systemd.network.5/ipv6addresslabel-section-options.md): Network configuration
+  - [systemd.network(5): \[RoutingPolicyRule\] Section Options](../../docs/systemd-man/systemd.network.5/routingpolicyrule-section-options.md): Network configuration
+  - [systemd.network(5): \[NextHop\] Section Options](../../docs/systemd-man/systemd.network.5/nexthop-section-options.md): Network configuration
+  - [systemd.network(5): \[Route\] Section Options](../../docs/systemd-man/systemd.network.5/route-section-options.md): Network configuration
+  - [systemd.network(5): \[DHCPv4\] Section Options](../../docs/systemd-man/systemd.network.5/dhcpv4-section-options.md): Network configuration
+  - [systemd.network(5): \[DHCPv6\] Section Options](../../docs/systemd-man/systemd.network.5/dhcpv6-section-options.md): Network configuration
+  - [systemd.network(5): \[DHCPPrefixDelegation\] Section Options](../../docs/systemd-man/systemd.network.5/dhcpprefixdelegation-section-options.md): Network configuration
+  - [systemd.network(5): \[IPv6AcceptRA\] Section Options](../../docs/systemd-man/systemd.network.5/ipv6acceptra-section-options.md): Network configuration
+  - [systemd.network(5): \[DHCPRelay\] Section Options](../../docs/systemd-man/systemd.network.5/dhcprelay-section-options.md): Network configuration
+  - [systemd.network(5): \[DHCPServer\] Section Options](../../docs/systemd-man/systemd.network.5/dhcpserver-section-options.md): Network configuration
+  - [systemd.network(5): \[DHCPServerStaticLease\] Section Options](../../docs/systemd-man/systemd.network.5/dhcpserverstaticlease-section-options.md): Network configuration
+  - [systemd.network(5): \[IPv6SendRA\] Section Options](../../docs/systemd-man/systemd.network.5/ipv6sendra-section-options.md): Network configuration
+  - [systemd.network(5): \[IPv6Prefix\] Section Options](../../docs/systemd-man/systemd.network.5/ipv6prefix-section-options.md): Network configuration
+  - [systemd.network(5): \[IPv6RoutePrefix\] Section Options](../../docs/systemd-man/systemd.network.5/ipv6routeprefix-section-options.md): Network configuration
+  - [systemd.network(5): \[IPv6PREF64Prefix\] Section Options](../../docs/systemd-man/systemd.network.5/ipv6pref64prefix-section-options.md): Network configuration
+  - [systemd.network(5): \[Bridge\] Section Options](../../docs/systemd-man/systemd.network.5/bridge-section-options.md): Network configuration
+  - [systemd.network(5): \[BridgeFDB\] Section Options](../../docs/systemd-man/systemd.network.5/bridgefdb-section-options.md): Network configuration
+  - [systemd.network(5): \[BridgeMDB\] Section Options](../../docs/systemd-man/systemd.network.5/bridgemdb-section-options.md): Network configuration
+  - [systemd.network(5): \[LLDP\] Section Options](../../docs/systemd-man/systemd.network.5/lldp-section-options.md): Network configuration
+  - [systemd.network(5): \[CAN\] Section Options](../../docs/systemd-man/systemd.network.5/can-section-options.md): Network configuration
+  - [systemd.network(5): \[IPoIB\] Section Options](../../docs/systemd-man/systemd.network.5/ipoib-section-options.md): Network configuration
+  - [systemd.network(5): \[QDisc\] Section Options](../../docs/systemd-man/systemd.network.5/qdisc-section-options.md): Network configuration
+  - [systemd.network(5): \[NetworkEmulator\] Section Options](../../docs/systemd-man/systemd.network.5/networkemulator-section-options.md): Network configuration
+  - [systemd.network(5): \[TokenBucketFilter\] Section Options](../../docs/systemd-man/systemd.network.5/tokenbucketfilter-section-options.md): Network configuration
+  - [systemd.network(5): \[PIE\] Section Options](../../docs/systemd-man/systemd.network.5/pie-section-options.md): Network configuration
+  - [systemd.network(5): \[FlowQueuePIE\] Section Options](../../docs/systemd-man/systemd.network.5/flowqueuepie-section-options.md): Network configuration
+  - [systemd.network(5): \[StochasticFairBlue\] Section Options](../../docs/systemd-man/systemd.network.5/stochasticfairblue-section-options.md): Network configuration
+  - [systemd.network(5): \[StochasticFairnessQueueing\] Section Options](../../docs/systemd-man/systemd.network.5/stochasticfairnessqueueing-section-options.md): Network configuration
+  - [systemd.network(5): \[BFIFO\] Section Options](../../docs/systemd-man/systemd.network.5/bfifo-section-options.md): Network configuration
+  - [systemd.network(5): \[PFIFO\] Section Options](../../docs/systemd-man/systemd.network.5/pfifo-section-options.md): Network configuration
+  - [systemd.network(5): \[PFIFOHeadDrop\] Section Options](../../docs/systemd-man/systemd.network.5/pfifoheaddrop-section-options.md): Network configuration
+  - [systemd.network(5): \[PFIFOFast\] Section Options](../../docs/systemd-man/systemd.network.5/pfifofast-section-options.md): Network configuration
+  - [systemd.network(5): \[CAKE\] Section Options](../../docs/systemd-man/systemd.network.5/cake-section-options.md): Network configuration
+  - [systemd.network(5): \[ControlledDelay\] Section Options](../../docs/systemd-man/systemd.network.5/controlleddelay-section-options.md): Network configuration
+  - [systemd.network(5): \[DeficitRoundRobinScheduler\] Section Options](../../docs/systemd-man/systemd.network.5/deficitroundrobinscheduler-section-options.md): Network configuration
+  - [systemd.network(5): \[DeficitRoundRobinSchedulerClass\] Section Options](../../docs/systemd-man/systemd.network.5/deficitroundrobinschedulerclass-section-options.md): Network configuration
+  - [systemd.network(5): \[EnhancedTransmissionSelection\] Section Options](../../docs/systemd-man/systemd.network.5/enhancedtransmissionselection-section-options.md): Network configuration
+  - [systemd.network(5): \[GenericRandomEarlyDetection\] Section Options](../../docs/systemd-man/systemd.network.5/genericrandomearlydetection-section-options.md): Network configuration
+  - [systemd.network(5): \[FairQueueingControlledDelay\] Section Options](../../docs/systemd-man/systemd.network.5/fairqueueingcontrolleddelay-section-options.md): Network configuration
+  - [systemd.network(5): \[FairQueueing\] Section Options](../../docs/systemd-man/systemd.network.5/fairqueueing-section-options.md): Network configuration
+  - [systemd.network(5): \[TrivialLinkEqualizer\] Section Options](../../docs/systemd-man/systemd.network.5/triviallinkequalizer-section-options.md): Network configuration
+  - [systemd.network(5): \[HierarchyTokenBucket\] Section Options](../../docs/systemd-man/systemd.network.5/hierarchytokenbucket-section-options.md): Network configuration
+  - [systemd.network(5): \[HierarchyTokenBucketClass\] Section Options](../../docs/systemd-man/systemd.network.5/hierarchytokenbucketclass-section-options.md): Network configuration
+  - [systemd.network(5): \[ClassfulMultiQueueing\] Section Options](../../docs/systemd-man/systemd.network.5/classfulmultiqueueing-section-options.md): Network configuration
+  - [systemd.network(5): \[BandMultiQueueing\] Section Options](../../docs/systemd-man/systemd.network.5/bandmultiqueueing-section-options.md): Network configuration
+  - [systemd.network(5): \[HeavyHitterFilter\] Section Options](../../docs/systemd-man/systemd.network.5/heavyhitterfilter-section-options.md): Network configuration
+  - [systemd.network(5): \[QuickFairQueueing\] Section Options](../../docs/systemd-man/systemd.network.5/quickfairqueueing-section-options.md): Network configuration
+  - [systemd.network(5): \[QuickFairQueueingClass\] Section Options](../../docs/systemd-man/systemd.network.5/quickfairqueueingclass-section-options.md): Network configuration
+  - [systemd.network(5): \[BridgeVLAN\] Section Options](../../docs/systemd-man/systemd.network.5/bridgevlan-section-options.md): Network configuration
+  - [systemd.network(5): \[MobileNetwork\] Section Options](../../docs/systemd-man/systemd.network.5/mobilenetwork-section-options.md): Network configuration
+  - [systemd.network(5): Examples](../../docs/systemd-man/systemd.network.5/examples.md): Network configuration
+  - [systemd.network(5): See Also](../../docs/systemd-man/systemd.network.5/see-also.md): Network configuration
+- [systemd.nspawn(5)](../../docs/systemd-man/systemd.nspawn.5.md): Container settings
+- [systemd.offline-updates(7)](../../docs/systemd-man/systemd.offline-updates.7.md): Implementation of offline updates in systemd
+- [systemd.path(5)](../../docs/systemd-man/systemd.path.5.md): Path unit configuration
+- [systemd.pcrlock(5)](../../docs/systemd-man/systemd.pcrlock.5.md): PCR measurement prediction files
+- [systemd.preset(5)](../../docs/systemd-man/systemd.preset.5.md): Service enablement presets
+- [systemd.resource-control(5)](../../docs/systemd-man/systemd.resource-control.5.md): Resource control unit settings
+  - [systemd.resource-control(5): Description](../../docs/systemd-man/systemd.resource-control.5/description.md): Resource control unit settings
+  - [systemd.resource-control(5): Implicit Dependencies](../../docs/systemd-man/systemd.resource-control.5/implicit-dependencies.md): Resource control unit settings
+  - [systemd.resource-control(5): Options](../../docs/systemd-man/systemd.resource-control.5/options.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: CPU Control](../../docs/systemd-man/systemd.resource-control.5/options/cpu-control.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Memory Accounting and Control](../../docs/systemd-man/systemd.resource-control.5/options/memory-accounting-and-control.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Process Accounting and Control](../../docs/systemd-man/systemd.resource-control.5/options/process-accounting-and-control.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: IO Accounting and Control](../../docs/systemd-man/systemd.resource-control.5/options/io-accounting-and-control.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Network Accounting and Control](../../docs/systemd-man/systemd.resource-control.5/options/network-accounting-and-control.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: BPF Programs](../../docs/systemd-man/systemd.resource-control.5/options/bpf-programs.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Device Access](../../docs/systemd-man/systemd.resource-control.5/options/device-access.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Control Group Management](../../docs/systemd-man/systemd.resource-control.5/options/control-group-management.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Memory Pressure Control](../../docs/systemd-man/systemd.resource-control.5/options/memory-pressure-control.md): Resource control unit settings
+    - [systemd.resource-control(5): Options: Coredump Control](../../docs/systemd-man/systemd.resource-control.5/options/coredump-control.md): Resource control unit settings
+  - [systemd.resource-control(5): History](../../docs/systemd-man/systemd.resource-control.5/history.md): Resource control unit settings
+  - [systemd.resource-control(5): See Also](../../docs/systemd-man/systemd.resource-control.5/see-also.md): Resource control unit settings
+- [systemd.rr(5)](../../docs/systemd-man/systemd.rr.5.md): Local static DNS resource record definitions
+- [systemd.scope(5)](../../docs/systemd-man/systemd.scope.5.md): Scope unit configuration
+- [systemd.service(5)](../../docs/systemd-man/systemd.service.5.md): Service unit configuration
+  - [systemd.service(5): Description](../../docs/systemd-man/systemd.service.5/description.md): Service unit configuration
+  - [systemd.service(5): Service Templates](../../docs/systemd-man/systemd.service.5/service-templates.md): Service unit configuration
+  - [systemd.service(5): Automatic Dependencies](../../docs/systemd-man/systemd.service.5/automatic-dependencies.md): Service unit configuration
+  - [systemd.service(5): Options](../../docs/systemd-man/systemd.service.5/options.md): Service unit configuration
+    - [systemd.service(5): Options: Type=](../../docs/systemd-man/systemd.service.5/options/type.md): Service unit configuration
+    - [systemd.service(5): Options: ExitType=](../../docs/systemd-man/systemd.service.5/options/exittype.md): Service unit configuration
+    - [systemd.service(5): Options: RemainAfterExit=](../../docs/systemd-man/systemd.service.5/options/remainafterexit.md): Service unit configuration
+    - [systemd.service(5): Options: GuessMainPID=](../../docs/systemd-man/systemd.service.5/options/guessmainpid.md): Service unit configuration
+    - [systemd.service(5): Options: PIDFile=](../../docs/systemd-man/systemd.service.5/options/pidfile.md): Service unit configuration
+    - [systemd.service(5): Options: BusName=](../../docs/systemd-man/systemd.service.5/options/busname.md): Service unit configuration
+    - [systemd.service(5): Options: ExecStart=](../../docs/systemd-man/systemd.service.5/options/execstart.md): Service unit configuration
+    - [systemd.service(5): Options: ExecStartPre=, ExecStartPost=](../../docs/systemd-man/systemd.service.5/options/execstartpre-execstartpost.md): Service unit configuration
+    - [systemd.service(5): Options: ExecCondition=](../../docs/systemd-man/systemd.service.5/options/execcondition.md): Service unit configuration
+    - [systemd.service(5): Options: ExecReload=](../../docs/systemd-man/systemd.service.5/options/execreload.md): Service unit configuration
+    - [systemd.service(5): Options: ExecReloadPost=](../../docs/systemd-man/systemd.service.5/options/execreloadpost.md): Service unit configuration
+    - [systemd.service(5): Options: ExecStop=](../../docs/systemd-man/systemd.service.5/options/execstop.md): Service unit configuration
+    - [systemd.service(5): Options: ExecStopPost=](../../docs/systemd-man/systemd.service.5/options/execstoppost.md): Service unit configuration
+    - [systemd.service(5): Options: RestartSec=](../../docs/systemd-man/systemd.service.5/options/restartsec.md): Service unit configuration
+    - [systemd.service(5): Options: RestartSteps=](../../docs/systemd-man/systemd.service.5/options/restartsteps.md): Service unit configuration
+    - [systemd.service(5): Options: RestartMaxDelaySec=](../../docs/systemd-man/systemd.service.5/options/restartmaxdelaysec.md): Service unit configuration
+    - [systemd.service(5): Options: RestartRandomizedDelaySec=](../../docs/systemd-man/systemd.service.5/options/restartrandomizeddelaysec.md): Service unit configuration
+    - [systemd.service(5): Options: TimeoutStartSec=](../../docs/systemd-man/systemd.service.5/options/timeoutstartsec.md): Service unit configuration
+    - [systemd.service(5): Options: TimeoutStopSec=](../../docs/systemd-man/systemd.service.5/options/timeoutstopsec.md): Service unit configuration
+    - [systemd.service(5): Options: TimeoutAbortSec=](../../docs/systemd-man/systemd.service.5/options/timeoutabortsec.md): Service unit configuration
+    - [systemd.service(5): Options: TimeoutSec=](../../docs/systemd-man/systemd.service.5/options/timeoutsec.md): Service unit configuration
+    - [systemd.service(5): Options: TimeoutStartFailureMode=, TimeoutStopFailureMode=](../../docs/systemd-man/systemd.service.5/options/timeoutstartfailuremode-timeoutstopfailuremode.md): Service unit configuration
+    - [systemd.service(5): Options: RuntimeMaxSec=](../../docs/systemd-man/systemd.service.5/options/runtimemaxsec.md): Service unit configuration
+    - [systemd.service(5): Options: RuntimeRandomizedExtraSec=](../../docs/systemd-man/systemd.service.5/options/runtimerandomizedextrasec.md): Service unit configuration
+    - [systemd.service(5): Options: WatchdogSec=](../../docs/systemd-man/systemd.service.5/options/watchdogsec.md): Service unit configuration
+    - [systemd.service(5): Options: Restart=](../../docs/systemd-man/systemd.service.5/options/restart.md): Service unit configuration
+    - [systemd.service(5): Options: RestartMode=](../../docs/systemd-man/systemd.service.5/options/restartmode.md): Service unit configuration
+    - [systemd.service(5): Options: SuccessExitStatus=](../../docs/systemd-man/systemd.service.5/options/successexitstatus.md): Service unit configuration
+    - [systemd.service(5): Options: RestartPreventExitStatus=](../../docs/systemd-man/systemd.service.5/options/restartpreventexitstatus.md): Service unit configuration
+    - [systemd.service(5): Options: RestartForceExitStatus=](../../docs/systemd-man/systemd.service.5/options/restartforceexitstatus.md): Service unit configuration
+    - [systemd.service(5): Options: RootDirectoryStartOnly=](../../docs/systemd-man/systemd.service.5/options/rootdirectorystartonly.md): Service unit configuration
+    - [systemd.service(5): Options: NonBlocking=](../../docs/systemd-man/systemd.service.5/options/nonblocking.md): Service unit configuration
+    - [systemd.service(5): Options: NotifyAccess=](../../docs/systemd-man/systemd.service.5/options/notifyaccess.md): Service unit configuration
+    - [systemd.service(5): Options: Sockets=](../../docs/systemd-man/systemd.service.5/options/sockets.md): Service unit configuration
+    - [systemd.service(5): Options: FileDescriptorStoreMax=](../../docs/systemd-man/systemd.service.5/options/filedescriptorstoremax.md): Service unit configuration
+    - [systemd.service(5): Options: FileDescriptorStorePreserve=](../../docs/systemd-man/systemd.service.5/options/filedescriptorstorepreserve.md): Service unit configuration
+    - [systemd.service(5): Options: LUOSession=](../../docs/systemd-man/systemd.service.5/options/luosession.md): Service unit configuration
+    - [systemd.service(5): Options: USBFunctionDescriptors=](../../docs/systemd-man/systemd.service.5/options/usbfunctiondescriptors.md): Service unit configuration
+    - [systemd.service(5): Options: USBFunctionStrings=](../../docs/systemd-man/systemd.service.5/options/usbfunctionstrings.md): Service unit configuration
+    - [systemd.service(5): Options: OOMPolicy=](../../docs/systemd-man/systemd.service.5/options/oompolicy.md): Service unit configuration
+    - [systemd.service(5): Options: OpenFile=](../../docs/systemd-man/systemd.service.5/options/openfile.md): Service unit configuration
+    - [systemd.service(5): Options: ReloadSignal=](../../docs/systemd-man/systemd.service.5/options/reloadsignal.md): Service unit configuration
+    - [systemd.service(5): Options: RefreshOnReload=](../../docs/systemd-man/systemd.service.5/options/refreshonreload.md): Service unit configuration
+  - [systemd.service(5): Command lines](../../docs/systemd-man/systemd.service.5/command-lines.md): Service unit configuration
+  - [systemd.service(5): Examples](../../docs/systemd-man/systemd.service.5/examples.md): Service unit configuration
+  - [systemd.service(5): See Also](../../docs/systemd-man/systemd.service.5/see-also.md): Service unit configuration
+- [systemd.slice(5)](../../docs/systemd-man/systemd.slice.5.md): Slice unit configuration
+- [systemd.socket(5)](../../docs/systemd-man/systemd.socket.5.md): Socket unit configuration
+- [systemd.special(7)](../../docs/systemd-man/systemd.special.7.md): Special systemd units
+- [systemd.swap(5)](../../docs/systemd-man/systemd.swap.5.md): Swap unit configuration
+- [systemd.syntax(7)](../../docs/systemd-man/systemd.syntax.7.md): General syntax of systemd configuration files
+- [systemd.system-credentials(7)](../../docs/systemd-man/systemd.system-credentials.7.md): System Credentials
+- [systemd.target(5)](../../docs/systemd-man/systemd.target.5.md): Target unit configuration
+- [systemd.time(7)](../../docs/systemd-man/systemd.time.7.md): Time and date specifications
+- [systemd.timer(5)](../../docs/systemd-man/systemd.timer.5.md): Timer unit configuration
+- [systemd.unit(5)](../../docs/systemd-man/systemd.unit.5.md): Unit configuration
+  - [systemd.unit(5): Description](../../docs/systemd-man/systemd.unit.5/description.md): Unit configuration
+  - [systemd.unit(5): String Escaping for Inclusion in Unit Names](../../docs/systemd-man/systemd.unit.5/string-escaping-for-inclusion-in-unit-names.md): Unit configuration
+  - [systemd.unit(5): Automatic dependencies](../../docs/systemd-man/systemd.unit.5/automatic-dependencies.md): Unit configuration
+  - [systemd.unit(5): Unit File Load Path](../../docs/systemd-man/systemd.unit.5/unit-file-load-path.md): Unit configuration
+  - [systemd.unit(5): Unit Garbage Collection](../../docs/systemd-man/systemd.unit.5/unit-garbage-collection.md): Unit configuration
+  - [systemd.unit(5): \[Unit\] Section Options](../../docs/systemd-man/systemd.unit.5/unit-section-options.md): Unit configuration
+  - [systemd.unit(5): Mapping of unit properties to their inverses](../../docs/systemd-man/systemd.unit.5/mapping-of-unit-properties-to-their-inverses.md): Unit configuration
+  - [systemd.unit(5): \[Install\] Section Options](../../docs/systemd-man/systemd.unit.5/install-section-options.md): Unit configuration
+  - [systemd.unit(5): Specifiers](../../docs/systemd-man/systemd.unit.5/specifiers.md): Unit configuration
+  - [systemd.unit(5): Examples](../../docs/systemd-man/systemd.unit.5/examples.md): Unit configuration
+  - [systemd.unit(5): See Also](../../docs/systemd-man/systemd.unit.5/see-also.md): Unit configuration
+- [systemd.v(7)](../../docs/systemd-man/systemd.v.7.md): Directory with Versioned Resources
+- [systemd-ac-power(1)](../../docs/systemd-man/systemd-ac-power.1.md): Report whether we are connected to an external power source
+- [systemd-analyze(1)](../../docs/systemd-man/systemd-analyze.1.md): Analyze and debug system manager
+  - [systemd-analyze(1): Description](../../docs/systemd-man/systemd-analyze.1/description.md): Analyze and debug system manager
+  - [systemd-analyze(1): Options](../../docs/systemd-man/systemd-analyze.1/options.md): Analyze and debug system manager
+  - [systemd-analyze(1): Exit status](../../docs/systemd-man/systemd-analyze.1/exit-status.md): Analyze and debug system manager
+  - [systemd-analyze(1): Environment](../../docs/systemd-man/systemd-analyze.1/environment.md): Analyze and debug system manager
+  - [systemd-analyze(1): Examples](../../docs/systemd-man/systemd-analyze.1/examples.md): Analyze and debug system manager
+  - [systemd-analyze(1): See Also](../../docs/systemd-man/systemd-analyze.1/see-also.md): Analyze and debug system manager
+- [systemd-ask-password(1)](../../docs/systemd-man/systemd-ask-password.1.md): Query the user for a system password
+- [systemd-ask-password-console.service(8)](../../docs/systemd-man/systemd-ask-password-console.service.8.md): Query the user for system passwords on the console and via wall
+- [systemd-backlight@.service(8)](../../docs/systemd-man/systemd-backlight@.service.8.md): Load and save the display backlight brightness at boot and shutdown
+- [systemd-battery-check.service(8)](../../docs/systemd-man/systemd-battery-check.service.8.md): Check battery level whether there's enough charge, and power off if not
+- [systemd-binfmt.service(8)](../../docs/systemd-man/systemd-binfmt.service.8.md): Configure additional binary formats for executables at boot
+- [systemd-bless-boot.service(8)](../../docs/systemd-man/systemd-bless-boot.service.8.md): Mark current boot process as successful
+- [systemd-bless-boot-generator(8)](../../docs/systemd-man/systemd-bless-boot-generator.8.md): Pull systemd-bless-boot.service into the initial boot transaction when boot counting is in effect
+- [systemd-boot(7)](../../docs/systemd-man/systemd-boot.7.md): A simple UEFI boot manager
+- [systemd-boot-check-no-failures.service(8)](../../docs/systemd-man/systemd-boot-check-no-failures.service.8.md): verify that the system booted up cleanly
+- [systemd-boot-clear-sysfail.service(8)](../../docs/systemd-man/systemd-boot-clear-sysfail.service.8.md): Clear LoaderEntrySysFail entry
+- [systemd-boot-random-seed.service(8)](../../docs/systemd-man/systemd-boot-random-seed.service.8.md): Refresh boot loader random seed at boot
+- [systemd-bsod.service(8)](../../docs/systemd-man/systemd-bsod.service.8.md): Display boot-time emergency log message in full screen
+- [systemd-cat(1)](../../docs/systemd-man/systemd-cat.1.md): Connect a pipeline or program's output with the journal
+- [systemd-cgls(1)](../../docs/systemd-man/systemd-cgls.1.md): Recursively show control group contents
+- [systemd-cgtop(1)](../../docs/systemd-man/systemd-cgtop.1.md): Show top control groups by their resource usage
+- [systemd-clonesetup(8)](../../docs/systemd-man/systemd-clonesetup.8.md): Set up and tear down dm-clone devices
+- [systemd-clonesetup-generator(8)](../../docs/systemd-man/systemd-clonesetup-generator.8.md): Unit generator for /etc/clonetab
+- [systemd-coredump(8)](../../docs/systemd-man/systemd-coredump.8.md): Acquire, save and process core dumps
+- [systemd-creds(1)](../../docs/systemd-man/systemd-creds.1.md): Lists, shows, encrypts and decrypts service credentials
+- [systemd-cryptenroll(1)](../../docs/systemd-man/systemd-cryptenroll.1.md): Enroll PKCS#11, FIDO2, TPM2 token/devices to LUKS2 encrypted volumes
+- [systemd-cryptsetup(8)](../../docs/systemd-man/systemd-cryptsetup.8.md): Full disk decryption logic
+- [systemd-cryptsetup-generator(8)](../../docs/systemd-man/systemd-cryptsetup-generator.8.md): Unit generator for /etc/crypttab
+- [systemd-debug-generator(8)](../../docs/systemd-man/systemd-debug-generator.8.md): Generator for enabling a runtime debug shell and masking specific units at boot
+- [systemd-delta(1)](../../docs/systemd-man/systemd-delta.1.md): Find overridden configuration files
+- [systemd-detect-virt(1)](../../docs/systemd-man/systemd-detect-virt.1.md): Detect execution in a virtualized environment
+- [systemd-dissect(1)](../../docs/systemd-man/systemd-dissect.1.md): Dissect Discoverable Disk Images (DDIs)
+- [systemd-environment-d-generator(8)](../../docs/systemd-man/systemd-environment-d-generator.8.md): Load variables specified by environment.d
+- [systemd-escape(1)](../../docs/systemd-man/systemd-escape.1.md): Escape strings for usage in systemd unit names
+- [systemd-factory-reset(8)](../../docs/systemd-man/systemd-factory-reset.8.md): Request or complete a factory reset operation, or query current factory reset mode
+- [systemd-factory-reset-generator(8)](../../docs/systemd-man/systemd-factory-reset-generator.8.md): Pull factory-reset-now.target into the initial boot transaction when factory reset has been requested
+- [systemd-firstboot(1)](../../docs/systemd-man/systemd-firstboot.1.md): Initialize basic system settings on or before the first boot-up of a system
+- [systemd-fsck@.service(8)](../../docs/systemd-man/systemd-fsck@.service.8.md): File system checker logic
+- [systemd-fstab-generator(8)](../../docs/systemd-man/systemd-fstab-generator.8.md): Unit generator for /etc/fstab
+- [systemd-getty-generator(8)](../../docs/systemd-man/systemd-getty-generator.8.md): Generator for enabling getty instances on the console
+- [systemd-gpt-auto-generator(8)](../../docs/systemd-man/systemd-gpt-auto-generator.8.md): Generator for automatically discovering and mounting root, /home/, /srv/, /var/ and /var/tmp/ partitions, as well as discovering and enabling swap partitions, based on GPT partition type GUIDs
+- [systemd-hibernate-resume.service(8)](../../docs/systemd-man/systemd-hibernate-resume.service.8.md): Resume from hibernation
+- [systemd-hibernate-resume-generator(8)](../../docs/systemd-man/systemd-hibernate-resume-generator.8.md): Unit generator for resume= kernel parameter
+- [systemd-homed.service(8)](../../docs/systemd-man/systemd-homed.service.8.md): Home Area/User Account Manager
+- [systemd-hostnamed.service(8)](../../docs/systemd-man/systemd-hostnamed.service.8.md): Daemon to control system hostname from programs
+- [systemd-hwdb(8)](../../docs/systemd-man/systemd-hwdb.8.md): hardware database management tool
+- [systemd-id128(1)](../../docs/systemd-man/systemd-id128.1.md): Generate and print sd-128 identifiers
+- [systemd-imds(1)](../../docs/systemd-man/systemd-imds.1.md): Cloud IMDS (Instance Metadata Service) tool
+- [systemd-imds-generator(8)](../../docs/systemd-man/systemd-imds-generator.8.md): Generator to automatically enable IMDS on supporting environments
+- [systemd-imdsd@.service(8)](../../docs/systemd-man/systemd-imdsd@.service.8.md): Cloud IMDS (Instance Metadata Service) client
+- [systemd-import-generator(8)](../../docs/systemd-man/systemd-import-generator.8.md): Generator for automatically downloading disk images at boot
+- [systemd-importd.service(8)](../../docs/systemd-man/systemd-importd.service.8.md): VM and container image import and export service
+- [systemd-inhibit(1)](../../docs/systemd-man/systemd-inhibit.1.md): Execute a program with an inhibition lock taken
+- [systemd-integritysetup-generator(8)](../../docs/systemd-man/systemd-integritysetup-generator.8.md): Unit generator for integrity protected block devices
+- [systemd-integritysetup@.service(8)](../../docs/systemd-man/systemd-integritysetup@.service.8.md): Disk integrity protection logic
+- [systemd-journal-gatewayd.service(8)](../../docs/systemd-man/systemd-journal-gatewayd.service.8.md): HTTP server for journal events
+- [systemd-journal-remote.service(8)](../../docs/systemd-man/systemd-journal-remote.service.8.md): Receive journal messages over the network
+- [systemd-journal-upload.service(8)](../../docs/systemd-man/systemd-journal-upload.service.8.md): Send journal messages over the network
+- [systemd-journald.service(8)](../../docs/systemd-man/systemd-journald.service.8.md): Journal service
+- [systemd-keyutil(1)](../../docs/systemd-man/systemd-keyutil.1.md): Perform various operations on private keys and X.509 certificates
+- [systemd-localed.service(8)](../../docs/systemd-man/systemd-localed.service.8.md): Locale bus mechanism
+- [systemd-logind.service(8)](../../docs/systemd-man/systemd-logind.service.8.md): Login manager
+- [systemd-loop@.service(8)](../../docs/systemd-man/systemd-loop@.service.8.md): Attach a loopback block device
+- [systemd-machine-id-commit.service(8)](../../docs/systemd-man/systemd-machine-id-commit.service.8.md): Commit a transient machine ID to disk
+- [systemd-machine-id-setup(1)](../../docs/systemd-man/systemd-machine-id-setup.1.md): Initialize the machine ID in /etc/machine-id
+- [systemd-machine-tag@.service(8)](../../docs/systemd-man/systemd-machine-tag@.service.8.md): Add a machine tag to the host
+- [systemd-machined.service(8)](../../docs/systemd-man/systemd-machined.service.8.md): Virtual machine and container registration manager
+- [systemd-makefs@.service(8)](../../docs/systemd-man/systemd-makefs@.service.8.md): Creating and growing file systems on demand
+- [systemd-measure(1)](../../docs/systemd-man/systemd-measure.1.md): Pre-calculate and sign expected TPM2 PCR 11 values for booted unified kernel images
+- [systemd-modules-load.service(8)](../../docs/systemd-man/systemd-modules-load.service.8.md): Load kernel modules at boot
+- [systemd-mount(1)](../../docs/systemd-man/systemd-mount.1.md): Establish and destroy transient mount or auto-mount points
+- [systemd-mountfsd.service(8)](../../docs/systemd-man/systemd-mountfsd.service.8.md): Disk Image File System Mount Service
+- [systemd-mstack(1)](../../docs/systemd-man/systemd-mstack.1.md): Mstack Discoverable Disk Images (DDIs)
+- [systemd-mute-console(1)](../../docs/systemd-man/systemd-mute-console.1.md): Temporarily mute kernel log output and service manager status output to the system console
+- [systemd-network-generator.service(8)](../../docs/systemd-man/systemd-network-generator.service.8.md): Generate network configuration from the kernel command line
+- [systemd-networkd.service(8)](../../docs/systemd-man/systemd-networkd.service.8.md): Network manager
+- [systemd-networkd-wait-online.service(8)](../../docs/systemd-man/systemd-networkd-wait-online.service.8.md): Wait for network to come online
+- [systemd-notify(1)](../../docs/systemd-man/systemd-notify.1.md): Notify service manager about start-up completion and other daemon status changes
+- [systemd-nspawn(1)](../../docs/systemd-man/systemd-nspawn.1.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Description](../../docs/systemd-man/systemd-nspawn.1/description.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Unprivileged Operation](../../docs/systemd-man/systemd-nspawn.1/unprivileged-operation.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Options](../../docs/systemd-man/systemd-nspawn.1/options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: -q, --quiet](../../docs/systemd-man/systemd-nspawn.1/options/-q---quiet.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: --settings=MODE](../../docs/systemd-man/systemd-nspawn.1/options/--settingsmode.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: --cleanup](../../docs/systemd-man/systemd-nspawn.1/options/--cleanup.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Image Options](../../docs/systemd-man/systemd-nspawn.1/options/image-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Execution Options](../../docs/systemd-man/systemd-nspawn.1/options/execution-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: System Identity Options](../../docs/systemd-man/systemd-nspawn.1/options/system-identity-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Property Options](../../docs/systemd-man/systemd-nspawn.1/options/property-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: User Namespacing Options](../../docs/systemd-man/systemd-nspawn.1/options/user-namespacing-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Networking Options](../../docs/systemd-man/systemd-nspawn.1/options/networking-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Security Options](../../docs/systemd-man/systemd-nspawn.1/options/security-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Resource Options](../../docs/systemd-man/systemd-nspawn.1/options/resource-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Integration Options](../../docs/systemd-man/systemd-nspawn.1/options/integration-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Mount Options](../../docs/systemd-man/systemd-nspawn.1/options/mount-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Input/Output Options](../../docs/systemd-man/systemd-nspawn.1/options/inputoutput-options.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Credentials](../../docs/systemd-man/systemd-nspawn.1/options/credentials.md): Spawn a command or OS in a lightweight container
+    - [systemd-nspawn(1): Options: Other](../../docs/systemd-man/systemd-nspawn.1/options/other.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Hotkeys](../../docs/systemd-man/systemd-nspawn.1/hotkeys.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Environment](../../docs/systemd-man/systemd-nspawn.1/environment.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Examples](../../docs/systemd-man/systemd-nspawn.1/examples.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): Exit status](../../docs/systemd-man/systemd-nspawn.1/exit-status.md): Spawn a command or OS in a lightweight container
+  - [systemd-nspawn(1): See Also](../../docs/systemd-man/systemd-nspawn.1/see-also.md): Spawn a command or OS in a lightweight container
+- [systemd-nsresourced.service(8)](../../docs/systemd-man/systemd-nsresourced.service.8.md): User Namespace Resource Delegation Service
+- [systemd-oomd.service(8)](../../docs/systemd-man/systemd-oomd.service.8.md): A userspace out-of-memory (OOM) killer
+- [systemd-path(1)](../../docs/systemd-man/systemd-path.1.md): List and query system and user paths
+- [systemd-pcrlock(8)](../../docs/systemd-man/systemd-pcrlock.8.md): Analyze and predict TPM2 PCR states and generate an access policy from the prediction
+- [systemd-pcrphase.service(8)](../../docs/systemd-man/systemd-pcrphase.service.8.md): Measure boot phases, machine ID, product UUID, user records and file system identity into TPM PCRs and NvPCRs
+- [systemd-portabled.service(8)](../../docs/systemd-man/systemd-portabled.service.8.md): Portable service manager
+- [systemd-poweroff.service(8)](../../docs/systemd-man/systemd-poweroff.service.8.md): System shutdown logic
+- [systemd-pstore.service(8)](../../docs/systemd-man/systemd-pstore.service.8.md): A service to archive contents of pstore
+- [systemd-pty-forward(1)](../../docs/systemd-man/systemd-pty-forward.1.md): Run a command with a custom terminal background color or title
+- [systemd-quotacheck@.service(8)](../../docs/systemd-man/systemd-quotacheck@.service.8.md): File system quota checker logic
+- [systemd-random-seed.service(8)](../../docs/systemd-man/systemd-random-seed.service.8.md): Load and save the OS system random seed at boot and shutdown
+- [systemd-remount-fs.service(8)](../../docs/systemd-man/systemd-remount-fs.service.8.md): Remount root and kernel file systems
+- [systemd-repart(8)](../../docs/systemd-man/systemd-repart.8.md): Automatically grow and add partitions, and generate disk images (DDIs)
+- [systemd-report(1)](../../docs/systemd-man/systemd-report.1.md): Generate report of system metrics
+- [systemd-report-files@.service(8)](../../docs/systemd-man/systemd-report-files@.service.8.md): Report the contents of files as system report metrics
+- [systemd-report-sign-plain@.service(8)](../../docs/systemd-man/systemd-report-sign-plain@.service.8.md): Sign system reports with a local software key
+- [systemd-report-sign-tpm2@.service(8)](../../docs/systemd-man/systemd-report-sign-tpm2@.service.8.md): Sign system reports with a set of signed TPM2 attestations
+- [systemd-report-sign-tsm@.service(8)](../../docs/systemd-man/systemd-report-sign-tsm@.service.8.md): Sign system reports with a confidential-computing attestation report
+- [systemd-resolved.service(8)](../../docs/systemd-man/systemd-resolved.service.8.md): Network Name Resolution manager
+- [systemd-rfkill.service(8)](../../docs/systemd-man/systemd-rfkill.service.8.md): Load and save the RF kill switch state at boot and change
+- [systemd-run(1)](../../docs/systemd-man/systemd-run.1.md): Run programs in transient scope units, service units, or path-, socket-, or timer-triggered service units
+- [systemd-run-generator(8)](../../docs/systemd-man/systemd-run-generator.8.md): Generator for invoking commands specified on the kernel command line as system service
+- [systemd-sbsign(1)](../../docs/systemd-man/systemd-sbsign.1.md): Sign PE binaries for EFI Secure Boot
+- [systemd-sleep.conf(5)](../../docs/systemd-man/systemd-sleep.conf.5.md): Suspend and hibernation configuration file
+- [systemd-socket-activate(1)](../../docs/systemd-man/systemd-socket-activate.1.md): Test socket activation of daemons
+- [systemd-socket-proxyd(8)](../../docs/systemd-man/systemd-socket-proxyd.8.md): Bidirectionally proxy local sockets to another (possibly remote) socket
+- [systemd-soft-reboot.service(8)](../../docs/systemd-man/systemd-soft-reboot.service.8.md): Userspace reboot operation
+- [systemd-ssh-generator(8)](../../docs/systemd-man/systemd-ssh-generator.8.md): Generator for binding a socket-activated SSH server to local AF_VSOCK and AF_UNIX sockets
+- [systemd-ssh-issue(1)](../../docs/systemd-man/systemd-ssh-issue.1.md): Generator for SSH login prompt drop-ins
+- [systemd-ssh-proxy(1)](../../docs/systemd-man/systemd-ssh-proxy.1.md): SSH client plugin for connecting to AF_VSOCK and AF_UNIX sockets
+- [systemd-stdio-bridge(1)](../../docs/systemd-man/systemd-stdio-bridge.1.md): D-Bus proxy
+- [systemd-storage-block@.service(8)](../../docs/systemd-man/systemd-storage-block@.service.8.md): Storage provider exposing local block devices as storage volumes
+- [systemd-storage-fs@.service(8)](../../docs/systemd-man/systemd-storage-fs@.service.8.md): Storage provider exposing regular files and directories as storage volumes
+- [systemd-storagetm.service(8)](../../docs/systemd-man/systemd-storagetm.service.8.md): Exposes all local block devices as NVMe-TCP mass storage devices
+- [systemd-stub(7)](../../docs/systemd-man/systemd-stub.7.md): A simple UEFI kernel boot stub
+- [systemd-suspend.service(8)](../../docs/systemd-man/systemd-suspend.service.8.md): System sleep state logic
+- [systemd-sysctl.service(8)](../../docs/systemd-man/systemd-sysctl.service.8.md): Configure kernel parameters at boot
+- [systemd-sysext(8)](../../docs/systemd-man/systemd-sysext.8.md): Activates System Extension Images
+- [systemd-sysinstall(8)](../../docs/systemd-man/systemd-sysinstall.8.md): Simple OS installer
+- [systemd-system.conf(5)](../../docs/systemd-man/systemd-system.conf.5.md): System and session service manager configuration files
+- [systemd-system-update-generator(8)](../../docs/systemd-man/systemd-system-update-generator.8.md): Generator for redirecting boot to offline update mode
+- [systemd-sysupdate(8)](../../docs/systemd-man/systemd-sysupdate.8.md): Automatically Update OS or Other Resources
+- [systemd-sysupdated.service(8)](../../docs/systemd-man/systemd-sysupdated.service.8.md): System Update Service
+- [systemd-sysusers(8)](../../docs/systemd-man/systemd-sysusers.8.md): Allocate system users and groups
+- [systemd-time-wait-sync.service(8)](../../docs/systemd-man/systemd-time-wait-sync.service.8.md): Wait until kernel time is synchronized
+- [systemd-timedated.service(8)](../../docs/systemd-man/systemd-timedated.service.8.md): Time and date bus mechanism
+- [systemd-timesyncd.service(8)](../../docs/systemd-man/systemd-timesyncd.service.8.md): Network Time Synchronization
+- [systemd-tmpfiles(8)](../../docs/systemd-man/systemd-tmpfiles.8.md): Create, delete, and clean up files and directories
+- [systemd-tpm2-clear.service(8)](../../docs/systemd-man/systemd-tpm2-clear.service.8.md): Request that the TPM security chip is cleared on next boot
+- [systemd-tpm2-generator(8)](../../docs/systemd-man/systemd-tpm2-generator.8.md): Generator for inserting TPM2 synchronization point in the boot process
+- [systemd-tpm2-setup.service(8)](../../docs/systemd-man/systemd-tpm2-setup.service.8.md): Set up the TPM2 Storage Root Key (SRK), Endorsement Key (EK), and initialize NvPCRs at boot
+- [systemd-tpm2-swtpm.service(8)](../../docs/systemd-man/systemd-tpm2-swtpm.service.8.md): Provide a fallback software TPM
+- [systemd-tty-ask-password-agent(1)](../../docs/systemd-man/systemd-tty-ask-password-agent.1.md): List or process pending systemd password requests
+- [systemd-udev-settle.service(8)](../../docs/systemd-man/systemd-udev-settle.service.8.md): Wait for all pending udev events to be handled
+- [systemd-udevd.service(8)](../../docs/systemd-man/systemd-udevd.service.8.md): Device event managing daemon
+- [systemd-update-done.service(8)](../../docs/systemd-man/systemd-update-done.service.8.md): Mark /etc/ and /var/ as fully updated
+- [systemd-update-utmp.service(8)](../../docs/systemd-man/systemd-update-utmp.service.8.md): Write audit and utmp updates at bootup and shutdown
+- [systemd-user-sessions.service(8)](../../docs/systemd-man/systemd-user-sessions.service.8.md): Permit user logins after boot, prohibit user logins at shutdown
+- [systemd-userdbd.service(8)](../../docs/systemd-man/systemd-userdbd.service.8.md): JSON User/Group Record Query Multiplexer/NSS Compatibility
+- [systemd-validatefs@.service(8)](../../docs/systemd-man/systemd-validatefs@.service.8.md): Validate File System Mount Constraint Data
+- [systemd-vconsole-setup.service(8)](../../docs/systemd-man/systemd-vconsole-setup.service.8.md): Configure the virtual consoles
+- [systemd-veritysetup-generator(8)](../../docs/systemd-man/systemd-veritysetup-generator.8.md): Unit generator for verity protected block devices
+- [systemd-veritysetup@.service(8)](../../docs/systemd-man/systemd-veritysetup@.service.8.md): Disk verity protection logic
+- [systemd-vmspawn(1)](../../docs/systemd-man/systemd-vmspawn.1.md): Spawn an OS in a virtual machine
+- [systemd-volatile-root.service(8)](../../docs/systemd-man/systemd-volatile-root.service.8.md): Make the root file system volatile
+- [systemd-vpick(1)](../../docs/systemd-man/systemd-vpick.1.md): Resolve paths to .v/ versioned directories
+- [systemd-xdg-autostart-generator(8)](../../docs/systemd-man/systemd-xdg-autostart-generator.8.md): User unit generator for XDG autostart files
+- [sysupdate.components(5)](../../docs/systemd-man/sysupdate.components.5.md): Definition Files for Update Components
+- [sysupdate.d(5)](../../docs/systemd-man/sysupdate.d.5.md): Transfer Definition Files for Automatic Updates
+- [sysupdate.features(5)](../../docs/systemd-man/sysupdate.features.5.md): Definition Files for Optional Features
+- [sysusers.d(5)](../../docs/systemd-man/sysusers.d.5.md): Declarative allocation of system users and groups
+- [timedatectl(1)](../../docs/systemd-man/timedatectl.1.md): Control the system time and date
+- [timesyncd.conf(5)](../../docs/systemd-man/timesyncd.conf.5.md): Network Time Synchronization configuration files
+- [tmpfiles.d(5)](../../docs/systemd-man/tmpfiles.d.5.md): Configuration for creation, deletion, and cleaning of files and directories
+- [udev(7)](../../docs/systemd-man/udev.7.md): Dynamic device management
+- [udev.conf(5)](../../docs/systemd-man/udev.conf.5.md): Configuration for device event managing daemon
+- [udev_device_get_syspath(3)](../../docs/systemd-man/udev_device_get_syspath.3.md): Query device properties
+- [udev_device_has_tag(3)](../../docs/systemd-man/udev_device_has_tag.3.md): Retrieve or set device attributes
+- [udev_device_new_from_syspath(3)](../../docs/systemd-man/udev_device_new_from_syspath.3.md): Create, acquire and release a udev device object
+- [udev_enumerate_add_match_subsystem(3)](../../docs/systemd-man/udev_enumerate_add_match_subsystem.3.md): Modify filters
+- [udev_enumerate_new(3)](../../docs/systemd-man/udev_enumerate_new.3.md): Create, acquire and release a udev enumerate object
+- [udev_enumerate_scan_devices(3)](../../docs/systemd-man/udev_enumerate_scan_devices.3.md): Query or modify a udev enumerate object
+- [udev_list_entry(3)](../../docs/systemd-man/udev_list_entry.3.md): Iterate and access udev lists
+- [udev_monitor_filter_update(3)](../../docs/systemd-man/udev_monitor_filter_update.3.md): Modify filters
+- [udev_monitor_new_from_netlink(3)](../../docs/systemd-man/udev_monitor_new_from_netlink.3.md): Create, acquire and release a udev monitor object
+- [udev_monitor_receive_device(3)](../../docs/systemd-man/udev_monitor_receive_device.3.md): Query and modify device monitor
+- [udev_new(3)](../../docs/systemd-man/udev_new.3.md): Create, acquire and release a udev context object
+- [udevadm(8)](../../docs/systemd-man/udevadm.8.md): udev management tool
+- [ukify(1)](../../docs/systemd-man/ukify.1.md): Combine components into a signed Unified Kernel Image for UEFI systems
+- [updatectl(1)](../../docs/systemd-man/updatectl.1.md): Control the system update service
+- [user@.service(5)](../../docs/systemd-man/user@.service.5.md): System units to start the user manager
+- [userdbctl(1)](../../docs/systemd-man/userdbctl.1.md): Inspect users, groups and group memberships
+- [varlinkctl(1)](../../docs/systemd-man/varlinkctl.1.md): Introspect with and invoke Varlink services
+- [vconsole.conf(5)](../../docs/systemd-man/vconsole.conf.5.md): Configuration file for the virtual console
+- [veritytab(5)](../../docs/systemd-man/veritytab.5.md): Configuration for verity block devices

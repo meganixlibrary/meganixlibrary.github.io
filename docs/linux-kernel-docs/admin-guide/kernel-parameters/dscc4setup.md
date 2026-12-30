@@ -1,0 +1,13 @@
+---
+title: "The kernel's command-line parameters: dscc4.setup="
+source: "linux-kernel-docs"
+url: "https://www.kernel.org/doc/html/v6.18/admin-guide/kernel-parameters.html#:~:text=dscc4.setup%3D,-%5BNET%5D"
+license: "GPL-2.0-only"
+part_of: "admin-guide/kernel-parameters.md"
+---
+
+# The kernel's command-line parameters: dscc4.setup=
+
+```
+dscc4.setup=    [NET]
+```

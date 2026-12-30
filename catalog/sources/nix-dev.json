@@ -1,0 +1,16 @@
+{
+  "id": "nix-dev",
+  "name": "nix.dev",
+  "homepage": "https://nix.dev/",
+  "license": "CC-BY-SA-4.0",
+  "kind": "nix",
+  "official": true,
+  "description": "The official Nix documentation site: tutorials (first steps, the Nix language, packaging, the module system, NixOS), guides and recipes, concepts, a glossary and how to contribute.",
+  "attribution": "The Nix documentation team and the nix.dev contributors; copyright NixOS Foundation",
+  "changes": "Converted from MyST Markdown to plain Markdown, front matter added, links adjusted. Notes and other boxes are quotes, tabs and cards are paragraphs under their title in bold, tables of contents are lists of links, the terms of the glossary are headings, included files are put in, a code block's caption is a line above it, and the words Expression and Value that the site prints on code blocks are lines above them. The text itself is unchanged.",
+  "upstream": "https://github.com/NixOS/nix.dev.git",
+  "revision": "9ad7442bd6040115267fbb9a72263608699aa14f",
+  "date": "2026-12-29",
+  "pages": 54,
+  "bytes": 370184
+}

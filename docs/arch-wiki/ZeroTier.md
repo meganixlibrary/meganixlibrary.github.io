@@ -1,0 +1,97 @@
+---
+title: "ZeroTier"
+source: "arch-wiki"
+url: "https://wiki.archlinux.org/title/ZeroTier"
+license: "GFDL-1.3-or-later"
+categories: ["Virtual Private Network"]
+revision: 882281
+updated: "2026-07-25"
+---
+
+# ZeroTier
+
+ZeroTier is a cross-platform and easy to use virtual LAN / Hamachi alternative, also available on Android, iOS, Mac, and Windows. A GUI is only available on Mac and Windows according to the developers.
+
+> **Note:** Since [this commit](https://github.com/zerotier/ZeroTierOne/commit/52a166a71f4e0124c7b22123884911338aa0d698), ZeroTier switched to the [Business Source License](https://mariadb.com/fr/bsl11/). Last GPLv3 version of ZeroTier is [1.4.2](https://github.com/zerotier/ZeroTierOne/releases/tag/1.4.2).
+
+## Installation
+
+[Install](Help/Reading.md#installation-of-packages) the [zerotier-one](https://archlinux.org/packages/?name=zerotier-one) package.
+
+## Configuration
+
+You will need to create an account over at [My ZeroTier](https://my.zerotier.com/), create a network, and select your desired options, such as support for IPv4 or IPv6 or both. Keep note of the network ID of the newly-created network as you will be needing it later on.
+
+Leave the page for the network that you will use open, as you will need to authorize each computer or device that you connect, and also verify that they get an IP address.
+
+To begin, [start](Help/Reading.md#control-of-systemd-units) `zerotier-one.service`. If one would like it to start at boot, [enable](Help/Reading.md#control-of-systemd-units) `zerotier-one.service`. To find out your computer ZeroTier Address, which will be a 10-digit hexadecimal number similar to `89e92ceee5`, run:
+
+`# zerotier-cli info`
+```
+200 info 89e92ceee5 1.2.4 ONLINE
+```
+
+where `89e92ceee5` is the Address and 1.2.4 is the version, followed by its status.
+
+Next, you will need to join a network:
+
+```
+# zerotier-cli join network_id
+```
+
+The network ID is a 16-digit hexadecimal number like `8056c2e21c000001` which you can get on the Networks page.
+
+Back on the network page at my.zerotier, scroll down to the Members section where you should see all addresses that have joined. To authorize each computer or device, check the left-most checkbox and verify that it is given an IP address (this may take 10 or 20 seconds). You may need to run [dhcpcd](Dhcpcd.md) to acquire the new IP address locally.
+
+To verify that all devices can see each other you can [ping](Network_configuration.md#ping) each address using its associated IP, like so:
+
+`$ ping 192.168.192.91`
+```
+PING 192.168.192.91 (192.168.192.91) 56(84) bytes of data.
+64 bytes from 192.168.192.91: icmp_req=1 ttl=53 time=52.9 ms
+...
+```
+
+One can also see connected peers by running:
+
+`# zerotier-cli listpeers`
+```
+200 listpeers <ztaddr> <path> <latency> <version> <role>
+200 listpeers 12ac4a1e71 87.98.218.130/30883;12;12;1.00 589 1.2.5 LEAF
+200 listpeers 8841408a2e 159.203.2.154/9993;13262;13220;1.00 127 1.1.5 PLANET
+200 listpeers 9d219039f3 159.203.97.171/9993;13241;3218;1.00 63 1.1.5 PLANET
+...
+```
+
+and see a list of networks the computer is connected to by running:
+
+```
+# zerotier-cli listnetworks
+```
+
+## Manual configuration
+
+Manual configuration can be achieved by creating the file `local.conf` in the program's home directory `/var/lib/zerotier-one`. This allows you to set various configuration options, such as restricting the service to specific interfaces, or enforcing use of a different port. This file **must** be valid JSON as it can be re-written by zerotier-one. Below is an example `local.conf` which stops zerotier-one using docker and bridged interfaces:
+
+`local.conf`
+```
+{
+    "settings": {
+        "interfacePrefixBlacklist": [ "docker", "br-" ]
+    }
+}
+```
+
+More information on the available configuration items is available on the [program's GitHub repository](https://github.com/zerotier/ZeroTierOne/tree/master/service#local-configuration-file).
+
+## Troubleshooting
+
+### Devices in virtual network not reachable
+
+Check the [unit status](Help/Reading.md#control-of-systemd-units) of `zerotier-one.service`. If you see following error:
+
+```
+ERROR: unable to configure virtual network port: could not open TUN/TAP device: No such file or directory
+```
+
+the [TUN/TAP](https://docs.kernel.org/networking/tuntap.html) [kernel module](Kernel_module.md) is probably not loaded. A reboot should resolve the issue.

@@ -1,0 +1,164 @@
+---
+title: "Creating a NixOS live CD"
+source: "nixos-wiki"
+url: "https://wiki.nixos.org/wiki/Creating_a_NixOS_live_CD"
+license: "MIT"
+updated: "2024-12-06"
+revision: 19025
+categories: ["NixOS", "Deployment", "Cookbook"]
+---
+
+# Creating a NixOS live CD
+
+## Motivation
+
+Creating a modified NixOS LiveCD out of an existing working NixOS installation has a number of benefits:
+
+- Ensures authenticity.
+- No need for internet access.
+- It is easy to add your own packages and configuration changes to the image.
+
+## Building
+
+Building minimal NixOS installation CD with the `nix-build` command by creating this `iso.nix`-file. In this example with [Neovim](Neovim.md) preinstalled.
+
+```nix
+{ config, pkgs, ... }:
+{
+  imports = [
+    <nixpkgs/nixos/modules/installer/cd-dvd/installation-cd-minimal.nix>
+
+    # Provide an initial copy of the NixOS channel so that the user
+    # doesn't need to run "nix-channel --update" first.
+    <nixpkgs/nixos/modules/installer/cd-dvd/channel.nix>
+  ];
+  environment.systemPackages = [ pkgs.neovim ];
+}
+```
+
+Build the image via:
+
+```bash
+nix-build '<nixpkgs/nixos>' -A config.system.build.isoImage -I nixos-config=iso.nix
+```
+
+Alternatively, use Nix [Flakes](Flakes.md) to generate a ISO installation image, using the `nixos-24.05` branch as nixpkgs source:
+
+`flake.nix`
+```nix
+{
+  description = "Minimal NixOS installation media";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-24.05";
+  outputs = { self, nixpkgs }: {
+    packages.x86_64-linux.default = self.nixosConfigurations.exampleIso.config.system.build.isoImage;
+    nixosConfigurations = {
+      exampleIso = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        modules = [
+          ({ pkgs, modulesPath, ... }: {
+            imports = [ (modulesPath + "/installer/cd-dvd/installation-cd-minimal.nix") ];
+            environment.systemPackages = [ pkgs.neovim ];
+          })
+        ];
+      };
+    };
+  };
+}
+```
+
+The following commands will generate the iso-image:
+
+```console
+# nix build path:$PWD
+```
+
+The resulting image can be found in `result`:
+
+```console
+$ ls result/iso/
+nixos-24.05.20240721.63d37cc-x86_64-linux.iso
+```
+
+### Testing the image
+
+To inspect the contents of the ISO image:
+
+```console
+$ mkdir mnt
+$ sudo mount -o loop result/iso/nixos-*.iso mnt
+$ ls mnt
+boot  EFI  isolinux  nix-store.squashfs  version.txt
+$ umount mnt
+```
+
+To boot the ISO image in an emulator:
+
+```console
+$ nix-shell -p qemu
+$ qemu-system-x86_64 -enable-kvm -m 256 -cdrom result/iso/nixos-*.iso
+```
+
+### SSH
+
+In your `iso.nix`:
+
+```nix
+{
+  ...
+  # Enable SSH in the boot process.
+  systemd.services.sshd.wantedBy = pkgs.lib.mkForce [ "multi-user.target" ];
+  users.users.root.openssh.authorizedKeys.keys = [
+    "ssh-ed25519 AaAeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee username@host"
+  ];
+  ...
+}
+```
+
+### Static IP Address
+
+Static IP addresses can be set in the image itself. This can be useful for VPS installation.
+
+```nix
+{
+  ...
+  networking = {
+    usePredictableInterfaceNames = false;
+    interfaces.eth0.ipv4.addresses = [{
+      address = "64.137.201.46";
+      prefixLength = 24;
+    }];
+    defaultGateway = "64.137.201.1";
+    nameservers = [ "8.8.8.8" ];
+  };
+  ...
+}
+```
+
+### Building faster
+
+The build process is slow because of compression.
+
+Here are some timings for `nix-build`:
+
+*Compression results*
+
+| squashfsCompression | Time | Size |
+|---|---|---|
+| `lz4` | 100s | 59% |
+| `gzip -Xcompression-level 1` | 105s | 52% |
+| `gzip` | 210s | 49% |
+| `xz -Xdict-size 100%` (default) | 450s | 43% |
+
+See also: [mksquashfs benchmarks](https://gist.github.com/baryluk/70a99b5f26df4671378dd05afef97fce)
+
+If you don't care about file size, you can use a faster compression by adding this to your `iso.nix`:
+
+```nix
+{
+  isoImage.squashfsCompression = "gzip -Xcompression-level 1";
+}
+```
+
+## See also
+
+- [NixOS Manual: Building a NixOS (Live) ISO](https://nixos.org/manual/nixos/stable/index.html#sec-building-image).

@@ -1,0 +1,16 @@
+{
+  "id": "nixpkgs-packages",
+  "name": "Nixpkgs packages",
+  "homepage": "https://search.nixos.org/packages?channel=26.11",
+  "license": "MIT",
+  "kind": "reference",
+  "official": true,
+  "description": "Every package of Nixpkgs for NixOS 26.11: attribute name, version, description, homepage, licence, flags and main program, in tables made for searching.",
+  "attribution": "Eelco Dolstra and the Nixpkgs/NixOS contributors",
+  "changes": "Made from the packages.json that upstream builds for its channel: one table row for each package with its name, version, description, homepage, licence, flags and main program; the other fields, such as maintainers and platforms, are left out.",
+  "upstream": "https://github.com/NixOS/nixpkgs.git",
+  "revision": "2b3e32f383b898dd2d63f0133062d3f176925674",
+  "date": "2026-12-29",
+  "pages": 666,
+  "bytes": 22268069
+}

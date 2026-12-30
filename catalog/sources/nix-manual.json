@@ -1,0 +1,16 @@
+{
+  "id": "nix-manual",
+  "name": "Nix Reference Manual",
+  "homepage": "https://nix.dev/manual/nix/2.35/",
+  "license": "LGPL-2.1-or-later",
+  "kind": "nix",
+  "official": true,
+  "description": "The reference manual of Nix 2.35.6, the Nix of NixOS 26.11: every command, the settings of nix.conf, the Nix language and its built-ins, the store, formats and protocols, and the release notes.",
+  "attribution": "Eelco Dolstra and the Nix contributors",
+  "changes": "Converted from the HTML of the built manual to Markdown, front matter added, links adjusted. Quotes, dashes and dots are as upstream typed them, not as the HTML renderer shows them. Lists of named entries (settings, options, built-ins, glossary terms, environment variables) are headings with their text below, when nothing but a note follows the list in its section; that note stays below the last entry, under a line. Pages written like a manual page have their headings one level lower, under the title. A page that is only a title has the list of the pages below it, from the sidebar of the manual. Tables with code blocks in their cells are lists. Lists of contents that only repeat the headings are left out, the picture is a link, and mathematics is between $ signs. The text itself is unchanged.",
+  "upstream": "https://github.com/NixOS/nix.git",
+  "revision": "4c9c2490ff10c6fc30f9675273af989569cf37da",
+  "date": "2026-11-09",
+  "pages": 598,
+  "bytes": 2590520
+}

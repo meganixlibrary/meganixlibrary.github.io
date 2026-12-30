@@ -1,0 +1,16 @@
+{
+  "id": "nixvim",
+  "name": "Nixvim",
+  "homepage": "https://nix-community.github.io/nixvim/26.11/",
+  "license": "MIT",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "Neovim configured with Nix modules: installation on NixOS, Home Manager and standalone, lazy loading, configuration examples, FAQ. The list of options is only on the site. Taken from upstream's branch for NixOS 26.11.",
+  "attribution": "The Nixvim contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/nixvim.git",
+  "revision": "f77d715be35f67f1d79eedda0fc65adb8951a9d2",
+  "date": "2026-12-27",
+  "pages": 8,
+  "bytes": 38809
+}

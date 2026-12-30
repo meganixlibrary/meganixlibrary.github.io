@@ -1,0 +1,760 @@
+---
+title: "Home Manager options: _module to xsession"
+source: "home-manager-options"
+url: "https://nix-community.github.io/home-manager/options/home-manager/index.html"
+license: "MIT"
+part_of: "index.md"
+---
+
+# Home Manager options: _module to xsession
+
+## Options under _module
+
+- [\_module](../_module.md): 1 option
+
+## Options under accounts
+
+- [accounts.calendar](../accounts/calendar.md): 56 options
+- [accounts.contact](../accounts/contact.md): 53 options
+- [accounts.email](../accounts/email.md): 2 options
+  - [accounts.email.accounts](../accounts/email/accounts.md): 119 options
+    - [accounts.email.accounts.\<name>.aerc](../accounts/email/accounts/aerc.md): 16 options
+    - [accounts.email.accounts.\<name>.mbsync](../accounts/email/accounts/mbsync.md): 19 options
+    - [accounts.email.accounts.\<name>.mujmap](../accounts/email/accounts/mujmap.md): 18 options
+    - [accounts.email.accounts.\<name>.thunderbird](../accounts/email/accounts/thunderbird.md): 14 options
+
+## Options under dbus
+
+- [dbus](../dbus.md): 1 option
+
+## Options under dconf
+
+- [dconf](../dconf.md): 2 options
+
+## Options under editorconfig
+
+- [editorconfig](../editorconfig.md): 2 options
+
+## Options under fonts
+
+- [fonts](../fonts.md): 16 options
+
+## Options under gtk
+
+- [gtk](../gtk.md): 71 options
+
+## Options under home
+
+- [home](../home.md): 70 options
+
+## Options under home-manager
+
+- [home-manager](../home-manager.md): 12 options
+
+## Options under i18n
+
+- [i18n](../i18n.md): 22 options
+
+## Options under launchd
+
+- [launchd](../launchd.md): 93 options
+
+## Options under lib
+
+- [lib](../lib.md): 1 option
+
+## Options under manual
+
+- [manual](../manual.md): 3 options
+
+## Options under meta
+
+- [meta](../meta.md): 2 options
+
+## Options under news
+
+- [news](../news.md): 1 option
+
+## Options under nix
+
+- [nix](../nix.md): 30 options
+
+## Options under nixpkgs
+
+- [nixpkgs](../nixpkgs.md): 2 options
+
+## Options under pam
+
+- [pam](../pam.md): 3 options
+
+## Options under programs
+
+- [programs.abaddon](../programs/abaddon.md): 3 options
+- [programs.abook](../programs/abook.md): 3 options
+- [programs.acd-cli](../programs/acd-cli.md): 6 options
+- [programs.aerc](../programs/aerc.md): 7 options
+- [programs.aerospace](../programs/aerospace.md): 5 options
+- [programs.afew](../programs/afew.md): 3 options
+- [programs.ahoviewer](../programs/ahoviewer.md): 4 options
+- [programs.aiac](../programs/aiac.md): 3 options
+- [programs.aichat](../programs/aichat.md): 4 options
+- [programs.aider-chat](../programs/aider-chat.md): 3 options
+- [programs.airlift](../programs/airlift.md): 3 options
+- [programs.alacritty](../programs/alacritty.md): 5 options
+- [programs.algia](../programs/algia.md): 4 options
+- [programs.aliae](../programs/aliae.md): 8 options
+- [programs.alistral](../programs/alistral.md): 4 options
+- [programs.alot](../programs/alot.md): 17 options
+- [programs.am2rlauncher](../programs/am2rlauncher.md): 3 options
+- [programs.amber](../programs/amber.md): 4 options
+- [programs.amfora](../programs/amfora.md): 4 options
+- [programs.amoco](../programs/amoco.md): 3 options
+- [programs.amp](../programs/amp.md): 3 options
+- [programs.andcli](../programs/andcli.md): 4 options
+- [programs.anime-downloader](../programs/anime-downloader.md): 3 options
+- [programs.anki](../programs/anki.md): 29 options
+- [programs.antigravity](../programs/antigravity.md): 20 options
+- [programs.antigravity-cli](../programs/antigravity-cli.md): 18 options
+- [programs.anup](../programs/anup.md): 3 options
+- [programs.anvil-editor](../programs/anvil-editor.md): 4 options
+- [programs.anyrun](../programs/anyrun.md): 33 options
+- [programs.aperture](../programs/aperture.md): 3 options
+- [programs.aphorme](../programs/aphorme.md): 3 options
+- [programs.arf](../programs/arf.md): 3 options
+- [programs.aria2](../programs/aria2.md): 4 options
+- [programs.aria2p](../programs/aria2p.md): 3 options
+- [programs.asciinema](../programs/asciinema.md): 3 options
+- [programs.ashell](../programs/ashell.md): 5 options
+- [programs.astroid](../programs/astroid.md): 4 options
+- [programs.atool](../programs/atool.md): 5 options
+- [programs.attic-client](../programs/attic-client.md): 4 options
+- [programs.atuin](../programs/atuin.md): 12 options
+- [programs.autojump](../programs/autojump.md): 5 options
+- [programs.autorandr](../programs/autorandr.md): 29 options
+- [programs.awscli](../programs/awscli.md): 6 options
+- [programs.b4](../programs/b4.md): 10 options
+- [programs.bacon](../programs/bacon.md): 3 options
+- [programs.bash](../programs/bash.md): 16 options
+- [programs.bashmount](../programs/bashmount.md): 3 options
+- [programs.bat](../programs/bat.md): 10 options
+- [programs.beets](../programs/beets.md): 7 options
+- [programs.bemenu](../programs/bemenu.md): 3 options
+- [programs.bluetuith](../programs/bluetuith.md): 3 options
+- [programs.borgmatic](../programs/borgmatic.md): 6 options
+- [programs.bottom](../programs/bottom.md): 3 options
+- [programs.boxxy](../programs/boxxy.md): 10 options
+- [programs.brave](../programs/brave.md): 1 option
+- [programs.brave-origin](../programs/brave-origin.md): 1 option
+- [programs.broot](../programs/broot.md): 10 options
+- [programs.browserpass](../programs/browserpass.md): 3 options
+- [programs.btop](../programs/btop.md): 5 options
+- [programs.bun](../programs/bun.md): 4 options
+- [programs.calibre](../programs/calibre.md): 3 options
+- [programs.carapace](../programs/carapace.md): 8 options
+- [programs.cargo](../programs/cargo.md): 4 options
+- [programs.cava](../programs/cava.md): 3 options
+- [programs.cavalier](../programs/cavalier.md): 4 options
+- [programs.chawan](../programs/chawan.md): 3 options
+- [programs.chromium](../programs/chromium.md): 11 options
+- [programs.claude-code](../programs/claude-code.md): 21 options
+- [programs.clock-rs](../programs/clock-rs.md): 3 options
+- [programs.cmus](../programs/cmus.md): 4 options
+- [programs.codex](../programs/codex.md): 13 options
+- [programs.command-not-found](../programs/command-not-found.md): 2 options
+- [programs.comodoro](../programs/comodoro.md): 3 options
+- [programs.concord](../programs/concord.md): 5 options
+- [programs.crush](../programs/crush.md): 5 options
+- [programs.cudatext](../programs/cudatext.md): 7 options
+- [programs.cursor](../programs/cursor.md): 20 options
+- [programs.darcs](../programs/darcs.md): 5 options
+- [programs.dbeaver](../programs/dbeaver.md): 4 options
+- [programs.delta](../programs/delta.md): 5 options
+- [programs.desktoppr](../programs/desktoppr.md): 8 options
+- [programs.devenv](../programs/devenv.md): 7 options
+- [programs.diff-highlight](../programs/diff-highlight.md): 3 options
+- [programs.diff-so-fancy](../programs/diff-so-fancy.md): 4 options
+- [programs.difftastic](../programs/difftastic.md): 6 options
+- [programs.dircolors](../programs/dircolors.md): 8 options
+- [programs.direnv](../programs/direnv.md): 14 options
+- [programs.discocss](../programs/discocss.md): 5 options
+- [programs.discord](../programs/discord.md): 6 options
+- [programs.distrobox](../programs/distrobox.md): 5 options
+- [programs.docker-cli](../programs/docker-cli.md): 5 options
+- [programs.dprint](../programs/dprint.md): 3 options
+- [programs.earthly](../programs/earthly.md): 3 options
+- [programs.ec](../programs/ec.md): 3 options
+- [programs.eclipse](../programs/eclipse.md): 5 options
+- [programs.eilmeldung](../programs/eilmeldung.md): 3 options
+- [programs.element-desktop](../programs/element-desktop.md): 4 options
+- [programs.emacs](../programs/emacs.md): 5 options
+- [programs.equibop](../programs/equibop.md): 6 options
+- [programs.eww](../programs/eww.md): 6 options
+- [programs.eza](../programs/eza.md): 12 options
+- [programs.fabric-ai](../programs/fabric-ai.md): 6 options
+- [programs.fastfetch](../programs/fastfetch.md): 3 options
+- [programs.fd](../programs/fd.md): 5 options
+- [programs.feedr](../programs/feedr.md): 3 options
+- [programs.feh](../programs/feh.md): 5 options
+- [programs.firefox](../programs/firefox.md): 69 options
+- [programs.firefoxpwa](../programs/firefoxpwa.md): 14 options
+- [programs.fish](../programs/fish.md): 44 options
+- [programs.flake-edit](../programs/flake-edit.md): 3 options
+- [programs.flashspace](../programs/flashspace.md): 4 options
+- [programs.floorp](../programs/floorp.md): 69 options
+- [programs.fnox](../programs/fnox.md): 7 options
+- [programs.foliate](../programs/foliate.md): 4 options
+- [programs.foot](../programs/foot.md): 5 options
+- [programs.formiko](../programs/formiko.md): 3 options
+- [programs.freetube](../programs/freetube.md): 3 options
+- [programs.fresh-editor](../programs/fresh-editor.md): 6 options
+- [programs.fuzzel](../programs/fuzzel.md): 3 options
+- [programs.fzf](../programs/fzf.md): 41 options
+- [programs.gallery-dl](../programs/gallery-dl.md): 3 options
+- [programs.gcc](../programs/gcc.md): 3 options
+- [programs.gh](../programs/gh.md): 7 options
+- [programs.gh-dash](../programs/gh-dash.md): 3 options
+- [programs.ghostty](../programs/ghostty.md): 12 options
+- [programs.git](../programs/git.md): 22 options
+- [programs.git-cliff](../programs/git-cliff.md): 3 options
+- [programs.git-credential-keepassxc](../programs/git-credential-keepassxc.md): 7 options
+- [programs.git-credential-oauth](../programs/git-credential-oauth.md): 3 options
+- [programs.git-worktree-switcher](../programs/git-worktree-switcher.md): 5 options
+- [programs.github-copilot-cli](../programs/github-copilot-cli.md): 12 options
+- [programs.gitui](../programs/gitui.md): 4 options
+- [programs.gnome-shell](../programs/gnome-shell.md): 7 options
+- [programs.gnome-terminal](../programs/gnome-terminal.md): 32 options
+- [programs.go](../programs/go.md): 9 options
+- [programs.go-musicfox](../programs/go-musicfox.md): 3 options
+- [programs.google-chrome](../programs/google-chrome.md): 1 option
+- [programs.google-chrome-beta](../programs/google-chrome-beta.md): 1 option
+- [programs.google-chrome-dev](../programs/google-chrome-dev.md): 1 option
+- [programs.goto](../programs/goto.md): 4 options
+- [programs.gpg](../programs/gpg.md): 13 options
+- [programs.gradle](../programs/gradle.md): 7 options
+- [programs.gram](../programs/gram.md): 10 options
+- [programs.granted](../programs/granted.md): 5 options
+- [programs.grep](../programs/grep.md): 3 options
+- [programs.grype](../programs/grype.md): 3 options
+- [programs.gtt](../programs/gtt.md): 6 options
+- [programs.gurk-rs](../programs/gurk-rs.md): 3 options
+- [programs.halloy](../programs/halloy.md): 4 options
+- [programs.havoc](../programs/havoc.md): 3 options
+- [programs.helix](../programs/helix.md): 9 options
+- [programs.herdr](../programs/herdr.md): 4 options
+- [programs.himalaya](../programs/himalaya.md): 4 options
+- [programs.home-manager](../programs/home-manager.md): 3 options
+- [programs.hstr](../programs/hstr.md): 4 options
+- [programs.htop](../programs/htop.md): 3 options
+- [programs.hwatch](../programs/hwatch.md): 3 options
+- [programs.hyfetch](../programs/hyfetch.md): 3 options
+- [programs.hyprland-qt-support](../programs/hyprland-qt-support.md): 3 options
+- [programs.hyprlock](../programs/hyprlock.md): 6 options
+- [programs.hyprpanel](../programs/hyprpanel.md): 4 options
+- [programs.hyprshot](../programs/hyprshot.md): 3 options
+- [programs.hyprtoolkit](../programs/hyprtoolkit.md): 3 options
+- [programs.i3bar-river](../programs/i3bar-river.md): 3 options
+- [programs.i3blocks](../programs/i3blocks.md): 3 options
+- [programs.i3status](../programs/i3status.md): 8 options
+- [programs.i3status-rust](../programs/i3status-rust.md): 7 options
+- [programs.iamb](../programs/iamb.md): 3 options
+- [programs.impala](../programs/impala.md): 3 options
+- [programs.imv](../programs/imv.md): 3 options
+- [programs.infat](../programs/infat.md): 6 options
+- [programs.info](../programs/info.md): 2 options
+- [programs.inori](../programs/inori.md): 3 options
+- [programs.intelli-shell](../programs/intelli-shell.md): 8 options
+- [programs.ion](../programs/ion.md): 4 options
+- [programs.irssi](../programs/irssi.md): 17 options
+- [programs.java](../programs/java.md): 2 options
+- [programs.jetbrains-remote](../programs/jetbrains-remote.md): 2 options
+- [programs.jjui](../programs/jjui.md): 6 options
+- [programs.joplin-desktop](../programs/joplin-desktop.md): 3 options
+- [programs.joshuto](../programs/joshuto.md): 6 options
+- [programs.jq](../programs/jq.md): 3 options
+- [programs.jqp](../programs/jqp.md): 3 options
+- [programs.jrnl](../programs/jrnl.md): 3 options
+- [programs.jujutsu](../programs/jujutsu.md): 4 options
+- [programs.k9s](../programs/k9s.md): 9 options
+- [programs.kakoune](../programs/kakoune.md): 55 options
+- [programs.keepassxc](../programs/keepassxc.md): 4 options
+- [programs.keychain](../programs/keychain.md): 9 options
+- [programs.khal](../programs/khal.md): 14 options
+- [programs.khard](../programs/khard.md): 4 options
+- [programs.kickoff](../programs/kickoff.md): 3 options
+- [programs.kiro](../programs/kiro.md): 20 options
+- [programs.kiro-cli](../programs/kiro-cli.md): 4 options
+- [programs.kitty](../programs/kitty.md): 27 options
+- [programs.kodi](../programs/kodi.md): 6 options
+- [programs.kraftkit](../programs/kraftkit.md): 3 options
+- [programs.kubecolor](../programs/kubecolor.md): 5 options
+- [programs.kubeswitch](../programs/kubeswitch.md): 7 options
+- [programs.lapce](../programs/lapce.md): 10 options
+- [programs.lazydocker](../programs/lazydocker.md): 3 options
+- [programs.lazygit](../programs/lazygit.md): 8 options
+- [programs.lazysql](../programs/lazysql.md): 3 options
+- [programs.lazyworktree](../programs/lazyworktree.md): 7 options
+- [programs.ledger](../programs/ledger.md): 4 options
+- [programs.less](../programs/less.md): 4 options
+- [programs.lesspipe](../programs/lesspipe.md): 2 options
+- [programs.lf](../programs/lf.md): 9 options
+- [programs.libreoffice](../programs/libreoffice.md): 3 options
+- [programs.librewolf](../programs/librewolf.md): 70 options
+- [programs.lieer](../programs/lieer.md): 2 options
+- [programs.looking-glass-client](../programs/looking-glass-client.md): 3 options
+- [programs.lsd](../programs/lsd.md): 8 options
+- [programs.lutris](../programs/lutris.md): 13 options
+- [programs.macchina](../programs/macchina.md): 67 options
+- [programs.macos-terminal](../programs/macos-terminal.md): 6 options
+- [programs.man](../programs/man.md): 6 options
+- [programs.mangohud](../programs/mangohud.md): 5 options
+- [programs.matplotlib](../programs/matplotlib.md): 3 options
+- [programs.mblaze](../programs/mblaze.md): 4 options
+- [programs.mbsync](../programs/mbsync.md): 4 options
+- [programs.mc](../programs/mc.md): 7 options
+- [programs.mcfly](../programs/mcfly.md): 12 options
+- [programs.mcp](../programs/mcp.md): 8 options
+- [programs.meli](../programs/meli.md): 4 options
+- [programs.mercurial](../programs/mercurial.md): 8 options
+- [programs.mergiraf](../programs/mergiraf.md): 4 options
+- [programs.micro](../programs/micro.md): 3 options
+- [programs.microsoft-edge](../programs/microsoft-edge.md): 1 option
+- [programs.mise](../programs/mise.md): 8 options
+- [programs.mistral-vibe](../programs/mistral-vibe.md): 3 options
+- [programs.mods](../programs/mods.md): 6 options
+- [programs.moor](../programs/moor.md): 4 options
+- [programs.mpv](../programs/mpv.md): 11 options
+- [programs.mpvpaper](../programs/mpvpaper.md): 4 options
+- [programs.mr](../programs/mr.md): 3 options
+- [programs.msmtp](../programs/msmtp.md): 3 options
+- [programs.mu](../programs/mu.md): 3 options
+- [programs.mujmap](../programs/mujmap.md): 2 options
+- [programs.mullvad-vpn](../programs/mullvad-vpn.md): 3 options
+- [programs.mypy](../programs/mypy.md): 3 options
+- [programs.navi](../programs/navi.md): 6 options
+- [programs.ncmpcpp](../programs/ncmpcpp.md): 7 options
+- [programs.ncspot](../programs/ncspot.md): 3 options
+- [programs.ne](../programs/ne.md): 7 options
+- [programs.neomutt](../programs/neomutt.md): 25 options
+- [programs.neovide](../programs/neovide.md): 3 options
+- [programs.neovim](../programs/neovim.md): 42 options
+- [programs.newsboat](../programs/newsboat.md): 17 options
+- [programs.nh](../programs/nh.md): 9 options
+- [programs.nheko](../programs/nheko.md): 3 options
+- [programs.ninjabrain-bot](../programs/ninjabrain-bot.md): 3 options
+- [programs.nix-index](../programs/nix-index.md): 6 options
+- [programs.nix-init](../programs/nix-init.md): 3 options
+- [programs.nix-search-tv](../programs/nix-search-tv.md): 4 options
+- [programs.nix-your-shell](../programs/nix-your-shell.md): 7 options
+- [programs.nnn](../programs/nnn.md): 12 options
+- [programs.noctalia](../programs/noctalia.md): 6 options
+- [programs.nom](../programs/nom.md): 3 options
+- [programs.noti](../programs/noti.md): 3 options
+- [programs.notmuch](../programs/notmuch.md): 6 options
+- [programs.npm](../programs/npm.md): 3 options
+- [programs.numbat](../programs/numbat.md): 4 options
+- [programs.nushell](../programs/nushell.md): 21 options
+- [programs.nvchecker](../programs/nvchecker.md): 6 options
+- [programs.nyxt](../programs/nyxt.md): 3 options
+- [programs.obs-studio](../programs/obs-studio.md): 3 options
+- [programs.obsidian](../programs/obsidian.md): 56 options
+- [programs.offlineimap](../programs/offlineimap.md): 6 options
+- [programs.oh-my-posh](../programs/oh-my-posh.md): 9 options
+- [programs.omniwm](../programs/omniwm.md): 5 options
+- [programs.onagre](../programs/onagre.md): 3 options
+- [programs.onedrive](../programs/onedrive.md): 3 options
+- [programs.onlyoffice](../programs/onlyoffice.md): 3 options
+- [programs.opam](../programs/opam.md): 5 options
+- [programs.opencode](../programs/opencode.md): 21 options
+- [programs.openstackclient](../programs/openstackclient.md): 4 options
+- [programs.opkssh](../programs/opkssh.md): 3 options
+- [programs.oyui](../programs/oyui.md): 5 options
+- [programs.pandoc](../programs/pandoc.md): 7 options
+- [programs.papis](../programs/papis.md): 7 options
+- [programs.parallel](../programs/parallel.md): 3 options
+- [programs.password-store](../programs/password-store.md): 3 options
+- [programs.patdiff](../programs/patdiff.md): 3 options
+- [programs.pay-respects](../programs/pay-respects.md): 8 options
+- [programs.pazi](../programs/pazi.md): 5 options
+- [programs.pet](../programs/pet.md): 10 options
+- [programs.pgcli](../programs/pgcli.md): 3 options
+- [programs.pi-coding-agent](../programs/pi-coding-agent.md): 10 options
+- [programs.pianobar](../programs/pianobar.md): 5 options
+- [programs.pidgin](../programs/pidgin.md): 3 options
+- [programs.pimsync](../programs/pimsync.md): 3 options
+- [programs.pistol](../programs/pistol.md): 6 options
+- [programs.piston-cli](../programs/piston-cli.md): 3 options
+- [programs.pls](../programs/pls.md): 5 options
+- [programs.pnpm](../programs/pnpm.md): 3 options
+- [programs.poetry](../programs/poetry.md): 3 options
+- [programs.pomo](../programs/pomo.md): 3 options
+- [programs.positron](../programs/positron.md): 20 options
+- [programs.posting](../programs/posting.md): 4 options
+- [programs.powerline-go](../programs/powerline-go.md): 8 options
+- [programs.pqiv](../programs/pqiv.md): 4 options
+- [programs.prismlauncher](../programs/prismlauncher.md): 8 options
+- [programs.ptyxis](../programs/ptyxis.md): 3 options
+- [programs.pubs](../programs/pubs.md): 3 options
+- [programs.pyenv](../programs/pyenv.md): 6 options
+- [programs.pylint](../programs/pylint.md): 3 options
+- [programs.pyradio](../programs/pyradio.md): 14 options
+- [programs.pywal](../programs/pywal.md): 2 options
+- [programs.qalculate](../programs/qalculate.md): 3 options
+- [programs.qcal](../programs/qcal.md): 3 options
+- [programs.quickshell](../programs/quickshell.md): 6 options
+- [programs.qutebrowser](../programs/qutebrowser.md): 13 options
+- [programs.radare2](../programs/radare2.md): 5 options
+- [programs.radicle](../programs/radicle.md): 12 options
+- [programs.radio-active](../programs/radio-active.md): 4 options
+- [programs.radio-cli](../programs/radio-cli.md): 3 options
+- [programs.ranger](../programs/ranger.md): 13 options
+- [programs.rbenv](../programs/rbenv.md): 8 options
+- [programs.rbw](../programs/rbw.md): 8 options
+- [programs.rclone](../programs/rclone.md): 19 options
+- [programs.readest](../programs/readest.md): 3 options
+- [programs.readline](../programs/readline.md): 5 options
+- [programs.rectangle](../programs/rectangle.md): 6 options
+- [programs.retext](../programs/retext.md): 3 options
+- [programs.retroarch](../programs/retroarch.md): 7 options
+- [programs.riff](../programs/riff.md): 4 options
+- [programs.rio](../programs/rio.md): 4 options
+- [programs.ripasso](../programs/ripasso.md): 3 options
+- [programs.ripgrep](../programs/ripgrep.md): 3 options
+- [programs.ripgrep-all](../programs/ripgrep-all.md): 13 options
+- [programs.rizin](../programs/rizin.md): 4 options
+- [programs.rmpc](../programs/rmpc.md): 4 options
+- [programs.rofi](../programs/rofi.md): 7 options
+- [programs.rtorrent](../programs/rtorrent.md): 3 options
+- [programs.ruff](../programs/ruff.md): 3 options
+- [programs.sagemath](../programs/sagemath.md): 5 options
+- [programs.sapling](../programs/sapling.md): 6 options
+- [programs.satty](../programs/satty.md): 3 options
+- [programs.sbt](../programs/sbt.md): 14 options
+- [programs.scmpuff](../programs/scmpuff.md): 6 options
+- [programs.screen](../programs/screen.md): 3 options
+- [programs.script-directory](../programs/script-directory.md): 3 options
+- [programs.secretspec](../programs/secretspec.md): 3 options
+- [programs.senpai](../programs/senpai.md): 7 options
+- [programs.sesh](../programs/sesh.md): 9 options
+- [programs.sftpman](../programs/sftpman.md): 13 options
+- [programs.sheldon](../programs/sheldon.md): 6 options
+- [programs.sherlock](../programs/sherlock.md): 8 options
+- [programs.sioyek](../programs/sioyek.md): 5 options
+- [programs.sketchybar](../programs/sketchybar.md): 15 options
+- [programs.skim](../programs/skim.md): 12 options
+- [programs.sm64ex](../programs/sm64ex.md): 6 options
+- [programs.smug](../programs/smug.md): 19 options
+- [programs.spotify-player](../programs/spotify-player.md): 6 options
+- [programs.sqls](../programs/sqls.md): 3 options
+- [programs.ssh](../programs/ssh.md): 8 options
+- [programs.starship](../programs/starship.md): 15 options
+- [programs.streamlink](../programs/streamlink.md): 6 options
+- [programs.stylua](../programs/stylua.md): 3 options
+- [programs.superfile](../programs/superfile.md): 11 options
+- [programs.swappy](../programs/swappy.md): 3 options
+- [programs.sway-easyfocus](../programs/sway-easyfocus.md): 3 options
+- [programs.swayimg](../programs/swayimg.md): 3 options
+- [programs.swaylock](../programs/swaylock.md): 3 options
+- [programs.swayr](../programs/swayr.md): 6 options
+- [programs.t3code](../programs/t3code.md): 12 options
+- [programs.taskwarrior](../programs/taskwarrior.md): 6 options
+- [programs.tealdeer](../programs/tealdeer.md): 7 options
+- [programs.television](../programs/television.md): 10 options
+- [programs.terminator](../programs/terminator.md): 3 options
+- [programs.termite](../programs/termite.md): 42 options
+- [programs.tex-fmt](../programs/tex-fmt.md): 3 options
+- [programs.texlive](../programs/texlive.md): 4 options
+- [programs.thunderbird](../programs/thunderbird.md): 40 options
+- [programs.timidity](../programs/timidity.md): 4 options
+- [programs.tint2](../programs/tint2.md): 3 options
+- [programs.tiny](../programs/tiny.md): 3 options
+- [programs.tirith](../programs/tirith.md): 7 options
+- [programs.tmate](../programs/tmate.md): 7 options
+- [programs.tmux](../programs/tmux.md): 29 options
+- [programs.todoman](../programs/todoman.md): 4 options
+- [programs.tofi](../programs/tofi.md): 3 options
+- [programs.topgrade](../programs/topgrade.md): 3 options
+- [programs.translate-shell](../programs/translate-shell.md): 3 options
+- [programs.tray-tui](../programs/tray-tui.md): 3 options
+- [programs.trippy](../programs/trippy.md): 4 options
+- [programs.ttyper](../programs/ttyper.md): 3 options
+- [programs.tuicr](../programs/tuicr.md): 4 options
+- [programs.twitch-tui](../programs/twitch-tui.md): 3 options
+- [programs.ty](../programs/ty.md): 3 options
+- [programs.urxvt](../programs/urxvt.md): 18 options
+- [programs.uv](../programs/uv.md): 8 options
+- [programs.vdirsyncer](../programs/vdirsyncer.md): 3 options
+- [programs.vesktop](../programs/vesktop.md): 9 options
+- [programs.vicinae](../programs/vicinae.md): 11 options
+- [programs.vifm](../programs/vifm.md): 3 options
+- [programs.vim](../programs/vim.md): 7 options
+- [programs.vim-vint](../programs/vim-vint.md): 3 options
+- [programs.vinegar](../programs/vinegar.md): 3 options
+- [programs.visidata](../programs/visidata.md): 3 options
+- [programs.vivaldi](../programs/vivaldi.md): 1 option
+- [programs.vivid](../programs/vivid.md): 10 options
+- [programs.vscode](../programs/vscode.md): 23 options
+- [programs.vscodium](../programs/vscodium.md): 20 options
+- [programs.w3m](../programs/w3m.md): 19 options
+- [programs.wallust](../programs/wallust.md): 3 options
+- [programs.warp-terminal](../programs/warp-terminal.md): 14 options
+- [programs.watson](../programs/watson.md): 6 options
+- [programs.waveterm](../programs/waveterm.md): 5 options
+- [programs.waybar](../programs/waybar.md): 8 options
+- [programs.waylogout](../programs/waylogout.md): 3 options
+- [programs.wezterm](../programs/wezterm.md): 7 options
+- [programs.windsurf](../programs/windsurf.md): 20 options
+- [programs.wiremix](../programs/wiremix.md): 3 options
+- [programs.wleave](../programs/wleave.md): 4 options
+- [programs.wlogout](../programs/wlogout.md): 11 options
+- [programs.wlr-which-key](../programs/wlr-which-key.md): 4 options
+- [programs.wofi](../programs/wofi.md): 4 options
+- [programs.workstyle](../programs/workstyle.md): 6 options
+- [programs.worktrunk](../programs/worktrunk.md): 13 options
+- [programs.xmobar](../programs/xmobar.md): 3 options
+- [programs.xplr](../programs/xplr.md): 4 options
+- [programs.yambar](../programs/yambar.md): 5 options
+- [programs.yarn](../programs/yarn.md): 2 options
+- [programs.yazi](../programs/yazi.md): 18 options
+- [programs.yofi](../programs/yofi.md): 4 options
+- [programs.yopass](../programs/yopass.md): 3 options
+- [programs.yt-dlp](../programs/yt-dlp.md): 4 options
+- [programs.z-lua](../programs/z-lua.md): 7 options
+- [programs.zapzap](../programs/zapzap.md): 3 options
+- [programs.zathura](../programs/zathura.md): 5 options
+- [programs.zed-editor](../programs/zed-editor.md): 16 options
+- [programs.zellij](../programs/zellij.md): 12 options
+- [programs.zk](../programs/zk.md): 4 options
+- [programs.zoxide](../programs/zoxide.md): 7 options
+- [programs.zsh](../programs/zsh.md): 122 options
+
+## Options under qt
+
+- [qt](../qt.md): 15 options
+
+## Options under services
+
+- [services.activitywatch](../services/activitywatch.md): 11 options
+- [services.amberol](../services/amberol.md): 4 options
+- [services.arrpc](../services/arrpc.md): 3 options
+- [services.autorandr](../services/autorandr.md): 5 options
+- [services.autotiling](../services/autotiling.md): 4 options
+- [services.avizo](../services/avizo.md): 3 options
+- [services.awww](../services/awww.md): 3 options
+- [services.batsignal](../services/batsignal.md): 3 options
+- [services.betterlockscreen](../services/betterlockscreen.md): 4 options
+- [services.blanket](../services/blanket.md): 2 options
+- [services.blueman-applet](../services/blueman-applet.md): 3 options
+- [services.borgmatic](../services/borgmatic.md): 2 options
+- [services.cachix-agent](../services/cachix-agent.md): 7 options
+- [services.caffeine](../services/caffeine.md): 2 options
+- [services.cbatticon](../services/cbatticon.md): 10 options
+- [services.clipcat](../services/clipcat.md): 7 options
+- [services.cliphist](../services/cliphist.md): 6 options
+- [services.clipman](../services/clipman.md): 4 options
+- [services.clipmenu](../services/clipmenu.md): 3 options
+- [services.clipse](../services/clipse.md): 5 options
+- [services.colima](../services/colima.md): 19 options
+- [services.comodoro](../services/comodoro.md): 5 options
+- [services.conky](../services/conky.md): 3 options
+- [services.copyq](../services/copyq.md): 5 options
+- [services.darkman](../services/darkman.md): 6 options
+- [services.davmail](../services/davmail.md): 4 options
+- [services.devilspie2](../services/devilspie2.md): 3 options
+- [services.dropbox](../services/dropbox.md): 3 options
+- [services.dunst](../services/dunst.md): 9 options
+- [services.dwm-status](../services/dwm-status.md): 4 options
+- [services.easyeffects](../services/easyeffects.md): 7 options
+- [services.elephant](../services/elephant.md): 3 options
+- [services.emacs](../services/emacs.md): 8 options
+- [services.espanso](../services/espanso.md): 7 options
+- [services.etesync-dav](../services/etesync-dav.md): 4 options
+- [services.exo](../services/exo.md): 4 options
+- [services.flameshot](../services/flameshot.md): 3 options
+- [services.fluidsynth](../services/fluidsynth.md): 5 options
+- [services.fnott](../services/fnott.md): 5 options
+- [services.fusuma](../services/fusuma.md): 4 options
+- [services.gammastep](../services/gammastep.md): 12 options
+- [services.getmail](../services/getmail.md): 3 options
+- [services.git-sync](../services/git-sync.md): 7 options
+- [services.glance](../services/glance.md): 3 options
+- [services.gnome-keyring](../services/gnome-keyring.md): 3 options
+- [services.gpg-agent](../services/gpg-agent.md): 19 options
+- [services.grobi](../services/grobi.md): 3 options
+- [services.gromit-mpx](../services/gromit-mpx.md): 13 options
+- [services.home-manager](../services/home-manager.md): 11 options
+- [services.hound](../services/hound.md): 6 options
+- [services.hypridle](../services/hypridle.md): 5 options
+- [services.hyprlauncher](../services/hyprlauncher.md): 3 options
+- [services.hyprpaper](../services/hyprpaper.md): 5 options
+- [services.hyprpolkitagent](../services/hyprpolkitagent.md): 2 options
+- [services.hyprscratch](../services/hyprscratch.md): 4 options
+- [services.hyprshell](../services/hyprshell.md): 7 options
+- [services.hyprsunset](../services/hyprsunset.md): 6 options
+- [services.imapnotify](../services/imapnotify.md): 3 options
+- [services.jankyborders](../services/jankyborders.md): 5 options
+- [services.jellyfin-mpv-shim](../services/jellyfin-mpv-shim.md): 5 options
+- [services.kanshi](../services/kanshi.md): 26 options
+- [services.kbfs](../services/kbfs.md): 4 options
+- [services.kdeconnect](../services/kdeconnect.md): 3 options
+- [services.keybase](../services/keybase.md): 2 options
+- [services.keynav](../services/keynav.md): 3 options
+- [services.librespot](../services/librespot.md): 5 options
+- [services.lieer](../services/lieer.md): 1 option
+- [services.linux-wallpaperengine](../services/linux-wallpaperengine.md): 16 options
+- [services.listenbrainz-mpd](../services/listenbrainz-mpd.md): 3 options
+- [services.local-ai](../services/local-ai.md): 3 options
+- [services.lorri](../services/lorri.md): 5 options
+- [services.ludusavi](../services/ludusavi.md): 6 options
+- [services.lxqt-policykit-agent](../services/lxqt-policykit-agent.md): 2 options
+- [services.macos-remap-keys](../services/macos-remap-keys.md): 3 options
+- [services.mako](../services/mako.md): 4 options
+- [services.mbsync](../services/mbsync.md): 7 options
+- [services.megasync](../services/megasync.md): 3 options
+- [services.mopidy](../services/mopidy.md): 4 options
+- [services.mpd](../services/mpd.md): 13 options
+- [services.mpd-discord-rpc](../services/mpd-discord-rpc.md): 3 options
+- [services.mpd-mpris](../services/mpd-mpris.md): 9 options
+- [services.mpdris2](../services/mpdris2.md): 3 options
+- [services.mpdris2-rs](../services/mpdris2-rs.md): 9 options
+- [services.mpdscribble](../services/mpdscribble.md): 12 options
+- [services.mpris-proxy](../services/mpris-proxy.md): 2 options
+- [services.muchsync](../services/muchsync.md): 11 options
+- [services.network-manager-applet](../services/network-manager-applet.md): 2 options
+- [services.nextcloud-client](../services/nextcloud-client.md): 3 options
+- [services.notify-osd](../services/notify-osd.md): 2 options
+- [services.nvibrant](../services/nvibrant.md): 4 options
+- [services.ollama](../services/ollama.md): 6 options
+- [services.openlinkhub](../services/openlinkhub.md): 20 options
+- [services.opensnitch-ui](../services/opensnitch-ui.md): 2 options
+- [services.osmscout-server](../services/osmscout-server.md): 5 options
+- [services.owncloud-client](../services/owncloud-client.md): 2 options
+- [services.pantalaimon](../services/pantalaimon.md): 3 options
+- [services.parcellite](../services/parcellite.md): 3 options
+- [services.pass-secret-service](../services/pass-secret-service.md): 3 options
+- [services.pasystray](../services/pasystray.md): 3 options
+- [services.pbgopy](../services/pbgopy.md): 4 options
+- [services.picom](../services/picom.md): 20 options
+- [services.pimsync](../services/pimsync.md): 4 options
+- [services.pipewire](../services/pipewire.md): 13 options
+- [services.pizauth](../services/pizauth.md): 12 options
+- [services.plan9port](../services/plan9port.md): 3 options
+- [services.playerctld](../services/playerctld.md): 2 options
+- [services.plex-mpv-shim](../services/plex-mpv-shim.md): 4 options
+- [services.podman](../services/podman.md): 103 options
+- [services.polkit-gnome](../services/polkit-gnome.md): 2 options
+- [services.polybar](../services/polybar.md): 6 options
+- [services.poweralertd](../services/poweralertd.md): 3 options
+- [services.proton-pass-agent](../services/proton-pass-agent.md): 4 options
+- [services.protonmail-bridge](../services/protonmail-bridge.md): 4 options
+- [services.psd](../services/psd.md): 6 options
+- [services.pueue](../services/pueue.md): 3 options
+- [services.pulseeffects](../services/pulseeffects.md): 3 options
+- [services.radicle](../services/radicle.md): 6 options
+- [services.random-background](../services/random-background.md): 6 options
+- [services.recoll](../services/recoll.md): 5 options
+- [services.redshift](../services/redshift.md): 12 options
+- [services.remmina](../services/remmina.md): 5 options
+- [services.rescrobbled](../services/rescrobbled.md): 3 options
+- [services.restic](../services/restic.md): 25 options
+- [services.rsibreak](../services/rsibreak.md): 2 options
+- [services.safeeyes](../services/safeeyes.md): 2 options
+- [services.screen-locker](../services/screen-locker.md): 11 options
+- [services.sctd](../services/sctd.md): 3 options
+- [services.shikane](../services/shikane.md): 3 options
+- [services.shpool](../services/shpool.md): 4 options
+- [services.signaturepdf](../services/signaturepdf.md): 4 options
+- [services.skhd](../services/skhd.md): 5 options
+- [services.snixembed](../services/snixembed.md): 3 options
+- [services.spotifyd](../services/spotifyd.md): 3 options
+- [services.ssh-agent](../services/ssh-agent.md): 5 options
+- [services.ssh-tpm-agent](../services/ssh-tpm-agent.md): 4 options
+- [services.stalonetray](../services/stalonetray.md): 4 options
+- [services.status-notifier-watcher](../services/status-notifier-watcher.md): 2 options
+- [services.swayidle](../services/swayidle.md): 13 options
+- [services.swaync](../services/swaync.md): 4 options
+- [services.swayosd](../services/swayosd.md): 4 options
+- [services.sxhkd](../services/sxhkd.md): 5 options
+- [services.syncthing](../services/syncthing.md): 38 options
+- [services.syshud](../services/syshud.md): 4 options
+- [services.systembus-notify](../services/systembus-notify.md): 2 options
+- [services.taffybar](../services/taffybar.md): 2 options
+- [services.tahoe-lafs](../services/tahoe-lafs.md): 2 options
+- [services.tailscale-systray](../services/tailscale-systray.md): 3 options
+- [services.taskwarrior-sync](../services/taskwarrior-sync.md): 3 options
+- [services.tldr-update](../services/tldr-update.md): 3 options
+- [services.tomat](../services/tomat.md): 3 options
+- [services.trayer](../services/trayer.md): 3 options
+- [services.trayscale](../services/trayscale.md): 3 options
+- [services.twmn](../services/twmn.md): 3 options
+- [services.udiskie](../services/udiskie.md): 6 options
+- [services.unclutter](../services/unclutter.md): 5 options
+- [services.unison](../services/unison.md): 6 options
+- [services.vdirsyncer](../services/vdirsyncer.md): 5 options
+- [services.volnoti](../services/volnoti.md): 2 options
+- [services.voxtype](../services/voxtype.md): 8 options
+- [services.walker](../services/walker.md): 9 options
+- [services.way-displays](../services/way-displays.md): 4 options
+- [services.wayle](../services/wayle.md): 4 options
+- [services.wayvnc](../services/wayvnc.md): 7 options
+- [services.wbg](../services/wbg.md): 4 options
+- [services.wl-clip-persist](../services/wl-clip-persist.md): 5 options
+- [services.wlsunset](../services/wlsunset.md): 12 options
+- [services.wluma](../services/wluma.md): 5 options
+- [services.wob](../services/wob.md): 4 options
+- [services.wpaperd](../services/wpaperd.md): 3 options
+- [services.xcape](../services/xcape.md): 4 options
+- [services.xembed-sni-proxy](../services/xembed-sni-proxy.md): 2 options
+- [services.xidlehook](../services/xidlehook.md): 11 options
+- [services.xscreensaver](../services/xscreensaver.md): 3 options
+- [services.xsettingsd](../services/xsettingsd.md): 3 options
+- [services.xsuspender](../services/xsuspender.md): 4 options
+- [services.yubikey-agent](../services/yubikey-agent.md): 2 options
+
+## Options under specialisation
+
+- [specialisation](../specialisation.md): 2 options
+
+## Options under sshAuthSock
+
+- [sshAuthSock](../sshAuthSock.md): 6 options
+
+## Options under systemd
+
+- [systemd](../systemd.md): 39 options
+
+## Options under targets
+
+- [targets](../targets.md): 84 options
+
+## Options under uninstall
+
+- [uninstall](../uninstall.md): 1 option
+
+## Options under vdirsyncer
+
+- [vdirsyncer](../vdirsyncer.md): 22 options
+
+## Options under wayland
+
+- [wayland.systemd](../wayland/systemd.md): 1 option
+- [wayland.windowManager](../wayland/windowManager.md): 73 options
+  - [wayland.windowManager.sway](../wayland/windowManager/sway.md): 114 options
+
+## Options under xdg
+
+- [xdg](../xdg.md): 100 options
+
+## Options under xfconf
+
+- [xfconf](../xfconf.md): 1 option
+
+## Options under xresources
+
+- [xresources](../xresources.md): 3 options
+
+## Options under xsession
+
+- [xsession](../xsession.md): 6 options
+  - [xsession.numlock](../xsession/numlock.md): 1 option
+  - [xsession.windowManager](../xsession/windowManager.md): 68 options
+    - [xsession.windowManager.i3](../xsession/windowManager/i3.md): 88 options

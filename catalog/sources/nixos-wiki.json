@@ -1,0 +1,16 @@
+{
+  "id": "nixos-wiki",
+  "name": "NixOS Wiki",
+  "homepage": "https://wiki.nixos.org/",
+  "license": "MIT",
+  "kind": "wiki",
+  "official": true,
+  "description": "The official NixOS wiki: guides by the community for Nix, Nixpkgs and NixOS, about installing, hardware, desktops, programs, programming languages, servers and what to do when something fails.",
+  "attribution": "NixOS Wiki contributors; copyright NixOS Foundation and contributors. The record of who wrote a page is its history on the wiki: the page's url with ?action=history behind it.",
+  "changes": "Converted from MediaWiki markup to Markdown and front matter added. Templates are worked out and links adjusted. Left out: navigation, translation marks, headings with nothing under them, and pictures (a picture leaves a link to its file on the wiki; an icon or a logo leaves nothing). Numbered steps that the wiki starts again at 1 after a code block are numbered on. The words themselves are unchanged.",
+  "upstream": "https://wiki.nixos.org/wikidump.xml.zst",
+  "revision": "oldid-36145",
+  "date": "2026-12-29",
+  "pages": 947,
+  "bytes": 4425199
+}

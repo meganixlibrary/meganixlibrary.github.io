@@ -1,0 +1,16 @@
+{
+  "id": "uwsm",
+  "name": "UWSM",
+  "homepage": "https://github.com/Vladimir-csp/uwsm",
+  "license": "MIT",
+  "kind": "desktop",
+  "official": true,
+  "description": "Universal Wayland Session Manager: starting a Wayland compositor (Hyprland, Sway, niri, labwc) as a systemd user session, with environment handling, XDG autostart and applications as units. Describes version 0.27.2, the one in NixOS 26.11.",
+  "attribution": "Vladimir-csp and the uwsm contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/Vladimir-csp/uwsm.git",
+  "revision": "05da94b3da620ebd41432eba5eac6c81354e30fa",
+  "date": "2026-11-09",
+  "pages": 1,
+  "bytes": 47497
+}

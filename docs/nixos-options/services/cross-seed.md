@@ -1,0 +1,223 @@
+---
+title: "services.cross-seed"
+source: "nixos-options"
+url: "https://search.nixos.org/options?channel=26.11&query=services.cross-seed"
+license: "MIT"
+options: 13
+---
+
+# services.cross-seed
+
+## `services.cross-seed.enable`
+
+Whether to enable cross-seed.
+
+**Type:** `boolean`
+
+**Default:**
+
+```nix
+false
+```
+
+**Example:**
+
+```nix
+true
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.package`
+
+The cross-seed package to use.
+
+**Type:** `package`
+
+**Default:**
+
+```nix
+pkgs.cross-seed
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.configDir`
+
+Cross-seed config directory
+
+**Type:** `absolute path`
+
+**Default:**
+
+```nix
+"/var/lib/cross-seed"
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.group`
+
+Group to run cross-seed as.
+
+**Type:** `string`
+
+**Default:**
+
+```nix
+"cross-seed"
+```
+
+**Example:**
+
+```nix
+"torrents"
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settings`
+
+Configuration options for cross-seed.
+
+Secrets should not be set in this option, as they will be available in the Nix store. For secrets, please use settingsFile.
+
+For more details, see [the cross-seed documentation](https://www.cross-seed.org/docs/basics/options).
+
+**Type:** `open submodule of (JSON value)`
+
+**Default:**
+
+```nix
+{ }
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settings.dataDirs`
+
+Paths to be searched for matching data.
+
+If you use Injection, cross-seed will use the specified linkType to create a link to the original file in the linkDirs.
+
+If linkType is hardlink, these must be on the same volume as the data.
+
+**Type:** `list of absolute path`
+
+**Default:**
+
+```nix
+[ ]
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settings.linkDirs`
+
+List of directories where cross-seed will create links.
+
+If linkType is hardlink, these must be on the same volume as the data.
+
+**Type:** `list of absolute path`
+
+**Default:**
+
+```nix
+[ ]
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settings.outputDir`
+
+Directory where cross-seed will place torrent files it finds.
+
+**Type:** `null or absolute path`
+
+**Default:**
+
+```nix
+"\${cfg.configDir}/output"
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settings.port`
+
+Port the cross-seed daemon listens on.
+
+**Type:** `16 bit unsigned integer; between 0 and 65535 (both inclusive)`
+
+**Default:**
+
+```nix
+2468
+```
+
+**Example:**
+
+```nix
+3000
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settings.torrentDir`
+
+Directory containing torrent files, or if you're using a torrent client integration and injection - your torrent client's .torrent file store/cache.
+
+**Type:** `null or absolute path`
+
+**Default:**
+
+```nix
+null
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.settingsFile`
+
+Path to a JSON file containing settings that will be merged with the settings option. This is suitable for storing secrets, as they will not be exposed on the Nix store.
+
+**Type:** `null or absolute path`
+
+**Default:**
+
+```nix
+null
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.useGenConfigDefaults`
+
+Whether to use the option defaults from the configuration generated by `cross-seed gen-config`.
+
+Those are the settings recommended by the project, and can be inspected from their [template file](https://github.com/cross-seed/cross-seed/blob/master/src/config.template.cjs).
+
+Settings set in [`services.cross-seed.settings`](#servicescross-seedsettings) and [`services.cross-seed.settingsFile`](#servicescross-seedsettingsfile) will override the ones from this option.
+
+**Type:** `boolean`
+
+**Default:**
+
+```nix
+false
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)
+
+## `services.cross-seed.user`
+
+User to run cross-seed as.
+
+**Type:** `string`
+
+**Default:**
+
+```nix
+"cross-seed"
+```
+
+**Declared in:** [nixos/modules/services/torrent/cross-seed.nix](https://github.com/NixOS/nixpkgs/blob/2b3e32f383b898dd2d63f0133062d3f176925674/nixos/modules/services/torrent/cross-seed.nix)

@@ -1,0 +1,51 @@
+---
+title: "systemd.service(5): Options: Type="
+source: "systemd-man"
+url: "https://www.freedesktop.org/software/systemd/man/262/systemd.service.html#Type="
+license: "LGPL-2.1-or-later"
+summary: "Service unit configuration"
+part_of: "systemd.service.5/options.md"
+---
+
+# systemd.service(5): Options: Type=
+
+Configures the mechanism via which the service notifies the manager that the service start-up has finished. One of `simple`, `exec`, `forking`, `oneshot`, `dbus`, `notify`, `notify-reload`, or `idle`:
+
+- If set to `simple` (the default if `ExecStart=` is specified but neither `Type=` nor `BusName=` are, and credentials are not used), the service manager will consider the unit started immediately after the main service process has been forked off (i.e. immediately after `fork()`, and before various process attributes have been configured and in particular before the new process has called `execve()` to invoke the actual service binary). Typically, `Type=``exec` is the better choice, see below.
+
+  It is expected that the process configured with `ExecStart=` is the main process of the service. In this mode, if the process offers functionality to other processes on the system, its communication channels should be installed before the service is started up (e.g. sockets set up by systemd, via socket activation), as the service manager will immediately proceed starting follow-up units, right after creating the main service process, and before executing the service's binary. Note that this means `systemctl start` command lines for `simple` services will report success even if the service's binary cannot be invoked successfully (for example because the selected `User=` does not exist, or the service binary is missing).
+
+- The `exec` type is similar to `simple`, but the service manager will consider the unit started immediately after the main service binary has been executed. The service manager will delay starting of follow-up units until that point. (Or in other words: `simple` proceeds with further jobs right after `fork()` returns, while `exec` will not proceed before both `fork()` and `execve()` in the service process succeeded.) Note that this means `systemctl start` command lines for `exec` services will report failure when the service's binary cannot be invoked successfully (for example because the selected `User=` does not exist, or the service binary is missing). This type is implied if credentials are used (refer to `LoadCredential=` in [systemd.exec(5)](../../systemd.exec.5.md) for details).
+
+- If set to `forking`, the manager will consider the unit started immediately after the binary that forked off by the manager exits. *The use of this type is discouraged, use `notify`, `notify-reload`, or `dbus` instead.*
+
+  It is expected that the process configured with `ExecStart=` will call `fork()` as part of its start-up. The parent process is expected to exit when start-up is complete and all communication channels are set up. The child continues to run as the main service process, and the service manager will consider the unit started when the parent process exits. This is the behavior of traditional UNIX services. If this setting is used, it is recommended to also use the `PIDFile=` option, so that systemd can reliably identify the main process of the service. The manager will proceed with starting follow-up units after the parent process exits.
+
+- Behavior of `oneshot` is similar to `exec`; however, the service manager will consider the unit up after the main process exits. It will then start follow-up units. `RemainAfterExit=` is particularly useful for this type of service. `Type=``oneshot` is the implied default if neither `Type=` nor `ExecStart=` are specified. Note that if this option is used without `RemainAfterExit=` the service will never enter `active` unit state, but will directly transition from `activating` to `deactivating` or `dead`, since no process is configured that shall run continuously. In particular this means that after a service of this type ran (and which has `RemainAfterExit=` not set) it will not show up as started afterwards, but as dead.
+
+- Behavior of `dbus` is similar to `simple`; however, units of this type must have the `BusName=` specified and the service manager will consider the unit up when the specified bus name has been acquired. This type is the default if `BusName=` is specified.
+
+  Service units with this option configured implicitly gain dependencies on the `dbus.socket` unit. A service unit of this type is considered to be in the activating state until the specified bus name is acquired. It is considered activated while the bus name is taken. Once the bus name is released the service is considered being no longer functional which has the effect that the service manager attempts to terminate any remaining processes belonging to the service. Services that drop their bus name as part of their shutdown logic thus should be prepared to receive a `SIGTERM` (or whichever signal is configured in `KillSignal=`) as result.
+
+- Behavior of `notify` is similar to `exec`; however, it is expected that the service sends a `READY=1` notification message via [sd_notify(3)](../../sd_notify.3.md) or an equivalent call when it has finished starting up. systemd will proceed with starting follow-up units after this notification message has been sent. If this option is used, `NotifyAccess=` (see below) should be set to open access to the notification socket provided by systemd. If `NotifyAccess=` is missing or set to `none`, it will be forcibly set to `main`.
+
+  If the service supports reloading, and uses a signal to start the reload, using `notify-reload` instead is recommended.
+
+- Behavior of `notify-reload` is similar to `notify`, with one difference: the `SIGHUP` UNIX process signal is sent to the service's main process when the service is asked to reload and the manager will wait for a notification about the reload being finished.
+
+  When initiating the reload process the service is expected to reply with a notification message via [sd_notify(3)](../../sd_notify.3.md) that contains the `RELOADING=1` field in combination with `MONOTONIC_USEC=` set to the current monotonic time (i.e. `CLOCK_MONOTONIC` in [clock_gettime(2)](https://man7.org/linux/man-pages/man2/clock_gettime.2.html)) in μs, formatted as decimal string. Once reloading is complete another notification message must be sent, containing `READY=1`. Using this service type and implementing this reload protocol is an efficient alternative to providing an `ExecReload=` command for reloading of the service's configuration.
+
+  The signal to send can be tweaked via `ReloadSignal=`, see below.
+
+  For `notify-reload` services, systemd verifies that the service's main process has actually installed a handler for the configured reload signal (by default `SIGHUP`). This verification checks for both traditional signal handlers (via [sigaction(2)](https://man7.org/linux/man-pages/man2/sigaction.2.html)) and blocked signals that are typically handled via [signalfd(2)](https://man7.org/linux/man-pages/man2/signalfd.2.html). This verification is performed at two points:
+
+  1. When the service first sends `READY=1` during initial startup. If no signal handler is detected at this point, the service startup is aborted.
+  2. Immediately before sending the reload signal. If the handler is no longer present, systemd logs a warning but the reload signal is still sent.
+
+  This prevents accidentally starting services that lack the required signal handler. Services using `notify-reload` must install their reload signal handler before sending the initial `READY=1` notification.
+
+- Behavior of `idle` is very similar to `simple`; however, actual execution of the service program is delayed until all active jobs are dispatched. This may be used to avoid interleaving of output of shell services with the status output on the console. Note that this type is useful only to improve console output, it is not useful as a general unit ordering tool, and the effect of this service type is subject to a 5s timeout, after which the service program is invoked anyway.
+
+It is recommended to use `Type=``exec` for long-running services, as it ensures that process setup errors (e.g. errors such as a missing service executable, or missing user) are properly tracked. However, as this service type will not propagate the failures in the service's own startup code (as opposed to failures in the preparatory steps the service manager executes before `execve()`) and does not allow ordering of other units against completion of initialization of the service code itself (which for example is useful if clients need to connect to the service through some form of IPC, and the IPC channel is only established by the service itself — in contrast to doing this ahead of time through socket or bus activation or similar), it might not be sufficient for many cases. If so, `notify`, `notify-reload`, or `dbus` (the latter only in case the service provides a D-Bus interface) are the preferred options as they allow service program code to precisely schedule when to consider the service started up successfully and when to proceed with follow-up units. The `notify`/`notify-reload` service types require explicit support in the service codebase (as `sd_notify()` or an equivalent API needs to be invoked by the service at the appropriate time) — if it is not supported, then `forking` is an alternative: it supports the traditional heavy-weight UNIX service start-up protocol. Note that using any type other than `simple` possibly delays the boot process, as the service manager needs to wait for at least some service initialization to complete. (Also note it is generally not recommended to use `idle` or `oneshot` for long-running services.)
+
+Note that various service settings (e.g. `User=`, `Group=` through libc NSS) might result in "hidden" blocking IPC calls to other services when used. Sometimes it might be advisable to use the `simple` service type to ensure that the service manager's transaction logic is not affected by such potentially slow operations and hidden dependencies, as this is the only service type where the service manager will not wait for such service execution setup operations to complete before proceeding.

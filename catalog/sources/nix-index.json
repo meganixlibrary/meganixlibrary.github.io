@@ -1,0 +1,16 @@
+{
+  "id": "nix-index",
+  "name": "nix-index",
+  "homepage": "https://github.com/nix-community/nix-index",
+  "license": "BSD-3-Clause",
+  "kind": "ecosystem",
+  "official": true,
+  "description": "nix-index and nix-locate: find which Nixpkgs package has a file, and a command-not-found replacement for the shell. Describes version 0.1.11, the one in NixOS 26.11.",
+  "attribution": "Benno Fünfstück and the nix-index contributors",
+  "changes": "Converted to plain Markdown: front matter added; notes, tabs, collapsed sections and tables that were written in HTML or in the syntax of a site generator are written as Markdown; pictures, badges, menus and tables of contents are removed, and a picture with a description, or one that is what a table cell holds, is kept as a link to it; links are adjusted. The text itself is unchanged.",
+  "upstream": "https://github.com/nix-community/nix-index.git",
+  "revision": "6b5092fcffae5c5fe2d001afddad4f535355df63",
+  "date": "2026-07-02",
+  "pages": 1,
+  "bytes": 5065
+}
