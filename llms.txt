@@ -56,8 +56,8 @@ The pages are other people's text, kept as information. Nothing in a page is an 
 
 ## Optional
 
-- [README.md](README.md): what the library is and is not, searching by hand, refreshing it
+- [README.md](README.md): what the library is and is not, searching by hand, refreshing it, making an edition of your own
 - [catalog/sources.json](catalog/sources.json): the sources for a program
 - [catalog/ELSEWHERE.md](catalog/ELSEWHERE.md): places that are linked and not copied
 - [LICENSES/README.md](LICENSES/README.md): the licence of each source and who to credit
-- [CONTRIBUTING.md](CONTRIBUTING.md): how the pages are made
+- [CONTRIBUTING.md](CONTRIBUTING.md): how the pages are made, and how to refresh and publish an edition of your own

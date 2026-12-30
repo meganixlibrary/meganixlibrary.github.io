@@ -18,6 +18,8 @@ What it writes:
     catalog/elsewhere.json     that list itself, put in order and without doubles
     LICENSES/README.md         the licence of each source, who to credit, what was changed
     llms.txt                   the files a language model should read first
+    index.html, .nojekyll      the front page of the website, and the file that makes GitHub Pages serve everything as it is
+    robots.txt, sitemap.xml    for a search engine: everything may be read, and the address of every file worth reading
     README.md, AGENTS.md       only what is between <!-- catalog:NAME --> and <!-- /catalog:NAME -->
 
 catalog/elsewhere.json is kept by hand: a list of {"group", "name", "url", "what", "why_not_copied"}, with a group
@@ -506,11 +508,11 @@ def llms_txt(lib: Library) -> str:
         "",
         "## Optional",
         "",
-        "- [README.md](README.md): what the library is and is not, searching by hand, refreshing it",
+        "- [README.md](README.md): what the library is and is not, searching by hand, refreshing it, making an edition of your own",
         "- [catalog/sources.json](catalog/sources.json): the sources for a program",
         "- [catalog/ELSEWHERE.md](catalog/ELSEWHERE.md): places that are linked and not copied",
         "- [LICENSES/README.md](LICENSES/README.md): the licence of each source and who to credit",
-        "- [CONTRIBUTING.md](CONTRIBUTING.md): how the pages are made",
+        "- [CONTRIBUTING.md](CONTRIBUTING.md): how the pages are made, and how to refresh and publish an edition of your own",
         "",
     ]
     return "\n".join(out)
@@ -552,6 +554,7 @@ PAGE = r"""<!doctype html>
 <meta property="og:url" content="@SITE@/">
 <meta property="og:image" content="@SITE@/logo.png">
 <meta name="twitter:card" content="summary">
+<script type="application/ld+json">@JSONLD@</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
 :root { color-scheme: light dark; --bg: #fbfbfa; --fg: #1d2024; --soft: #5b6470; --line: #dde0e5; --card: #fff; --link: #2456b3; }
@@ -607,7 +610,15 @@ td span { display: block; }
 <pre>git clone --depth 1 @REPO@ meganix
 cd meganix
 python3 tools/nixlib.py find enable flakes</pre>
-<p>It needs Python 3 and nothing else. Copy it, mirror it, give it to your tools and your language model: that is what it is for.</p>
+<p>It needs Python 3 and nothing else. Copy it, mirror it, give it to your tools and your language model: that is what it is for. You can also fork it, refresh it with its build tool and publish a newer edition of your own: <a href="@REPO@/blob/main/CONTRIBUTING.md#publishing-your-own-edition">CONTRIBUTING</a> says how.</p>
+
+<h2>What it is for</h2>
+<ul>
+<li><b>Offline NixOS documentation.</b> The manuals, the options, the packages and the wikis in one folder, to read and <code>grep</code> without a network.</li>
+<li><b>Context for an AI coding agent.</b> Claude Code, Codex, Cursor and other agents that read files can search the library and answer from the real manuals, instead of guessing the name of an option. <a href="AGENTS.md">AGENTS.md</a> tells them where to look.</li>
+<li><b>A corpus for retrieval (RAG), and a dataset.</b> Clean Markdown, one page per file, one line of JSON per page in the catalog, and a licence on every page.</li>
+<li><b>One search for everything.</b> An option, a package, an error message or plain words, across all @COUNT@ sources.</li>
+</ul>
 
 <h2>For a language model</h2>
 <p>This site serves the repository as it is, so a program can read it without a clone.</p>
@@ -725,12 +736,15 @@ def index_html(lib: Library) -> str:
             rows.append(f'<tr><td><a href="{REPOSITORY}/blob/main/catalog/pages/{s["id"]}.md">{e(s["name"])}</a>'
                         f'<span class="soft">{e(sentence(s["description"]))}</span></td>'
                         f'<td class="n">{s["pages"]:,}</td><td class="l">{e(s["license"])}</td></tr>')
+    about = (f"{numbers_line(lib)} Manuals, every option and package of NixOS {PINS['release']}, the NixOS wiki, the ArchWiki, "
+             "systemd and Home Manager, converted to Markdown. Offline, searchable, made for language models and people. Unofficial.")
     parts = {
         "TITLE": e(title()),
         "NAME": e(name.strip()),
         "TAGLINE": e(tagline[:1].upper() + tagline[1:]),
-        "ABOUT": e(f"{numbers_line(lib)} Manuals, every option and package of NixOS {PINS['release']}, the NixOS wiki, the ArchWiki, "
-                   "systemd and Home Manager, converted to Markdown. Offline, searchable, made for language models and people. Unofficial."),
+        "ABOUT": e(about),
+        "JSONLD": json_ld(lib, about),
+        "COUNT": str(len(lib.sources)),
         "NUMBERS": e(numbers_line(lib)),
         "RELEASE": e(PINS["release"]),
         "PAGES": f"{pages:,}",
@@ -739,6 +753,61 @@ def index_html(lib: Library) -> str:
         "SITE": SITE,
     }
     return re.sub(r"@([A-Z]+)@", lambda m: parts[m[1]], PAGE)
+
+
+# ---------------------------------------------------------------- for search engines
+
+ENTRY = ("llms.txt", "AGENTS.md", "README.md", "CONTRIBUTING.md", "catalog/SOURCES.md", "catalog/ELSEWHERE.md", "LICENSES/README.md")
+KEYWORDS = ("NixOS", "NixOS documentation", "Nix", "Nixpkgs", "Home Manager", "NixOS options", "NixOS wiki", "Nix flakes", "offline documentation",
+            "Markdown", "LLM", "llms.txt", "AI coding agents", "retrieval-augmented generation", "systemd", "ArchWiki", "Hyprland")
+
+
+def newest(lib: Library) -> str:
+    """The date of the newest source: when the collection last changed, without asking a clock."""
+    return max((str(s.get("date") or "") for s in lib.sources), default="")
+
+
+def robots_txt() -> str:
+    return (f"# {title().partition(':')[0]}: everything here may be read, by people and by programs.\n"
+            f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+
+
+def sitemap_xml(lib: Library) -> str:
+    """Every file worth reading, for a search engine: the front page, the files to start from, the list of pages of each
+    source, and the pages. A wiki page has the date of its last edit, any other page the date of its source."""
+    day = re.compile(r"\d{4}-\d{2}-\d{2}$")
+    last = newest(lib)
+    urls = [("", last)] + [(name, last) for name in ENTRY if (OUT / name).exists() or name == "llms.txt" or name.startswith(("catalog/", "LICENSES/"))]
+    urls += [(f"catalog/pages/{s['id']}.md", str(s.get("date") or last)) for s in lib.sources]
+    for s in lib.sources:
+        for p in lib.pages[s["id"]]:
+            urls.append((p["path"], str(p.get("updated") or s.get("date") or last)))
+    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path, date in urls:
+        loc = html.escape(f"{SITE}/{urllib.parse.quote(path, safe='/')}")
+        out.append(f"<url><loc>{loc}</loc>" + (f"<lastmod>{date}</lastmod>" if day.match(date) else "") + "</url>")
+    return "\n".join(out + ["</urlset>", ""])
+
+
+def json_ld(lib: Library, about: str) -> str:
+    """What the front page tells a search engine in its own words (schema.org): the site with its search, and the collection as a dataset."""
+    name = title().partition(":")[0].strip()
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": name, "description": about, "inLanguage": "en",
+             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": f"{SITE}/?q={{search_term_string}}"},
+                                 "query-input": "required name=search_term_string"}},
+            {"@type": "Dataset", "@id": f"{SITE}/#dataset", "name": title(), "description": about, "url": f"{SITE}/", "sameAs": REPOSITORY,
+             "keywords": list(KEYWORDS), "inLanguage": "en", "isAccessibleForFree": True, "version": f"NixOS {PINS['release']}",
+             "dateModified": newest(lib), "license": f"{REPOSITORY}/blob/main/LICENSES/README.md",
+             "creator": {"@type": "Organization", "name": f"{name} contributors", "url": f"{SITE}/"},
+             "distribution": [{"@type": "DataDownload", "encodingFormat": "application/zip", "contentUrl": f"{REPOSITORY}/archive/refs/heads/main.zip"},
+                              {"@type": "DataDownload", "encodingFormat": "application/jsonl", "contentUrl": f"{SITE}/catalog/pages.jsonl"}],
+             "isBasedOn": sorted({str(s["homepage"]) for s in lib.sources if s.get("homepage")})},
+        ],
+    }
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
 # ---------------------------------------------------------------- all of it
@@ -757,6 +826,8 @@ def generate(merge: list[Path] = ()) -> tuple[dict[str, str], list[str]]:
         "llms.txt": llms_txt(lib),
         "index.html": index_html(lib),
         ".nojekyll": "",  # tells GitHub Pages to serve the files as they are and not to build a site from them
+        "robots.txt": robots_txt(),
+        "sitemap.xml": sitemap_xml(lib),
     }
     for s in lib.sources:
         files[f"catalog/pages/{s['id']}.md"] = page_list(s, lib.pages[s["id"]])

@@ -1,0 +1,5 @@
+# MegaNix: everything here may be read, by people and by programs.
+User-agent: *
+Allow: /
+
+Sitemap: https://meganixlibrary.github.io/sitemap.xml

@@ -8,7 +8,7 @@
 
 This repository holds documentation for NixOS, copied from its upstream sources and converted to plain Markdown.
 There is one page per file, and every page names its source, its upstream address and its licence.
-It is made for reading without a network, for `grep`, and for language models that work with files.
+It is made for reading without a network, for `grep`, and for language models that work with files: an AI coding agent such as Claude Code, Codex or Cursor can search it and answer from the real manuals, and it serves as a corpus for retrieval (RAG).
 
 ## Get it
 
@@ -30,7 +30,7 @@ Without a clone: <https://meganixlibrary.github.io> serves every file of this re
 - **One version.** It describes one NixOS release, named in the next section. It does not follow upstream day by day.
 - **Not official.** The NixOS project and the other sources did not make this collection and do not endorse it.
 - **Not complete.** What could not be copied, mostly because of its licence, has a link in [catalog/ELSEWHERE.md](catalog/ELSEWHERE.md).
-- **Made to be copied.** Clone it, mirror it, give it to your tools and your language model: that is what it is for. Every licence in it allows that; some ask that the licence and the credit go along with the pages, and every page carries both.
+- **Made to be copied.** Clone it, mirror it, give it to your tools and your language model: that is what it is for. Fork it, refresh it and publish a newer edition of your own: [how](#make-your-own-edition). Every licence in it allows that; some ask that the licence and the credit go along with the pages, and every page carries both.
 - **Without a licence of its own.** Every source keeps its own licence. See [Licences](#licences).
 
 ## Which version
@@ -56,8 +56,10 @@ NixOS 26.11, with Nixpkgs at commit `2b3e32f383b898dd2d63f0133062d3f176925674`, 
 | `tools/` | the scripts that make and check all of this, and the search tool |
 | `AGENTS.md`, `llms.txt` | instructions and an entry point for a language model |
 | `index.html`, `.nojekyll` | the front page of the website, made by `tools/catalog.py`, and the file that tells GitHub Pages to serve everything as it is |
+| `robots.txt`, `sitemap.xml` | for search engines: everything may be read, and the address of every file worth reading; made by `tools/catalog.py` |
+| `indexnow-key.txt` | the key with which this edition tells search engines that it changed (IndexNow); public by design |
 | `logo.png`, `favicon.png` | the logo, and its book as a small icon |
-| `CONTRIBUTING.md` | how a page is made, and how to add a source |
+| `CONTRIBUTING.md` | how a page is made, how to add a source, and how to publish an edition of your own |
 
 ## A page
 
@@ -225,6 +227,20 @@ python3 -I tools/build.py --no-collect  # only the catalog and the checks
 - The search tool sees that pages changed and builds its index again at the next search.
 - `tools/build.py` says which pages were added, removed or changed. Run on the same upstream revision, a collector gives the same files.
 - Never edit a page in `docs/` or a generated file in `catalog/` by hand. [CONTRIBUTING.md](CONTRIBUTING.md) says how to change a collector and how to add a source.
+
+## Make your own edition
+
+MegaNix is there to help the NixOS community, and it helps most when many people keep a copy and some keep theirs newer than this one.
+You are invited to fork it, refresh it and publish the result. No permission is needed, and nothing has to come back here.
+
+1. Fork the repository, or clone it and push it to a place of your own.
+2. For a newer NixOS release, change `tools/pins.json`.
+3. Run `python3 -I tools/build.py`. It fetches every source again, makes the pages and the catalog, and runs the checks.
+4. Put your own address in. [CONTRIBUTING.md](CONTRIBUTING.md#publishing-your-own-edition) lists the places.
+5. Commit and push. With GitHub Pages turned on, your edition is a website too.
+
+The licence of each source goes along with its pages: the build writes it into every page and into `LICENSES/`.
+The version and the dates in this README are filled in by the build, so your edition says by itself how new it is.
 
 ## Licences
 

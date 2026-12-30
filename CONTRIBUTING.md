@@ -24,6 +24,8 @@ Made by `tools/catalog.py` from the above:
 | `catalog/ELSEWHERE.md` | the pointers of `catalog/elsewhere.json`, grouped |
 | `LICENSES/README.md` | the licence of each source, who to credit, what was changed |
 | `llms.txt` | the files a language model should read first |
+| `index.html`, `.nojekyll` | the front page of the website, and the file that makes GitHub Pages serve everything as it is |
+| `robots.txt`, `sitemap.xml` | for a search engine: everything may be read, and the address of every file worth reading |
 | in `README.md` and `AGENTS.md` | what is between `<!-- catalog:NAME -->` and `<!-- /catalog:NAME -->`: the numbers, the version, the table of sources |
 
 Written by hand:
@@ -175,3 +177,31 @@ the longest, the one with the biggest table, one with nested lists and code. A p
 
 Without names it also fails when a generated catalog file doesn't match `docs/`: run `python3 -I tools/catalog.py` and check again.
 The top of `tools/check.py` says how to keep lists of words that must never get into the repository.
+
+## Publishing your own edition
+
+Anyone may fork this library, refresh it and publish the result, under this name or another. That is what it is for: more copies,
+and newer ones, make NixOS easier for everyone. Nothing has to be asked and nothing has to be sent back.
+
+1. Fork the repository, or clone it and push it elsewhere.
+2. A newer NixOS release: change the release, the Nixpkgs commit and the Home Manager branch in `tools/pins.json`.
+3. `python3 -I tools/build.py`. A collector that fails keeps the pages it made before, and the build says which one failed:
+   upstream moved something, and that collector needs a change.
+4. Put the address of your edition in these places:
+   - `REPOSITORY` and `SITE` in `tools/catalog.py`, which are the links of the front page and the addresses in `robots.txt` and `sitemap.xml`. `python3 -I tools/catalog.py` writes those three files again.
+   - the clone command and the website address under "Get it" in `README.md`
+   - the website address at the top of `AGENTS.md`
+   - the notice in `tools/collectors/arch-wiki.py` that says who changed and publishes this copy of the ArchWiki. Its licence, the
+     GNU Free Documentation License, asks for the publisher of a modified version, and for your edition that is you. Run that collector after the change.
+   - `indexnow-key.txt` is the key of this edition for IndexNow, a way to tell search engines about a change. Take it out, or put a key of your own in it.
+5. `python3 -I tools/check.py` has to end without errors. Then commit and push.
+6. For a website on GitHub: Settings, Pages, "Deploy from a branch", your branch and the folder `/`. A repository named
+   `<account>.github.io` is served at that address, any other at `https://<account>.github.io/<repository>/`.
+   The file `.nojekyll` makes GitHub serve every file as it is.
+
+What stays as it is:
+
+- Every page keeps its front matter, and `LICENSES/` keeps the licence text of every source. The build writes both, so this only
+  needs care when you take a part out by hand.
+- The rules for a collector, above all the third: a source goes in only when upstream's own licence file allows passing it on.
+- `tools/LICENSE` asks nothing of you. The tools, the catalog and these texts are under MIT No Attribution: change them as you like.

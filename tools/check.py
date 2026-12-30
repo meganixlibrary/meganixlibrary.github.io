@@ -12,8 +12,8 @@ Warnings: anchors that don't exist, HTML or wiki markup left over, pages that ar
 Private lists: .private/never.txt (may appear nowhere) and .private/ours.txt (may not appear outside docs/),
 one regular expression per line. .private/accepted.txt has one piece of text per line: a hit on a line with that
 text in it is somebody else's and fine. The folder is in .gitignore; without it this check is skipped.
-catalog/pages.jsonl and catalog/pages/ repeat titles and headings of pages in docs/, so they are checked as docs/ is:
-with never.txt only.
+catalog/pages.jsonl and catalog/pages/ repeat titles and headings of pages in docs/, and sitemap.xml repeats their paths,
+so they are checked as docs/ is: with never.txt only.
 """
 import json
 import posixpath
@@ -172,7 +172,7 @@ def main(wanted: list[str]) -> int:
             except UnicodeDecodeError:
                 errors["not text"].append(f.relative_to(OUT).as_posix())
                 continue
-            upstream = parts[:2] in (("catalog", "pages.jsonl"), ("catalog", "pages"))  # titles and headings of pages in docs/
+            upstream = parts[:2] in (("catalog", "pages.jsonl"), ("catalog", "pages")) or parts == ("sitemap.xml",)  # titles, headings and paths of pages in docs/
             for hit in private(t, never if upstream else never + ours, accepted):
                 errors["private word"].append(f"{f.relative_to(OUT).as_posix()}: {hit}")
         for f in sorted((CATALOG / "sources").glob("*.json")) if (CATALOG / "sources").exists() else []:
